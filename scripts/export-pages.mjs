@@ -155,4 +155,14 @@ if (await exists(researchPitch)) {
   await cp(researchPitch, path.join(pitchRoute, "index.html"));
 }
 
+// MARLin landing page: only explicitly selected frontend files are published.
+const marlinSource = path.join(root, "standalone", "marlin");
+if (await exists(path.join(marlinSource, "index.html"))) {
+  const marlinDist = path.join(dist, "marlin");
+  await mkdir(path.join(marlinDist, "assets"), { recursive: true });
+  for (const file of ["index.html","assets/wordmark.svg","assets/icon.svg","assets/Inter-OFL.txt","assets/tabletop.webp","assets/tabletop-small.webp","assets/inter.woff2"]) {
+    await cp(path.join(marlinSource, file), path.join(marlinDist, file));
+  }
+}
+
 console.log(`Exported ${sites.length} sites to ${path.relative(root, dist)}.`);
