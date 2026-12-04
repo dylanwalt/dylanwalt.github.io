@@ -1,60 +1,68 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#FDFCF9">
-<meta name="description" content="MARLin is Dylan Walt’s research on how AI agents coordinate when information arrives late.">
-<title>MARLin | Which signal matters?</title>
-<link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#FDFCF9"><meta name="description" content="MARLin studies how the age of a vehicle’s last update affects message routing.">
+<title>MARLin | The Model Room</title><link rel="icon" href="assets/icon.svg">
 <style>
-@font-face{font-family:Inter;src:url("./assets/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:light;--paper:#fdfcf9;--ink:#1c211d;--orange:#ff713c;--stone:#8b827a;--sub:#555b53;--line:#e7e0d7;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink)}
-img{display:block;max-width:100%}
-.wrap{width:min(100% - clamp(2rem,9.7vw,8.75rem),81.25rem);margin-inline:auto}
-header{height:clamp(4rem,7vw,5.2rem);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-.logo{display:inline-flex;align-items:center;min-height:44px}.logo img{width:111px}
-nav a{color:var(--ink);font-size:.88rem;display:flex;min-height:44px;align-items:center;text-decoration:none}
-a:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:3px}nav a:hover{text-decoration:underline;text-underline-offset:4px}
-.hero{text-align:center;padding:clamp(3.3rem,6vw,5.85rem) 0 clamp(2.4rem,4.5vw,3.5rem)}
-h1,h2,p{margin:0}
-h1{font-weight:680;font-size:clamp(3.05rem,7.1vw,6.2rem);line-height:.99;letter-spacing:-.077em;text-wrap:balance}
-.hero p{font-size:clamp(1.05rem,1.75vw,1.52rem);color:var(--sub);margin:clamp(1.2rem,2.1vw,1.7rem) auto 0;line-height:1.28;text-wrap:balance}
-.button{display:inline-flex;align-items:center;gap:.7rem;min-height:50px;padding:.65rem 1.25rem;background:var(--orange);color:var(--ink);font-size:.93rem;font-weight:650;text-decoration:none;border-radius:8px;margin-top:clamp(1.5rem,2.4vw,2rem)}
-.button:hover{background:#ff8558}
-.button svg{width:15px;height:15px}
-figure{margin:0;scroll-margin-top:1rem}
-figure img{width:100%;height:auto;aspect-ratio:2.24;object-fit:cover;object-position:50% 55%;border-radius:clamp(10px,1.15vw,16px);background:#ebe6dd}
-figcaption,footer{display:flex;justify-content:space-between;gap:1rem;color:var(--sub);font-size:.8rem}
-figcaption{padding-top:.8rem}
-.research{max-width:47rem;padding:clamp(3rem,7vw,6rem) 0;margin:auto;text-align:center}
-.kicker{color:var(--sub);font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;font-weight:650;margin-bottom:.8rem}
-h2{font-size:clamp(1.8rem,4vw,3.4rem);font-weight:650;letter-spacing:-.065em;line-height:1.07;text-wrap:balance}
-footer{border-top:1px solid var(--line);padding:1rem 0 1.4rem}
-@media(max-width:600px){.wrap{width:calc(100% - 2.25rem)}.logo img{width:102px}.hero{padding-top:3.7rem}.hero p{max-width:18rem}figure img{aspect-ratio:1.1;object-position:54% 53%}figcaption{font-size:.73rem}.research{padding:3.9rem 0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@font-face{font-family:Inter;src:url(assets/inter.woff2);font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--paper:#fdfcf9;--ink:#1c211d;--orange:#ff713c;--sub:#545b53;--line:#e3ddd4;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box} body{margin:0} .wrap{width:min(1190px,100% - clamp(32px,10vw,128px));margin-inline:auto} a{color:inherit} a:focus-visible{outline:2px solid var(--ink);outline-offset:4px} img,video{display:block;max-width:100%}
+header{display:flex;justify-content:space-between;align-items:center;min-height:74px;border-bottom:1px solid var(--line)} header img{width:112px} nav a{font-size:.9rem;text-decoration:none;display:inline-block;padding:14px 0 14px 12px}
+.eyebrow{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:720;color:var(--sub);margin:0 0 14px}.dot{color:#b7471a}
+.hero{text-align:center;padding:clamp(50px,8vw,108px) 0 clamp(34px,5vw,62px)}
+h1,h2,h3,p,figure{margin:0} h1,h2{letter-spacing:-.065em;text-wrap:balance} h1{font-size:clamp(3rem,7.6vw,6.8rem);line-height:.98;font-weight:720} .lede{font-size:clamp(1rem,1.75vw,1.3rem);line-height:1.5;color:var(--sub);max-width:44ch;margin:24px auto 0;text-wrap:pretty}
+.cta{margin-top:24px;display:inline-flex;min-height:48px;gap:18px;align-items:center;border-radius:8px;background:var(--orange);padding:0 18px;font-weight:720;text-decoration:none}.cta:hover{background:#ff885b}
+figure img{width:100%;aspect-ratio:2.15;object-fit:cover;object-position:center 56%;border-radius:12px} figcaption{padding-top:12px;display:flex;justify-content:space-between;gap:14px;color:var(--sub);font-size:.78rem}
+section{scroll-margin-top:25px;margin-top:clamp(52px,8vw,100px)} h2{font-size:clamp(2.2rem,5vw,4.8rem);line-height:1.03;font-weight:700}.intro{line-height:1.55;color:var(--sub);max-width:65ch;margin-top:16px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:28px}.cards article{border-top:2px solid var(--ink);padding-top:17px}.cards article:first-child{border-color:var(--orange)}.cards h3{font-size:1.18rem;margin-bottom:7px}.cards p,.team dd{font-size:.94rem;line-height:1.55;color:var(--sub)}
+video{margin-top:23px;width:100%;aspect-ratio:16/9;background:#eae3d7;border-radius:12px;object-fit:contain}.filmnote{margin-top:12px;color:var(--sub);font-size:.83rem;line-height:1.5}
+.team{border-top:1px solid var(--line);padding-top:26px;margin-bottom:58px}.team h2{font-size:clamp(2rem,4vw,3rem)}dl{display:grid;grid-template-columns:1fr 1.55fr;gap:24px;margin:24px 0 0}dt{font-weight:680;margin-bottom:5px}dd{margin:0}footer{border-top:1px solid var(--line);display:flex;gap:12px;justify-content:space-between;padding:20px 0 32px;font-size:.8rem;color:var(--sub)}
+@media(max-width:650px){header{min-height:62px}figure img{aspect-ratio:1.44} .cards,dl{grid-template-columns:1fr}.cards{gap:17px} .hero{padding-top:58px}.wrap{width:calc(100% - 32px)}figcaption{flex-wrap:wrap}footer{flex-wrap:wrap}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.demo{margin-top:23px;background:#f1ebe2;border-radius:12px;overflow:hidden}.demo svg{width:100%;display:block}.demo-controls{display:flex;align-items:center;gap:16px;padding:0 18px 18px}.demo-controls button{flex:none;border:0;border-radius:8px;background:var(--orange);color:var(--ink);font:700 .93rem Inter,sans-serif;padding:12px 15px;min-height:44px;cursor:pointer}.demo-controls p{line-height:1.4}.demo-controls button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}@media(max-width:550px){.demo-controls{flex-direction:column;align-items:flex-start;gap:9px}.demo-controls p{min-height:3em}}
 </style>
 </head>
-<body>
-<header class="wrap"><a class="logo" href="./" aria-label="MARLin home"><img src="./assets/wordmark.svg" alt="MARLin"></a><nav aria-label="On this page"><a href="#model">The model</a></nav></header>
-<main class="wrap">
-<section class="hero">
-<h1>Which signal matters?</h1>
-<p>Research on how AI agents coordinate.</p>
-<a class="button" href="#model">Explore the idea <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 2.5v10m-4-4 4 4 4-4"/></svg></a>
+<body><div class="wrap">
+<header><a href="#top" aria-label="MARLin home"><img src="assets/wordmark.svg" alt="MARLin"></a><nav aria-label="Page"><a href="#film">Model Room</a></nav></header>
+<main id="top">
+<div class="hero"><p class="eyebrow"><span class="dot">●</span> &nbsp; MARLin / MSc research</p><h1>The car turned.<br>Its update didn’t.</h1><p class="lede">Can cars pick a better relay when their neighbours’ last updates are old?</p><a class="cta" href="#explore">Explore the research <span aria-hidden="true">↓</span></a></div>
+<figure><picture><source media="(max-width: 550px)" srcset="assets/tabletop-small.webp"><img src="assets/tabletop.webp" alt="A raised tabletop model with a miniature highway and cars."></picture><figcaption><span>01 / The Vehicle Modelling Room</span><span>Vehicle message routing</span></figcaption></figure>
+<section id="explore"><p class="eyebrow">The research</p><h2>Same updates. One extra clue.</h2><p class="intro">In MARVEL, cars learn who should forward a message next. A car can look like the best relay on the map long after it has turned a corner.</p>
+<div class="cards"><article><h3>Problem</h3><p>Late or missed position updates can send a message towards a relay that is no longer reachable.</p></article><article><h3>Aim</h3><p>Test whether knowing how old an update is helps a message arrive on time, without sending updates more often.</p></article><article><h3>Objective</h3><p>First reproduce the MARVEL benchmark. Then compare three approaches on the same Manhattan grid: ignore update age, add it as an input, or drop old updates. Count packets that meet a fixed deadline.</p></article></div>
 </section>
-<figure id="model">
-<img src="./assets/tabletop.webp" srcset="./assets/tabletop-small.webp 800w, ./assets/tabletop.webp 1440w" sizes="(max-width: 600px) calc(100vw - 36px), 90vw" width="1440" height="810" fetchpriority="high" alt="Miniature cars on a tabletop model of a highway merge">
-<figcaption><span>01 / The model room</span><span>Tabletop concept</span></figcaption>
-</figure>
-<section class="research" aria-labelledby="question">
-<p class="kicker">The research</p>
-<h2 id="question">Can knowing how old an update is help messages arrive on time?</h2>
-</section>
+<section id="film"><p class="eyebrow">The Model Room</p><h2>One turn changes the route.</h2>
+<div class="demo">
+<svg viewBox="0 0 680 300" role="img" aria-label="A sender on an east–west road, a relay turning north, and a second relay continuing east">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e4dccf"/></pattern></defs>
+<rect width="680" height="300" rx="12" fill="#f1ebe2"/><rect width="680" height="300" rx="12" fill="url(#grid)"/>
+<path d="M26 183H654M401 27V182" stroke="#cfc6b8" stroke-width="57"/><path d="M26 183H654M401 27V182" stroke="#fffaf3" stroke-width="2" stroke-dasharray="11 10"/>
+<path id="relay-route" d="M130 184H383" stroke="#a94321" stroke-width="4" stroke-dasharray="8 8" fill="none"/>
+<g transform="translate(130 184)"><rect x="-26" y="-13" width="52" height="26" rx="9" fill="#1c211d"/><rect x="3" y="-8" width="10" height="16" rx="3" fill="#e2ded7"/></g>
+<g id="live-relay" transform="translate(383 184)"><rect x="-26" y="-13" width="52" height="26" rx="9" fill="#ff713c"/><rect x="3" y="-8" width="10" height="16" rx="3" fill="#70321e"/></g>
+<g id="old-position" opacity="0" transform="translate(383 184)"><rect x="-26" y="-13" width="52" height="26" rx="9" fill="none" stroke="#a94321" stroke-width="3" stroke-dasharray="4 3"/></g>
+<g transform="translate(535 184)"><rect x="-26" y="-13" width="52" height="26" rx="9" fill="#276952"/><rect x="3" y="-8" width="10" height="16" rx="3" fill="#d3ebdd"/></g>
+<g fill="#1c211d" font-size="24" font-weight="700" font-family="Inter, sans-serif" text-anchor="middle"><text x="130" y="251">Sender</text><text x="383" y="251">Last report</text><text x="535" y="251">Other relay</text></g></svg>
+<div class="demo-controls"><button type="button" id="step">Next step</button><p id="step-copy" aria-live="polite"><strong>1 / Fresh update.</strong> The orange car reports its position.</p></div>
+</div><p class="filmnote">Illustration, not a result. An older report doesn’t prove a relay is unreachable. The experiment tests whether age is a useful clue.</p></section>
+<section class="team" id="team"><p class="eyebrow">Master’s research · Wits University</p><h2>Research team</h2><dl><div><dt>Researcher</dt><dd>Dylan Walt</dd></div></dl></section>
 </main>
-<footer class="wrap"><span>MARLin</span><span>Dylan Walt</span></footer>
-</body>
-</html>
+<footer><span>MARLin · Multi-agent reinforcement learning</span><a href="https://www.wangrobotics.com/papers/MARVEL.pdf">Read the MARVEL paper ↗</a></footer>
+</div><script>
+const states=[
+ ["1 / Fresh update.","The orange car reports its position.","translate(383 184)",0,"M130 184H383","Next step"],
+ ["2 / The car turns.","Its latest report still shows it on the main road.","translate(401 68) rotate(-90)",1,"M130 184H383","Next step"],
+ ["3 / Another choice.","The old report is a clue. The router could try the green car instead.","translate(401 68) rotate(-90)",1,"M130 184Q330 105 535 184","Replay"]];
+let n=0;
+document.querySelector("#step").addEventListener("click",()=>{
+ n=(n+1)%states.length;
+ const [heading,copy,pose,old,path,label]=states[n];
+ document.querySelector("#live-relay").setAttribute("transform",pose);
+ document.querySelector("#old-position").setAttribute("opacity",old);
+ const route=document.querySelector("#relay-route");
+ route.setAttribute("d",path);route.setAttribute("stroke",n===2?"#276952":"#a94321");
+ const strong=document.createElement("strong");strong.textContent=heading;
+ document.querySelector("#step-copy").replaceChildren(strong," "+copy);
+ document.querySelector("#step").textContent=label;
+});
+</script></body></html>
