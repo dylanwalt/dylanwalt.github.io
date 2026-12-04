@@ -21,6 +21,7 @@ video{margin-top:23px;width:100%;aspect-ratio:16/9;background:#eae3d7;border-rad
 @media(max-width:650px){header{min-height:62px}figure img{aspect-ratio:1.44} .cards,dl{grid-template-columns:1fr}.cards{gap:17px} .hero{padding-top:58px}.wrap{width:calc(100% - 32px)}figcaption{flex-wrap:wrap}footer{flex-wrap:wrap}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 .demo{margin-top:23px;background:#f1ebe2;border-radius:12px;overflow:hidden}.demo svg{width:100%;display:block}.demo-controls{display:flex;align-items:center;gap:16px;padding:0 18px 18px}.demo-controls button{flex:none;border:0;border-radius:8px;background:var(--orange);color:var(--ink);font:700 .93rem Inter,sans-serif;padding:12px 15px;min-height:44px;cursor:pointer}.demo-controls p{line-height:1.4}.demo-controls button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}@media(max-width:550px){.demo-controls{flex-direction:column;align-items:flex-start;gap:9px}.demo-controls p{min-height:3em}}
+.demo-alt{margin-top:17px}.demo-alt summary{cursor:pointer;font-weight:650;width:fit-content;padding-block:8px}.demo-alt summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 </style>
 </head>
 <body><div class="wrap">
@@ -32,7 +33,10 @@ video{margin-top:23px;width:100%;aspect-ratio:16/9;background:#eae3d7;border-rad
 <div class="cards"><article><h3>Problem</h3><p>Late or missed position updates can send a message towards a relay that is no longer reachable.</p></article><article><h3>Aim</h3><p>Test whether knowing how old an update is helps a message arrive on time, without sending updates more often.</p></article><article><h3>Objective</h3><p>First reproduce the MARVEL benchmark. Then compare three approaches on the same Manhattan grid: ignore update age, add it as an input, or drop old updates. Count packets that meet a fixed deadline.</p></article></div>
 </section>
 <section id="film"><p class="eyebrow">The Model Room</p><h2>One turn changes the route.</h2>
-<div class="demo">
+<p class="intro">Watch the same situation play out two ways. The only change: whether the router knows how old each update is.</p>
+<video controls playsinline preload="none" poster="assets/routing-comparison.webp" aria-label="12-second comparison of routing without and with update age"><source src="assets/routing-comparison.mp4" type="video/mp4"><a href="assets/routing-comparison.mp4">Open the 12-second video</a></video>
+<p class="filmnote"><strong>12 seconds · Silent, with on-screen text.</strong> A may choose the car that turned. B could favour a fresher relay. The experiment tests whether more packets arrive by the deadline without more frequent updates.</p>
+<details class="demo-alt"><summary>Step through the example</summary><div class="demo">
 <svg viewBox="0 0 680 300" role="img" aria-label="A sender on an east–west road, a relay turning north, and a second relay continuing east">
 <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e4dccf"/></pattern></defs>
 <rect width="680" height="300" rx="12" fill="#f1ebe2"/><rect width="680" height="300" rx="12" fill="url(#grid)"/>
@@ -44,7 +48,7 @@ video{margin-top:23px;width:100%;aspect-ratio:16/9;background:#eae3d7;border-rad
 <g transform="translate(535 184)"><rect x="-26" y="-13" width="52" height="26" rx="9" fill="#276952"/><rect x="3" y="-8" width="10" height="16" rx="3" fill="#d3ebdd"/></g>
 <g fill="#1c211d" font-size="24" font-weight="700" font-family="Inter, sans-serif" text-anchor="middle"><text x="130" y="251">Sender</text><text x="383" y="251">Last report</text><text x="535" y="251">Other relay</text></g></svg>
 <div class="demo-controls"><button type="button" id="step">Next step</button><p id="step-copy" aria-live="polite"><strong>1 / Fresh update.</strong> The orange car reports its position.</p></div>
-</div><p class="filmnote">Illustration, not a result. An older report doesn’t prove a relay is unreachable. The experiment tests whether age is a useful clue.</p></section>
+</div></details><p class="filmnote">Illustration, not a measured result.</p></section>
 <section class="team" id="team"><p class="eyebrow">Master’s research · Wits University</p><h2>Research team</h2><dl><div><dt>Researcher</dt><dd>Dylan Walt</dd></div></dl></section>
 </main>
 <footer><span>MARLin · Multi-agent reinforcement learning</span><a href="https://www.wangrobotics.com/papers/MARVEL.pdf">Read the MARVEL paper ↗</a></footer>
