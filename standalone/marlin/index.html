@@ -27,15 +27,12 @@ video{margin-top:23px;width:100%;aspect-ratio:16/9;background:#eae3d7;border-rad
 <body><div class="wrap">
 <header><a href="#top" aria-label="MARLin home"><img src="assets/wordmark.svg" alt="MARLin"></a><nav aria-label="Page"><a href="#film">Model Room</a></nav></header>
 <main id="top">
-<div class="hero"><p class="eyebrow"><span class="dot">●</span> &nbsp; MARLin / MSc research</p><h1>The car turned.<br>Its update didn’t.</h1><p class="lede">Can cars pick a better relay when their neighbours’ last updates are old?</p><a class="cta" href="#explore">Explore the research <span aria-hidden="true">↓</span></a></div>
+<div class="hero"><p class="eyebrow"><span class="dot">●</span> &nbsp; MARLin / MSc research</p><h1>The car turned.<br>Its update didn’t.</h1><p class="lede">Can cars pick a better relay when their neighbours’ last updates are old?</p><a class="cta" href="#film">Explore the research <span aria-hidden="true">↓</span></a></div>
 <figure><picture><source media="(max-width: 550px)" srcset="assets/tabletop-small.webp"><img src="assets/tabletop.webp" alt="A raised tabletop model with a miniature highway and cars."></picture><figcaption><span>01 / The Vehicle Modelling Room</span><span>Vehicle message routing</span></figcaption></figure>
-<section id="explore"><p class="eyebrow">The research</p><h2>Same updates. One extra clue.</h2><p class="intro">In MARVEL, cars learn who should forward a message next. A car can look like the best relay on the map long after it has turned a corner.</p>
-<div class="cards"><article><h3>Problem</h3><p>Late or missed position updates can send a message towards a relay that is no longer reachable.</p></article><article><h3>Aim</h3><p>Test whether knowing how old an update is helps a message arrive on time, without sending updates more often.</p></article><article><h3>Objective</h3><p>First reproduce the MARVEL benchmark. Then compare three approaches on the same Manhattan grid: ignore update age, add it as an input, or drop old updates. Count packets that meet a fixed deadline.</p></article></div>
-</section>
 <section id="film"><p class="eyebrow">The Model Room</p><h2>One turn changes the route.</h2>
-<p class="intro">Watch the same situation play out two ways. The only change: whether the router knows how old each update is.</p>
-<video controls playsinline preload="none" poster="assets/routing-comparison.webp" aria-label="13-second 3D comparison of routing without and with update age"><source src="assets/routing-comparison.mp4" type="video/mp4"><a href="assets/routing-comparison.mp4">Open the 13-second video</a></video>
-<p class="filmnote"><strong>13 seconds · Silent, with on-screen text.</strong> A may choose the car that turned. B could favour a fresher relay. The experiment tests whether more packets arrive by the deadline without more frequent updates.</p>
+<p class="intro">Cars pass messages through other cars. What changes when the router can see how old an update is?</p>
+<video id="routing-film" controls autoplay muted loop playsinline preload="auto" poster="assets/routing-comparison.webp" aria-label="15-second 3D comparison of routing without and with update age"><source src="assets/routing-comparison.mp4" type="video/mp4"><a href="assets/routing-comparison.mp4">Open the 15-second video</a></video>
+<p class="filmnote"><strong>15 seconds · Silent.</strong> A uses the old position. B gets the age of the report and can consider a fresher relay.</p>
 <details class="demo-alt"><summary>Step through the example</summary><div class="demo">
 <svg viewBox="0 0 680 300" role="img" aria-label="A sender on an east–west road, a relay turning north, and a second relay continuing east">
 <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e4dccf"/></pattern></defs>
@@ -49,10 +46,15 @@ video{margin-top:23px;width:100%;aspect-ratio:16/9;background:#eae3d7;border-rad
 <g fill="#1c211d" font-size="24" font-weight="700" font-family="Inter, sans-serif" text-anchor="middle"><text x="130" y="251">Sender</text><text x="383" y="251">Last report</text><text x="535" y="251">Other relay</text></g></svg>
 <div class="demo-controls"><button type="button" id="step">Next step</button><p id="step-copy" aria-live="polite"><strong>1 / Fresh update.</strong> The orange car reports its position.</p></div>
 </div></details><p class="filmnote">Illustration, not a measured result.</p></section>
+<section id="explore"><p class="eyebrow">The research</p><h2>Same updates. One extra clue.</h2><p class="intro">In MARVEL, cars learn who should forward a message next. A car can look like the best relay on the map long after it has turned a corner.</p>
+<div class="cards"><article><h3>Problem</h3><p>Late or missed position updates can send a message towards a relay that is no longer reachable.</p></article><article><h3>Aim</h3><p>Test whether knowing how old an update is helps a message arrive on time, without sending updates more often.</p></article><article><h3>Objective</h3><p>First reproduce the MARVEL benchmark. Then compare three approaches on the same Manhattan grid: ignore update age, add it as an input, or drop old updates. Count packets that meet a fixed deadline.</p></article></div>
+</section>
 <section class="team" id="team"><p class="eyebrow">Master’s research · Wits University</p><h2>Research team</h2><dl><div><dt>Researcher</dt><dd>Dylan Walt</dd></div></dl></section>
 </main>
 <footer><span>MARLin · Multi-agent reinforcement learning</span><a href="https://www.wangrobotics.com/papers/MARVEL.pdf">Read the MARVEL paper ↗</a></footer>
 </div><script>
+const film=document.querySelector("#routing-film");
+if(matchMedia("(prefers-reduced-motion: reduce)").matches){film.autoplay=false;film.pause();}
 const states=[
  ["1 / Fresh update.","The orange car reports its position.","translate(383 184)",0,"M130 184H383","Next step"],
  ["2 / The car turns.","Its latest report still shows it on the main road.","translate(401 68) rotate(-90)",1,"M130 184H383","Next step"],
