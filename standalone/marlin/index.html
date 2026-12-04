@@ -30,9 +30,9 @@ video{margin-top:23px;width:100%;aspect-ratio:16/9;background:#eae3d7;border-rad
 <div class="hero"><p class="eyebrow"><span class="dot">●</span> &nbsp; MARLin / MSc research</p><h1>The car turned.<br>Its update didn’t.</h1><p class="lede">Can cars pick a better relay when their neighbours’ last updates are old?</p><a class="cta" href="#film">Explore the research <span aria-hidden="true">↓</span></a></div>
 <figure><picture><source media="(max-width: 550px)" srcset="assets/tabletop-small.webp"><img src="assets/tabletop.webp" alt="A raised tabletop model with a miniature highway and cars."></picture><figcaption><span>01 / The Vehicle Modelling Room</span><span>Vehicle message routing</span></figcaption></figure>
 <section id="film"><p class="eyebrow">The Model Room</p><h2>One turn changes the route.</h2>
-<p class="intro">Cars pass messages through other cars. What changes when the router can see how old an update is?</p>
+<p class="intro">Orange needs another car to forward its message. Blue turns before Orange gets its new position.</p>
 <video id="routing-film" controls autoplay muted loop playsinline preload="auto" poster="assets/routing-comparison.webp" aria-label="15-second 3D comparison of routing without and with update age"><source src="assets/routing-comparison.mp4" type="video/mp4"><a href="assets/routing-comparison.mp4">Open the 15-second video</a></video>
-<p class="filmnote"><strong>15 seconds · Silent.</strong> A uses the old position. B gets the age of the report and can consider a fresher relay.</p>
+<p class="filmnote"><strong>15 seconds · Silent.</strong> A tries Blue. B knows Blue’s report is old and can try Green instead.</p>
 <details class="demo-alt"><summary>Step through the example</summary><div class="demo">
 <svg viewBox="0 0 680 300" role="img" aria-label="A sender on an east–west road, a relay turning north, and a second relay continuing east">
 <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e4dccf"/></pattern></defs>
