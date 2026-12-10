@@ -35,5 +35,103 @@
       "url": "https://apnews.com/article/south-africa-transnet-port-terminal-cyberattack-8644ef394b3d377544347d763edb3111",
       "note": "Transnet isolated a compromised system. One Durban terminal kept going because it ran on a separate system."
     }
-  ]
+  ],
+  "originals": {
+    "2026-12-10": {
+      "tag": "Markets",
+      "title": "Why Shoprite jumped 8% on a day the JSE fell",
+      "deck": "The grocer’s August trading update moved the share price more than its September results. The clue is when investors first got the earnings numbers.",
+      "stats": [
+        {
+          "value": "+8.20%",
+          "label": "Shoprite · 12 Aug"
+        },
+        {
+          "value": "−0.83%",
+          "label": "JSE All Share · 12 Aug"
+        },
+        {
+          "value": "+1.23%",
+          "label": "Shoprite · 1 Sep"
+        }
+      ],
+      "chart": {
+        "title": "Shoprite (JSE: SHP) closing share price",
+        "currency": "R",
+        "caption": "Selected trading closes, shown at equal spacing; not a continuous daily series. Prices reported in South African cents were divided by 100; dividends are excluded. Price data: Yahoo Finance and ShareData’s 12 August JSE market close.",
+        "points": [
+          {
+            "label": "3 Aug",
+            "value": 285.21
+          },
+          {
+            "label": "7 Aug",
+            "value": 286.21
+          },
+          {
+            "label": "11 Aug",
+            "value": 284.52
+          },
+          {
+            "label": "12 Aug",
+            "value": 307.85,
+            "event": "Earnings range published"
+          },
+          {
+            "label": "13 Aug",
+            "value": 311.8
+          },
+          {
+            "label": "20 Aug",
+            "value": 297.15
+          },
+          {
+            "label": "31 Aug",
+            "value": 308.24
+          },
+          {
+            "label": "1 Sep",
+            "value": 312.04,
+            "event": "Full-year results published"
+          },
+          {
+            "label": "4 Sep",
+            "value": 315.18
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "The news landed before the market opened",
+          "text": "At 08:00 on 12 August, Shoprite said sales from continuing operations had risen 7.2% to about R270.8 billion. It expected headline earnings per share, a measure of profit per share that strips out certain gains and losses, to rise 9.7% to 14.7% from continuing operations. The shares had closed at R284.52 the day before. They ended the session at R307.85. The broader JSE fell 0.83%, making a market-wide rally an unlikely explanation for the jump."
+        },
+        {
+          "heading": "Where Sixty60 fits",
+          "text": "Sixty60 sales rose 34.5% to R25.5 billion for the year, roughly one rand in every eleven of the group’s reported sales. That helps explain why investors pay attention to the delivery business. But sales are not profit, and the update doesn’t isolate how much of the rise in earnings came from Sixty60."
+        },
+        {
+          "heading": "The clue is what investors learned first",
+          "text": "On 1 September, Shoprite reported 12.2% growth in headline earnings per share from continuing operations, inside the range it had already given in August. The stock rose 1.23% that day. The earlier trading update is the clearest documented catalyst for the bigger move. The smaller September rise is consistent with investors already having much of the news, but daily prices can’t prove what individual traders reacted to or how much they had expected."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Shoprite’s 12 August trading update (JSE SENS)",
+          "url": "https://www.sharedata.co.za/v2/scripts/SENS.aspx?id=556683"
+        },
+        {
+          "label": "ShareData’s 12 August JSE market close",
+          "url": "https://www.sharedata.co.za/SDONewsletter/2026-08-12/newsletter.htm"
+        },
+        {
+          "label": "Shoprite’s 1 September results (JSE SENS)",
+          "url": "https://www.sharedata.co.za/v2/scripts/SENS.aspx?id=558808"
+        },
+        {
+          "label": "Shoprite historical daily prices (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/quote/SHP.JO/history/"
+        }
+      ]
+    }
+  }
 }
