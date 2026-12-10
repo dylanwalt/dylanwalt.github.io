@@ -40,7 +40,7 @@
     "2026-12-10": {
       "tag": "Markets",
       "title": "Why Shoprite jumped 8% on a day the JSE fell",
-      "deck": "The grocer’s August trading update moved the share price more than its September results. The clue is when investors first got the earnings numbers.",
+      "deck": "In August, Shoprite gained R23.33 a share while the broader market fell. Three weeks later, its actual results barely moved the stock by comparison. The difference was what investors already knew.",
       "stats": [
         {
           "value": "+8.20%",
@@ -102,16 +102,20 @@
       },
       "sections": [
         {
-          "heading": "The news landed before the market opened",
-          "text": "At 08:00 on 12 August, Shoprite said sales from continuing operations had risen 7.2% to about R270.8 billion. It expected headline earnings per share, a measure of profit per share that strips out certain gains and losses, to rise 9.7% to 14.7% from continuing operations. The shares had closed at R284.52 the day before. They ended the session at R307.85. The broader JSE fell 0.83%, making a market-wide rally an unlikely explanation for the jump."
+          "heading": "A bad day for the market. A good day for one grocer.",
+          "text": "At 8 a.m. on 12 August, Shoprite put out a trading update. By the close, the JSE All Share had lost 0.83%. Shoprite had gone the other way: from R284.52 to R307.85, making it the day’s biggest gainer among large companies. If you’d only looked at the index, you’d have missed the most interesting move of the session."
         },
         {
-          "heading": "Where Sixty60 fits",
-          "text": "Sixty60 sales rose 34.5% to R25.5 billion for the year, roughly one rand in every eleven of the group’s reported sales. That helps explain why investors pay attention to the delivery business. But sales are not profit, and the update doesn’t isolate how much of the rise in earnings came from Sixty60."
+          "heading": "The number inside the announcement",
+          "text": "Shoprite said sales from continuing operations had climbed 7.2% to about R270.8 billion. But the update gave investors something more useful than a sales number: an estimate of how much profit the business was generating per share. It expected headline earnings per share from continuing operations to rise 9.7% to 14.7%. Headline earnings strip out certain gains and losses, so they can help investors judge how the underlying business is doing. That new range is the clearest documented reason to look at Shoprite itself rather than the wider market."
         },
         {
-          "heading": "The clue is what investors learned first",
-          "text": "On 1 September, Shoprite reported 12.2% growth in headline earnings per share from continuing operations, inside the range it had already given in August. The stock rose 1.23% that day. The earlier trading update is the clearest documented catalyst for the bigger move. The smaller September rise is consistent with investors already having much of the news, but daily prices can’t prove what individual traders reacted to or how much they had expected."
+          "heading": "The Sixty60 temptation",
+          "text": "It’s easy to pin the jump on the delivery app. Sixty60’s sales had grown 34.5% to R25.5 billion, about one rand in every eleven of group sales. That makes it a meaningful part of the story. But the announcement didn’t tell investors how much profit Sixty60 made on its own, or how much of the earnings increase came from deliveries. That’s where the evidence stops."
+        },
+        {
+          "heading": "Then came the actual results",
+          "text": "On 1 September, Shoprite reported 12.2% growth in headline earnings per share from continuing operations. That was inside the range it had published in August. This time the shares rose just 1.23%. Other news can move the price on any given day, so the chart can’t prove what each trader was thinking. But the sequence is telling: the bigger move came when investors first got the earnings range, not when Shoprite confirmed it. When reading a results announcement, ask what the market learned today that it didn’t already know."
         }
       ],
       "sources": [
