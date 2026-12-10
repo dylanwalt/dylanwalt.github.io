@@ -1,0 +1,39 @@
+{
+  "2026-12-10": [
+    {
+      "tag": "South African business",
+      "source": "Daily Maverick",
+      "title": "How Shoprite turned its stores into a delivery network",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-03-checkmate-how-shoprite-rewrote-the-retail-rules-and-won/?dm_campaign=inform&dm_medium=card-link&dm_position=3&dm_source=blocks-grid",
+      "note": "The early Sixty60 team tested grocery delivery in a handful of suburbs. The useful bit is how they built around the stores Shoprite already had."
+    },
+    {
+      "tag": "AI engineering",
+      "source": "LangChain",
+      "title": "Can a smaller model learn from a bigger one?",
+      "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+      "note": "LangChain trained a cheaper model on its own support agent’s past work. It got close to the frontier model on 128 test questions, but was slower than the small model it replaced."
+    },
+    {
+      "tag": "Autonomy",
+      "source": "European Space Agency",
+      "title": "How Hera learned to fly itself near two asteroids",
+      "url": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
+      "note": "A spacecraft made a 90-degree turn without detailed steering instructions from Earth. Here’s how its cameras helped it work out where it was."
+    },
+    {
+      "tag": "Coffee engineering",
+      "source": "belum. Journal",
+      "title": "How a grinder knows when to stop",
+      "url": "https://belum.design/en/journal/grind-by-weight-grinders/",
+      "note": "The scale has to ignore motor vibration and account for the grounds still falling when the burrs stop. That’s the hard part of hitting your dose by weight."
+    },
+    {
+      "tag": "Cybersecurity",
+      "source": "Associated Press",
+      "title": "Why a cyberattack slowed South Africa’s ports",
+      "url": "https://apnews.com/article/south-africa-transnet-port-terminal-cyberattack-8644ef394b3d377544347d763edb3111",
+      "note": "Transnet isolated a compromised system. One Durban terminal kept going because it ran on a separate system."
+    }
+  ]
+}
