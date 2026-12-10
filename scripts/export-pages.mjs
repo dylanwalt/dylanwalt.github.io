@@ -165,4 +165,14 @@ if (await exists(path.join(marlinSource, "index.html"))) {
   }
 }
 
+// Walt Reads: publish the editorial shell and archive only.
+const waltReadsSource = path.join(root, "standalone", "walt-reads");
+if (await exists(path.join(waltReadsSource, "index.html"))) {
+  const waltReadsDist = path.join(dist, "walt-reads");
+  await mkdir(waltReadsDist, { recursive: true });
+  for (const file of ["index.html", "editions.json"]) {
+    await cp(path.join(waltReadsSource, file), path.join(waltReadsDist, file));
+  }
+}
+
 console.log(`Exported ${sites.length} sites to ${path.relative(root, dist)}.`);
