@@ -2,7 +2,7 @@
 <html lang="en-ZA">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Five free reads and one original story. Inspired by David Walt.">
+<meta name="description" content="Five free reads and original stories. Inspired by David Walt.">
 <meta name="theme-color" content="#fbfaf8">
 <title>Walt Reads · The Morning Edition</title>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script>
@@ -88,11 +88,17 @@ function copyRatings(date){
  document.addEventListener('walt-ratings-change',sync);group.append(send,button,msg,textBox);sync();return group;
 }
 
-function originalTeaser(date,o){
- const target=el('original-teaser');target.replaceChildren();target.hidden=!o;if(!o)return;
- const a=element('a','original-link');a.href='?original='+date;
- const copy=element('div');copy.append(element('p','meta','Walt Reads Original  /  '+o.tag),element('h2','',o.title),element('p','',o.deck));
- a.append(copy,element('span','','→'));const ratingBox=element('div','original-rating');ratingBox.append(itemRating(date,o,'original'));target.append(a,ratingBox);
+function editionOriginals(saved){
+ return Array.isArray(saved)?saved:saved?[saved]:[];
+}
+function originalTeaser(date,saved){
+ const target=el('original-teaser');const list=editionOriginals(saved);target.replaceChildren();target.hidden=!list.length;
+ for(const [i,o] of list.entries()){
+  const a=element('a','original-link');a.href='?original='+date+(i?'&story='+(i+1):'');
+  const label=list.length>1?'Original '+String(i+1).padStart(2,'0')+'  /  '+o.tag:'Walt Reads Original  /  '+o.tag;
+  const copy=element('div');copy.append(element('p','meta',label),element('h2','',o.title),element('p','',o.deck));
+  a.append(copy,element('span','','→'));const ratingBox=element('div','original-rating');ratingBox.append(itemRating(date,o,i?'original-'+(i+1):'original'));target.append(a,ratingBox);
+ }
 }
 function priceChart(p){
  const outer=element('figure','chart');outer.append(element('h2','',p.title));
@@ -122,7 +128,7 @@ function priceChart(p){
  });
  outer.append(g,controls,output,element('figcaption','',p.caption));select(Math.max(0,ix));return outer;
 }
-function originalPage(date,o){
+function originalPage(date,o,i=0){
  const target=el('original-page');target.hidden=false;
  document.querySelector('.mast').hidden=true;document.querySelector('.nav').hidden=true;el('reads').hidden=true;
  el('edition-number').textContent=fmt(date);
@@ -132,14 +138,14 @@ function originalPage(date,o){
  if(o.chart?.points?.length>=2){const plate=element('div','market-art');plate.hidden=true;const can=element('canvas');can.setAttribute('aria-hidden','true');const m=element('button','motion');m.type='button';m.setAttribute('aria-label','Pause market illustration');plate.append(can,m,element('p','','Closing prices · Three.js illustration'));target.append(plate,priceChart(o.chart));document.dispatchEvent(new CustomEvent('market-art',{detail:{plate,can,m,values:o.chart.points.map(x=>x.value)}}));}
  const body=element('div','articlebody');for(const s of o.sections){body.append(element('h2','',s.heading),element('p','',s.text));}target.append(body);
  if(o.sources?.length){const refs=element('ol','references');for(const s of o.sources){const safe=httpsUrl(s.url);if(!safe)continue;const li=element('li');const a=element('a','',s.label);a.href=safe;li.append(a);refs.append(li);}target.append(element('p','kicker','Sources'),refs);}
- if(o.chart)target.append(element('p','source-note','This is an analysis of a historical price move, not investment advice.'));const ratingBox=element('div','original-rating');ratingBox.append(itemRating(date,o,'original'),copyRatings(date));target.append(ratingBox);
+ if(o.chart)target.append(element('p','source-note','This is an analysis of a historical price move, not investment advice.'));const ratingBox=element('div','original-rating');ratingBox.append(itemRating(date,o,i?'original-'+(i+1):'original'),copyRatings(date));target.append(ratingBox);
  document.title=o.title+' · Walt Reads';
 }
 
 async function boot(){
 const response=await fetch('./editions.json',{cache:'no-cache'});
 if(!response.ok)throw Error('Edition unavailable');
-const data=await response.json();const originalDate=new URL(location.href).searchParams.get('original');if(originalDate && Object.hasOwn(data.originals??{},originalDate)){originalPage(originalDate,data.originals[originalDate]);return;}const dates=Object.keys(data).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)).sort().reverse();
+const data=await response.json();const params=new URL(location.href).searchParams;const originalDate=params.get('original');if(originalDate && Object.hasOwn(data.originals??{},originalDate)){const list=editionOriginals(data.originals[originalDate]);const story=params.get('story')??'1';const i=/^[1-3]$/.test(story)?Number(story)-1:0;if(list.length){originalPage(originalDate,list[i]??list[0],list[i]?i:0);return;}}const dates=Object.keys(data).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)).sort().reverse();
 if(!dates.length)throw Error('No editions');
 for(const date of dates){const item=element('option','',fmt(date));item.value=date;archive.append(item);}
 archive.disabled=false;
