@@ -136,6 +136,130 @@
           "url": "https://finance.yahoo.com/quote/SHP.JO/history/"
         }
       ]
+    },
+    "2026-12-11": {
+      "tag": "South African business",
+      "title": "Eskom fixed more of its power stations. Now comes the bill.",
+      "deck": "Eskom made R30.3 billion in its last full financial year. Yet by September, overdue municipal bills had reached R128.3 billion. Both numbers can be true at once.",
+      "sections": [
+        {
+          "heading": "The city that got a notice",
+          "text": "On 5 March 2026, Eskom gave Ekurhuleni notice that it intended to cut or reduce the city’s bulk electricity supply. This wasn’t load-shedding. The issue wasn’t whether Eskom had enough electricity to deliver. It was whether it was being paid for electricity it had already delivered."
+        },
+        {
+          "heading": "What actually got better",
+          "text": "Eskom’s turnaround is visible at the power station. When more generating units work, Eskom can burn less expensive emergency diesel. That helps explain why it can be more profitable even while selling less electricity. In the year to March 2026, Eskom sold 6.2% less electricity by volume, but revenue rose 4.1%, helped by a 12.74% standard tariff increase. Group profit after tax reached R30.3 billion, up from a restated R14.0 billion the year before. Those are real improvements, but rising tariffs, lower generation costs and a healthier municipal payment system are three different things."
+        },
+        {
+          "heading": "Where the money gets stuck",
+          "text": "In areas where the municipality handles electricity distribution, Eskom bills the municipality for bulk power, and the municipality bills homes and businesses. If that middle layer doesn’t pay Eskom in full, overdue bills can pile up even when the grid has enough power. Eskom’s figures show how far that trend has gone: municipal arrears rose from R35.3 billion in March 2021 to R111.6 billion in March 2026, then to R128.3 billion by September. That is the outstanding balance on those dates, not the amount lost in one year. In its September report, Eskom said only eight of the 71 municipalities taking part in Treasury’s debt relief programme had met the requirement to pay their current accounts."
+        },
+        {
+          "heading": "The number I’d watch next",
+          "text": "Ekurhuleni shows why the distinction matters. In a joint statement, the city and Eskom said the city paid R1.7 billion against R3.4 billion owed, agreed to clear the rest over 18 months, and committed to paying new bills when they came due. That’s a better test than the size of the first payment. If a city chips away at old debt but misses its new invoices, the same problem comes back. When Eskom next reports, look past the headline profit and ask whether the overdue balance has stopped climbing, and how many municipalities now pay their current bills on time."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Eskom and Ekurhuleni: joint statement on the payment plan",
+          "url": "https://www.eskom.co.za/joint-media-statement-by-eskom-and-the-city-of-ekurhuleni-on-the-paja-notice-and-electricity-supply-arrangements/"
+        },
+        {
+          "label": "Eskom: 2025 integrated report, five-year municipal arrears chart",
+          "url": "https://www.eskom.co.za/wp-content/uploads/2025/09/Eskom-integrated-report-2025.pdf#page=95"
+        },
+        {
+          "label": "Eskom: financial results for the year ended March 2026",
+          "url": "https://www.eskom.co.za/eskom-reports-second-consecutive-profitable-year-as-turnaround-strategy-execution-strengthens-operational-recovery-energy-security-and-financial-sustainability/"
+        },
+        {
+          "label": "Eskom: September 2026 interim results and municipal arrears",
+          "url": "https://www.eskom.co.za/wp-content/uploads/2026/11/Eskom-November-2027-Interim-Commentary.pdf#page=6"
+        }
+      ],
+      "stats": [
+        {
+          "value": "R30.3bn",
+          "label": "Profit after tax, full year to March 2026"
+        },
+        {
+          "value": "R128.3bn",
+          "label": "Municipal arrears at September 2026"
+        },
+        {
+          "value": "8 of 71",
+          "label": "Debt-relief participants meeting the current-payment requirement"
+        }
+      ],
+      "chart": {
+        "title": "Overdue municipal electricity bills (R billion)",
+        "currency": "R",
+        "caption": "Eskom’s reported municipal arrears at 31 March each year, in billions of rand. The later September 2026 reading, R128.3bn, is not plotted in this annual series.",
+        "points": [
+          {
+            "label": "Mar ’21",
+            "value": 35.3
+          },
+          {
+            "label": "Mar ’22",
+            "value": 44.8
+          },
+          {
+            "label": "Mar ’23",
+            "value": 58.5
+          },
+          {
+            "label": "Mar ’24",
+            "value": 74.4
+          },
+          {
+            "label": "Mar ’25",
+            "value": 94.6
+          },
+          {
+            "label": "Mar ’26",
+            "value": 111.6,
+            "event": "R111.6bn in overdue municipal bills"
+          }
+        ]
+      }
     }
-  }
+  },
+  "2026-12-11": [
+    {
+      "tag": "Applied AI",
+      "source": "Anthropic",
+      "title": "What companies actually do with AI at work",
+      "url": "https://www.anthropic.com/research/working-with-ai",
+      "note": "Anthropic interviewed 58 enterprise customers. Start with the plain-English summary: the interesting finding was how often teams talked about doing work they couldn’t do before, rather than simply cutting costs."
+    },
+    {
+      "tag": "Logistics",
+      "source": "Maersk",
+      "title": "Why some bananas ripen on the ship",
+      "url": "https://www.maersk.com/news/articles/2025/07/30/in-transit-ripening",
+      "note": "Bananas normally spend several days in a ripening room after they arrive. Maersk explains what happens when you move that step into the refrigerated container instead."
+    },
+    {
+      "tag": "Cyber and reliability",
+      "source": "Cloudflare",
+      "title": "What Cloudflare changed after breaking its own network",
+      "url": "https://blog.cloudflare.com/code-orange-fail-small-complete/",
+      "note": "Skip to “Safer configuration changes.” The practical lesson: roll out a settings change to a small slice first, and keep the last working version ready."
+    },
+    {
+      "tag": "Fintech",
+      "source": "Stripe",
+      "title": "What a stablecoin card actually does at the till",
+      "url": "https://stripe.com/blog/new-ways-for-fintechs-to-move-money-and-expand-globally",
+      "note": "The buyer can spend from a stablecoin balance while the merchant receives a normal card payment. The section on card issuing explains where the conversion happens."
+    },
+    {
+      "tag": "Engineering",
+      "source": "Formlabs",
+      "title": "The 3D printer that makes parts for more 3D printers",
+      "url": "https://formlabs.com/blog/25-unexpected-3d-printing-use-cases/",
+      "note": "Scroll to “3D Printing 3D Printers.” Formlabs uses a Fuse 1 to make nylon parts for the machines it ships. It’s a good example of when printing beats tooling: small runs, intricate parts, and designs that may still change."
+    }
+  ]
 }
