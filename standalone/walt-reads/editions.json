@@ -223,7 +223,154 @@
           }
         ]
       }
-    }
+    },
+    "2026-12-12": [
+      {
+        "tag": "South African business",
+        "title": "The extra cent that adds R4 to an instant payment",
+        "deck": "Two payments are a cent apart. On one bank account, the fees are R4 apart. That tells you something about what stands between an instant payment network and everyday use.",
+        "sections": [
+          {
+            "heading": "A R100 split bill",
+            "text": "Say you owe a friend R100 for dinner. On Discovery’s bundled Platinum Transaction Account, the published PayShap fee at that amount is R1. If the bill comes to R100.01, the fee rises to R5. The friend gets one cent more; you spend R4.01 more. This isn’t a late fee or a different kind of transfer. You’ve crossed a line in the account’s price list."
+          },
+          {
+            "heading": "Same network, different price",
+            "text": "Capitec’s 2026 guide puts a PayShap payment to another South African bank at R2 in both examples. For the R100 transfer, Discovery’s quoted fee is lower. At R100.01, Capitec’s is lower. That comparison is about the price of sending these two payments, not the cost of having either account. And it shows why saying that PayShap costs a certain amount misses the important bit: the service and the fee you see in your app are not the same thing. The tariff’s breakpoint is a business decision, not a change in what your friend receives. That distinction is easy to miss when both bands sit behind the same button."
+          },
+          {
+            "heading": "A big number with a bigger denominator",
+            "text": "The Reserve Bank’s governor put the scale in perspective: PayShap handled 507 million transactions in 2025, versus 8.47 billion card transactions. That’s about six PayShap transactions for every hundred card transactions, not a six percent share of all payments. Nor does it mean those PayShap transfers would otherwise have gone on a card. Splitting dinner and paying for dinner at the restaurant are different jobs. The comparison is useful because it shows how much everyday behaviour a new payment option has to compete with."
+          },
+          {
+            "heading": "Where the friction lives",
+            "text": "The fee cliff doesn’t prove that pricing is why people use cards more. Acceptance and habit matter too: knowing how to send money to a friend is different from being able to use that same option at the till. But the extra cent makes one part of the problem visible. Faster transfer technology doesn’t automatically give customers a simple, predictable price. When you do need an instant transfer, look at the fee the app quotes for the exact amount before confirming. Comparing the network names alone won’t tell you what you’ll pay."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Discovery Bank bundled Platinum Transaction Account fee guide, effective September 2026",
+            "url": "https://www.discovery.co.za/wcm/discoverycoza/assets/bank/fees-guides/discovery-bank-platinum-transaction-bundled-fees.pdf"
+          },
+          {
+            "label": "Capitec 2026 transaction fee guide, PayShap section",
+            "url": "https://www.capitecbank.co.za/personal/transact/transact-fees/"
+          },
+          {
+            "label": "SARB governor’s payments speech, 2025 transaction counts in footnote 6",
+            "url": "https://www.resbank.co.za/content/dam/sarb/publications/speeches/speeches-by-governors/2026/kganyago-payments-conference-26.pdf#page=3"
+          }
+        ],
+        "stats": [
+          {
+            "value": "R1 → R5",
+            "label": "Discovery bundled Platinum: fee at R100 → R100.01"
+          },
+          {
+            "value": "R2 → R2",
+            "label": "Capitec cross-bank PayShap at the same amounts"
+          },
+          {
+            "value": "507m",
+            "label": "PayShap transactions in 2025"
+          }
+        ]
+      },
+      {
+        "tag": "Cold-chain logistics",
+        "title": "The thermometer told one story. The oranges told another.",
+        "deck": "Researchers matched shipping records to fruit inspections on a South Africa–Middle East route. A single temperature trace wasn’t enough to explain the condition of the oranges.",
+        "sections": [
+          {
+            "heading": "One number at loading",
+            "text": "A refrigerated container of South African oranges leaves with a clear setting on the paperwork: 4.5°C for the air the refrigeration unit supplies. A logger records temperatures every ten minutes. At the other end, an inspection can find something that isn’t on the thermostat: tiny depressions in the skins, known as peel pitting. It’s tempting to pull up the temperature trace and look for the moment things went wrong."
+          },
+          {
+            "heading": "The trace wasn’t the whole story",
+            "text": "Stellenbosch University researchers linked temperature and arrival-quality records for 252 containers across the 2023 to 2025 export seasons. They tested, among other measures, how much heat built up above their chosen threshold and how large the worst warm excursion was. In their analysis that pooled the seasons and took account of other factors, neither of those measures nor trip duration was associated with whether pitting showed up. The year and port groups showed clearer associations. Transit time did matter in some other analyses, so the result isn’t that time in transit never matters."
+          },
+          {
+            "heading": "Don’t blame the port just yet",
+            "text": "A port code can stand in for more than a location. It can pick up differences in how shipments are routed or handled, or differences in the mix of fruit that moves through those ports. The study used historical shipments rather than deliberately sending identical loads along different routes. It can show where patterns appear, not which handling step caused a particular orange to pit. And a refrigeration setting isn’t a reading of the temperature inside the fruit. Those are different measurements, even if they look like interchangeable numbers on a dashboard. The researchers also point to conditions that an air reading alone may miss."
+          },
+          {
+            "heading": "Build a timeline, not just a chart",
+            "text": "South Africa’s Perishable Products Export Control Board treats cold-chain monitoring as part of a wider inspection and handling process. A practical next step for anyone investigating a poor arrival is to line up the logger trace with loading, actual departure, arrival and the receiver’s inspection, then compare like shipments. That makes it possible to ask a sharper question: did the problem start before the vessel sailed, at sea, or somewhere the logger couldn’t see? The value of the temperature trace is that it helps narrow the investigation. It doesn’t replace it."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Ngwenya, Goedhals-Gerber & Louw: methods and pooled results, Table 3",
+            "url": "https://jtscm.co.za/index.php/jtscm/article/view/1416/2518"
+          },
+          {
+            "label": "PPECB operations report: cold-chain management and inspections",
+            "url": "https://annualreports.ppecb.com/2526/departmental-reports/operations-report.html"
+          }
+        ],
+        "stats": [
+          {
+            "value": "252",
+            "label": "Matched shipment and inspection records"
+          },
+          {
+            "value": "4.5°C",
+            "label": "Delivery-air setpoint, not the fruit temperature"
+          },
+          {
+            "value": "10 min",
+            "label": "Interval between logger readings"
+          }
+        ]
+      },
+      {
+        "tag": "Applied AI",
+        "title": "Why a cyclone forecaster wants 50 answers",
+        "deck": "A weather model can draw one convincing line across the ocean. An experimental cyclone model does something more useful: it shows 50 ways the same storm might unfold.",
+        "sections": [
+          {
+            "heading": "One storm, several possible landfalls",
+            "text": "In March 2025, Cyclone Alfred was over the Coral Sea. In a replay published by Google DeepMind, an experimental model put substantial likelihood on a landfall somewhere along the Queensland coast. Its average forecast track also anticipated weakening and a landfall near Brisbane about a week later. It’s a striking example, but one good call doesn’t make a reliable forecaster. The more useful thing to look at is the set of tracks surrounding that average."
+          },
+          {
+            "heading": "The map is a bundle of alternatives",
+            "text": "A cyclone’s future depends on where the surrounding air steers it, and on what happens in the storm itself. Small differences can make the paths diverge. The Weather Lab model generates 50 possible scenarios, each extending up to 15 days. Imagine a fan of lines rather than a pin marking where the storm will go. If the lines run close together you see more agreement within the model; if they fan out, the single middle line hides real disagreement between its scenarios. Neither pattern guarantees the actual storm will stay inside that fan."
+          },
+          {
+            "heading": "What the result actually tested",
+            "text": "In DeepMind’s own retrospective evaluation of 2023 and 2024 storms in the North Atlantic and eastern North Pacific, its five-day forecast tracks averaged 140 kilometres closer to the observed cyclone positions than the European Centre’s global physics-based ensemble. That’s a result for track error in those test basins, not proof every storm call is better. It doesn’t tell you how much rain your street will get, and it’s not the same thing as beating an official forecast assembled by meteorologists from several sources. It also leaves open how the model performs in other basins or in a season unlike the two it was tested against."
+          },
+          {
+            "heading": "Read the disagreement",
+            "text": "At launch, the US National Hurricane Center’s forecasters could see the experimental forecasts alongside physics-based models and observations. That placement is the useful part: it gave the humans another signal rather than replacing the decision. To see why it matters, look at the published forecast examples and compare a tight bundle of tracks with a widely spread one. Ask what you would miss if the map only kept the average line. For real decisions, though, follow the official forecasts and warnings; Weather Lab labels its predictions as experimental."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Google DeepMind: cyclone examples, evaluation and limitations",
+            "url": "https://deepmind.google/blog/how-were-supporting-better-tropical-cyclone-prediction-with-ai/"
+          },
+          {
+            "label": "US National Hurricane Center: official products and warnings",
+            "url": "https://www.nhc.noaa.gov/"
+          }
+        ],
+        "stats": [
+          {
+            "value": "50",
+            "label": "Possible scenarios per forecast"
+          },
+          {
+            "value": "15 days",
+            "label": "Maximum forecast horizon"
+          },
+          {
+            "value": "140 km",
+            "label": "Average day-five track-error improvement in the published internal test"
+          }
+        ]
+      }
+    ]
   },
   "2026-12-11": [
     {
@@ -260,6 +407,43 @@
       "title": "The 3D printer that makes parts for more 3D printers",
       "url": "https://formlabs.com/blog/25-unexpected-3d-printing-use-cases/",
       "note": "Scroll to “3D Printing 3D Printers.” Formlabs uses a Fuse 1 to make nylon parts for the machines it ships. It’s a good example of when printing beats tooling: small runs, intricate parts, and designs that may still change."
+    }
+  ],
+  "2026-12-12": [
+    {
+      "tag": "Logistics",
+      "source": "Panama Canal Authority",
+      "title": "How the Panama Canal makes a ship climb",
+      "note": "A ship crossing Panama doesn’t stay at sea level. The canal raises it 26 metres to a freshwater lake, using gravity to move the water.",
+      "url": "https://pancanal.com/en/history-of-the-panama-canal/"
+    },
+    {
+      "tag": "Cyber defence",
+      "source": "GitHub",
+      "title": "What GitHub did with its own mountain of security alerts",
+      "note": "Detecting a leaked credential is the easy part of this story. The hard part was finding the people who could fix it and deciding which alerts actually mattered.",
+      "url": "https://github.blog/security/application-security/how-github-used-secret-scanning-to-reach-inbox-zero/"
+    },
+    {
+      "tag": "Chip engineering",
+      "source": "ASML",
+      "title": "The machine that shoots tin droplets 50,000 times a second",
+      "note": "One laser pulse flattens a tiny drop of molten tin. A second turns it into plasma. ASML explains why making light is its own engineering problem.",
+      "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+    },
+    {
+      "tag": "Energy business",
+      "source": "International Energy Agency",
+      "title": "Why grid batteries are being built to last longer",
+      "note": "The interesting shift is what buyers want a battery to do: move midday electricity into the evening, not just steady the grid for short bursts.",
+      "url": "https://www.iea.org/commentaries/battery-storage-is-scaling-up-and-taking-on-a-larger-system-role"
+    },
+    {
+      "tag": "Space engineering",
+      "source": "NASA",
+      "title": "Why Webb’s first look at one star showed 18",
+      "note": "It looks like a mistake until you realise each dot comes from a different mirror. NASA shows the first image and explains how engineers used it to align the telescope.",
+      "url": "https://science.nasa.gov/blogs/webb/2022/02/11/photons-received-webb-sees-its-first-star-18-times/"
     }
   ]
 }
