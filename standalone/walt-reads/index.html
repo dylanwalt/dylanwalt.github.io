@@ -16,6 +16,23 @@
 
 .interest{grid-column:2/-1;display:flex;flex-wrap:wrap;align-items:center;gap:6px 11px;padding:2px 0 0;color:#454545;font-size:.75rem}.interest-label{font-weight:650}.interest-slider{display:inline-flex;align-items:center;gap:5px;min-height:35px}.interest-range{position:relative;width:125px;height:30px;display:flex;align-items:center;justify-content:space-between;isolation:isolate}.interest-range input{position:absolute;z-index:2;inset:0;width:100%;height:100%;margin:0;cursor:pointer;opacity:0;touch-action:pan-y}.interest-range:focus-within{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}.stars{pointer-events:none;display:flex;align-items:center;justify-content:space-around;width:100%;padding:0 3px}.stars span{font-size:1.13rem;color:#525252}.interest-status{font-size:.71rem;min-width:51px;color:#555}.interest-label,.interest-status{white-space:nowrap}.reset-score,.zero-score,.share-scores{font:600 .73rem var(--sans);color:inherit;background:none;border:1px solid #c8c6c2;border-radius:3px;padding:5px 8px;min-height:29px;cursor:pointer}.reset-score:hover,.zero-score:hover,.share-scores:hover{border-color:currentColor}.zero-score[aria-pressed=true]{background:#252525;color:#fff;border-color:#252525}.rating-copy{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:15px 0 7px;color:#505050;font-size:.76rem}.rating-copy textarea{width:100%;min-height:95px;background:#fff;color:#222}.score-status{line-height:1.5}.original-rating{padding:8px 14px;border:1px solid var(--line);border-top:0}.original-rating .interest{gap:6px 10px}.storypage .original-rating{border:1px solid var(--line);margin-top:18px}.story .interest{margin-top:-4px}.rating-copy .share-scores[disabled]{opacity:.5;cursor:default}.rating-copy .share-scores[disabled]:hover{border-color:#c8c6c2}
 @media(max-width:650px){.interest{gap:2px 6px}.interest-range{width:103px}.interest-label{font-size:.68rem}.interest-status{font-size:.66rem;min-width:auto}.reset-score,.zero-score{font-size:.66rem;padding:4px 6px}.story .interest{grid-column:2/-1}}
+
+.read-visual{margin:24px 0 31px;padding:14px 0 12px;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);min-width:0}
+.read-visual h3{font:400 clamp(1.2rem,3vw,1.6rem) var(--serif);margin:5px 0 10px}
+.read-visual .rv-stage{position:relative;background:#e9e7e2;overflow:hidden;height:clamp(142px,28vw,220px);margin:0 0 11px}
+.read-visual .rv-stage[hidden],.read-visual .rv-play[hidden]{display:none}
+.read-visual canvas{width:100%;height:100%;display:block}
+.read-visual .rv-play{position:absolute;bottom:8px;right:8px;padding:0 12px;min-height:44px;font:650 .75rem var(--sans);background:#faf9f6;border:1px solid var(--ink);color:var(--ink);cursor:pointer}
+.read-visual .rv-current{position:absolute;bottom:9px;left:8px;max-width:calc(100% - 104px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:5px 8px;background:#faf9f6;color:#202020;font:650 .73rem var(--sans);pointer-events:none}
+.read-visual .rv-play:focus-visible{outline:2px solid #111;outline-offset:2px}
+.read-visual .rv-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;list-style:none;padding:0;margin:0}
+.read-visual .rv-list li{padding:9px 10px;border-left:3px solid #aaa;background:#eae8e3;overflow-wrap:anywhere}
+.read-visual .rv-list li[data-active]{border-color:#161616;background:#d7d4cd}
+.read-visual .rv-list strong{font:700 .75rem var(--sans);display:block}
+.read-visual .rv-list span,.read-visual figcaption{display:block;font:.83rem/1.55 var(--sans);color:#444}
+.read-visual figcaption{margin-top:9px}
+@media(max-width:440px){.read-visual .rv-list{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 </head>
 <body>
@@ -128,6 +145,27 @@ function priceChart(p){
  });
  outer.append(g,controls,output,element('figcaption','',p.caption));select(Math.max(0,ix));return outer;
 }
+
+// Originals can contain up to two editorial illustrations. Each retains a text fallback.
+function originalVisual(v){
+ if(!v||!['flow','compare'].includes(v.kind)||typeof v.title!=='string'||!v.title.trim()||typeof v.caption!=='string'||!v.caption.trim()||!Array.isArray(v.steps))return null;
+ const steps=v.steps.filter(s=>s&&typeof s.label==='string'&&s.label.trim()&&typeof s.note==='string'&&s.note.trim());
+ if(steps.length<2||steps.length>4||(v.kind==='compare'&&steps.length!==2))return null;
+ const f=element('figure','read-visual');const label=element('p','eyebrow',v.kind==='compare'?'Illustrated comparison':'Illustrated sequence');
+ const stage=element('div','rv-stage');stage.hidden=true;
+ const canvas=element('canvas');canvas.setAttribute('aria-hidden','true');
+ const play=element('button','rv-play','Play');play.type='button';play.hidden=true;
+ play.setAttribute('aria-label','Play illustration: '+v.title);
+ const current=element('span','rv-current');current.setAttribute('aria-hidden','true');
+ stage.append(canvas,current,play);
+ const list=element('ol','rv-list');const cells=steps.map((s,i)=>{
+   const li=element('li');li.append(element('strong','',(i+1)+'. '+s.label),element('span','',s.note));list.append(li);return li;
+ });
+ f.append(label,element('h3','',v.title),stage,list,element('figcaption','',v.caption));
+ f.articleVisual={kind:v.kind,title:v.title,steps,cells,stage,canvas,play,current};
+ return f;
+}
+
 function originalPage(date,o,i=0){
  const target=el('original-page');target.hidden=false;
  document.querySelector('.mast').hidden=true;document.querySelector('.nav').hidden=true;el('reads').hidden=true;
@@ -136,7 +174,14 @@ function originalPage(date,o,i=0){
  target.append(back,element('p','eyebrow','Walt Reads Original  /  '+o.tag),element('h1','',o.title),element('p','deck',o.deck),element('p','meta byline','By Scout  ·  Inspired by David Walt  ·  '+fmt(date)));
  if(o.stats?.length){const facts=element('div','factline');for(const f of o.stats){const x=element('div');x.append(element('strong','big',f.value),element('span','meta',f.label));facts.append(x);}target.append(facts);}
  if(o.chart?.points?.length>=2){const plate=element('div','market-art');plate.hidden=true;const can=element('canvas');can.setAttribute('aria-hidden','true');const m=element('button','motion');m.type='button';m.setAttribute('aria-label','Pause market illustration');plate.append(can,m,element('p','','Closing prices · Three.js illustration'));target.append(plate,priceChart(o.chart));document.dispatchEvent(new CustomEvent('market-art',{detail:{plate,can,m,values:o.chart.points.map(x=>x.value)}}));}
- const body=element('div','articlebody');for(const s of o.sections){body.append(element('h2','',s.heading),element('p','',s.text));}target.append(body);
+ const body=element('div','articlebody');
+ const visuals=(Array.isArray(o.visuals)?o.visuals:[]).filter(v=>v&&Number.isSafeInteger(v.section)&&v.section>=0&&v.section<o.sections.length).map(v=>({section:v.section,node:originalVisual(v)})).filter(v=>v.node).slice(0,2);
+ o.sections.forEach((s,j)=>{
+   body.append(element('h2','',s.heading));
+   for(const paragraph of String(s.text).split(/\r?\n\s*\r?\n/).filter(p=>p.trim()))body.append(element('p','',paragraph));
+   for(const v of visuals)if(v.section===j)body.append(v.node);
+ });
+ target.append(body);for(const v of visuals)document.dispatchEvent(new CustomEvent('original-visual',{detail:v.node}));
  if(o.sources?.length){const refs=element('ol','references');for(const s of o.sources){const safe=httpsUrl(s.url);if(!safe)continue;const li=element('li');const a=element('a','',s.label);a.href=safe;li.append(a);refs.append(li);}target.append(element('p','kicker','Sources'),refs);}
  if(o.chart)target.append(element('p','source-note','This is an analysis of a historical price move, not investment advice.'));const ratingBox=element('div','original-rating');ratingBox.append(itemRating(date,o,i?'original-'+(i+1):'original'),copyRatings(date));target.append(ratingBox);
  document.title=o.title+' · Walt Reads';
@@ -230,6 +275,101 @@ document.addEventListener('market-art',async ({detail:d})=>{
  }catch{d.plate.hidden=true;}
 });
 
+
+const queuedOriginalVisuals=new WeakSet();
+let readVisualThree;
+const acquireVisualThree=()=>readVisualThree??=(import('three').catch(()=>import('https://unpkg.com/three@0.180.0/build/three.module.js')));
+function wireOriginalVisual(figure){
+ if(!figure?.articleVisual||queuedOriginalVisuals.has(figure))return;
+ queuedOriginalVisuals.add(figure);
+ // Root margin preloads a nearby illustration; actual playback is gated by true visibility.
+ const near=new IntersectionObserver(entries=>{
+   if(!entries[0].isIntersecting)return;
+   near.disconnect();
+   drawOriginalVisual(figure.articleVisual).catch(()=>{figure.articleVisual.stage.hidden=true;});
+ },{rootMargin:'180px 0px'});
+ near.observe(figure);
+}
+document.addEventListener('original-visual',e=>wireOriginalVisual(e.detail));
+document.querySelectorAll('.read-visual').forEach(wireOriginalVisual);
+async function drawOriginalVisual(v){
+ const T=await acquireVisualThree();
+ const renderer=new T.WebGLRenderer({canvas:v.canvas,alpha:true,antialias:true});
+ renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setClearColor(0,0);renderer.outputColorSpace=T.SRGBColorSpace;
+ const scene=new T.Scene(),camera=new T.OrthographicCamera(-4,4,2,-2,.1,50);
+ camera.position.set(3.6,6.1,9.2);camera.lookAt(0,0,0);
+ scene.add(new T.HemisphereLight(0xffffff,0xa1a1a1,2.2));
+ const light=new T.DirectionalLight(0xffffff,2.3);light.position.set(-3,6,5);scene.add(light);
+ const material=colour=>new T.MeshStandardMaterial({color:colour,roughness:.81});
+ const gray=material(0xb0aea9),dark=material(0x242424),paper=material(0xeeeae0),track=material(0x858480);
+ const mesh=(geometry,mat,x,y,z)=>{const m=new T.Mesh(geometry,mat);m.position.set(x,y,z);scene.add(m);return m};
+ mesh(new T.BoxGeometry(7.2,.10,3.1),paper,0,-.10,0);
+ const spots=v.steps.map((_,i)=>v.kind==='compare'?new T.Vector3(0,0,i===0?-.77:.77):new T.Vector3(-2.55+i*(5.1/(v.steps.length-1)),0,0));
+ const disks=[],tokens=[];
+ const trackBar=(a,b,y)=>{
+   const dx=b.x-a.x,dz=b.z-a.z;
+   const m=mesh(new T.BoxGeometry(Math.hypot(dx,dz),.028,.08),track,(a.x+b.x)/2,y,(a.z+b.z)/2);m.rotation.y=-Math.atan2(dz,dx);
+ };
+ if(v.kind==='compare'){
+  for(const p of spots){
+    trackBar(new T.Vector3(-2.50,0,p.z),new T.Vector3(2.50,0,p.z),-.02);
+    mesh(new T.BoxGeometry(.10,.11,.43),gray,-2.5,.05,p.z);
+    mesh(new T.BoxGeometry(.10,.11,.43),gray,2.5,.05,p.z);
+    tokens.push(mesh(new T.BoxGeometry(.45,.22,.35),dark,-2.5,.14,p.z));
+  }
+ }else{
+  for(let i=1;i<spots.length;i++)trackBar(spots[i-1],spots[i],-.018);
+  for(const p of spots)disks.push(mesh(new T.CylinderGeometry(.47,.59,.21,28),gray,p.x,.08,p.z));
+  tokens.push(mesh(new T.BoxGeometry(.48,.25,.42),dark,spots[0].x,.32,0));
+ }
+ let playing=false,visible=false,raf=0,last=0,elapsed=0,active=-2;
+ const chapterLength=1250,total=chapterLength*v.steps.length;
+ const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
+ const ease=n=>n*n*(3-2*n);
+ function draw(){
+   const k=Math.min(v.steps.length-1,Math.floor(elapsed/chapterLength));
+   const progress=clamp((elapsed-k*chapterLength)/chapterLength,0,1);
+   if(k!==active){
+    active=k;v.current.textContent=(k+1)+' / '+v.steps[k].label;v.cells.forEach((cell,i)=>cell.toggleAttribute('data-active',i===k));
+   }
+   if(v.kind==='compare')tokens.forEach((token,i)=>{
+      token.position.x=-2.5+5*(i<k?1:i===k?ease(progress):0);
+      token.material=i===k?dark:gray;
+   });
+   else{
+     disks.forEach((disc,i)=>{disc.material=i===k?dark:gray;disc.scale.y=i===k?1.35:1;});
+     const here=spots[k],next=spots[Math.min(k+1,spots.length-1)];
+     tokens[0].position.x=here.x+(next.x-here.x)*ease(clamp((progress-.48)/.52,0,1));
+   }
+   renderer.render(scene,camera);
+ }
+ function size(){
+   const w=v.stage.clientWidth,h=v.stage.clientHeight;if(!w||!h)return;
+   const a=w/h,half=Math.max(1.75,3.9/a);
+   camera.left=-a*half;camera.right=a*half;camera.top=half;camera.bottom=-half;
+   camera.updateProjectionMatrix();renderer.setSize(w,h,false);draw();
+ }
+ function labels(){
+   const label=playing?'Pause':elapsed>=total?'Replay':'Play';
+   v.play.textContent=label;v.play.setAttribute('aria-label',label+' illustration: '+v.title);
+ }
+ function tick(now){
+   raf=0;if(!playing||!visible||document.hidden){last=0;return;}
+   elapsed=Math.min(total,elapsed+(last?Math.min(80,now-last):0));last=now;draw();
+   if(elapsed>=total){playing=false;labels();}sync();
+ }
+ function sync(){
+   if(playing&&visible&&!document.hidden){if(!raf)raf=requestAnimationFrame(tick);}
+   else{last=0;if(raf){cancelAnimationFrame(raf);raf=0;}}
+ }
+ v.play.onclick=()=>{if(!playing&&elapsed>=total)elapsed=0;playing=!playing;labels();sync();};
+ // No autoplay even without the reduced-motion system preference.
+ reduced.addEventListener('change',()=>{if(reduced.matches){playing=false;labels();sync();}});
+ new ResizeObserver(size).observe(v.stage);
+ new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();}).observe(v.stage);
+ document.addEventListener('visibilitychange',sync);
+ v.stage.hidden=false;v.play.hidden=false;labels();size();
+}
 </script>
 </body>
 </html>
