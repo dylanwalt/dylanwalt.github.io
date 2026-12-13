@@ -370,6 +370,243 @@
           }
         ]
       }
+    ],
+    "2026-12-13": [
+      {
+        "tag": "South African business",
+        "title": "Why Vodacom still pays its power bill after buying private electricity",
+        "deck": "A deal with Eskom lets a business buy power for thousands of small sites. The innovation is in the settlement, not the socket.",
+        "sections": [
+          {
+            "heading": "The bill that does not go away",
+            "text": "A mobile network is a peculiar electricity customer. It has the buying power of a large industrial company, but much of its consumption is spread across thousands of small sites. A factory can negotiate around one large meter. A telecoms company may have to contend with numerous utilities and a great many small ones. Vodacom says it faced this problem across more than 15,000 low-voltage sites served by Eskom and municipal distributors. Buying electricity from an independent producer was one thing; making the purchase count against what it already paid at all those addresses was another.\n\nThe solution sounds like double billing. Vodacom’s participating sites still pay their normal utility bills. The company also pays for contracted electricity from a generator. Then it claims an energy refund from Eskom. Why build a market out of what sounds like an extra invoice? Because the duplicate-looking payments are how the arrangement preserves the old distribution relationships while making room for a new supplier."
+          },
+          {
+            "heading": "Follow the invoices, not the electrons",
+            "text": "Electricity flowing into the grid joins electricity from every other generator on it. Nobody needs to prove that an electron from the contracted solar farm reached a particular base station. What can be proved is how much eligible power the generator put on the network and how much participating sites used, in the relevant tariff periods. Those records, plus the power-purchase agreement and Eskom’s rules, determine what can be claimed after the fact.\n\nThe normal bill still pays the local utility for service. The contract makes the private power producer a seller with an identifiable customer. The refund reconciles eligible energy rather than waving away the costs of poles, wires and having power available when the private generator is not producing. Eskom also sets different refund rates depending on where the customer sits. A kilowatt-hour bought privately is therefore not automatically worth the full retail price on a municipal invoice."
+          },
+          {
+            "heading": "Why not just put solar on every site?",
+            "text": "On-site generation can make excellent sense where there is room for panels, a good solar resource and a load that matches daytime production. With storage and correctly designed equipment it can also keep a site running through an outage. But each installation has its own roof or plot, permissions, upkeep and financing. A national fleet of small sites does not magically become one factory because it is owned by one firm.\n\nVirtual wheeling lets the customer contract for generation built elsewhere and spread the purchase across eligible sites. It does not keep a tower running when the line feeding it fails; batteries or other backup still perform that job. The two investments solve different problems. One changes where an organisation buys its electricity. The other changes whether its equipment has electricity when the grid supply disappears."
+          },
+          {
+            "heading": "What the first year proved",
+            "text": "Vodacom and Eskom signed their first agreement in 2023. Commercial operation began in September 2025 and Vodacom says monthly refunds have been processed since November of that year. Its first-anniversary account covers September 2025 to August 2026. That is real evidence of settlement taking place, not just an announcement. The cited release does not tell us enough about the confidential purchase price, eligible volumes or total bills to calculate the return to shareholders.\n\nThe harder question is whether the next customer can do it more easily. Sites need suitable metering and records, and the claims have to survive validation; Eskom says claims with discrepancies are not processed until corrected or withdrawn. A cheaper generator on paper can still be a disappointing deal if too much output falls outside what the buyer can match and claim. For a company considering this route, the revealing starting point is a set of meter readings, not a headline price per unit."
+          },
+          {
+            "heading": "The test for a bigger market",
+            "text": "Virtual wheeling’s promise is to let a retailer, bank or telecoms operator add up loads that were too scattered to contract for conveniently. That could give a private power project a buyer big enough to support an investment without asking a municipality to rewrite every retail bill. But the useful scoreboard is mundane: whether a second or fiftieth buyer can get reliable meter data, predictable refunds and enough eligible energy to justify the work. Vodacom’s first year shows the machinery can settle real transactions. It does not yet tell us how cheaply others can use it."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Eskom: virtual wheeling and claims",
+            "url": "https://www.eskom.co.za/distribution/virtual-wheeling/"
+          },
+          {
+            "label": "Eskom: business rules",
+            "url": "https://www.eskom.co.za/distribution/wp-content/uploads/2025/04/Business-rules-for-Virtual-Wheeling-1.pdf"
+          },
+          {
+            "label": "Vodacom: first commercial year",
+            "url": "https://www.vodacom.com/news-article.php?articleID=17027"
+          }
+        ],
+        "stats": [
+          {
+            "value": "15,000+",
+            "label": "Low-voltage sites in Vodacom’s stated procurement challenge"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "Three entries, one purchase",
+            "caption": "Illustrative financial flows. Actual rates and metering rules determine the refund.",
+            "steps": [
+              {
+                "label": "Pay utility",
+                "note": "Each site settles its usual supply bill."
+              },
+              {
+                "label": "Pay generator",
+                "note": "The buyer pays for energy under its purchase agreement."
+              },
+              {
+                "label": "Claim refund",
+                "note": "Eskom reconciles qualifying metered energy."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Buying power versus keeping power",
+            "caption": "The two options answer different questions; some sites can use both.",
+            "steps": [
+              {
+                "label": "Virtual wheeling",
+                "note": "Changes the purchase and settlement across sites."
+              },
+              {
+                "label": "On-site backup",
+                "note": "Can supply a site when its grid connection cannot."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Retail logistics",
+        "title": "What an empty shoe shelf can’t tell you",
+        "deck": "Selling out of a size can mean customers love it. It can also mean the shop barely ordered it. Even the till can tell the wrong story.",
+        "sections": [
+          {
+            "heading": "Two shops, one empty shelf",
+            "text": "Imagine two shops that sell out of the same trainer in the same size. One had ten pairs and ran out by Saturday; the other received two and ran out on Thursday. The customer who arrives on Sunday sees the same thing. Yet the only conclusions that follow are that both shops sold what they had and that neither can serve that customer now. The empty shelf cannot tell you which shop had more unmet demand. It cannot even tell you how many people wanted the shoe after it sold out.\n\nThe manager must order next season’s stock anyway. A tempting shortcut is to split the next order in proportion to last season’s sales. That works best when customers had a real choice. Once some sizes sold out, past sales partly describe what the shop made available, not what people would have picked from a full range."
+          },
+          {
+            "heading": "The sale the till counts in the wrong column",
+            "text": "Consider a shopper who would choose a 9½ but buys a 10 because the 9½ is gone. The checkout records a sale in size 10; it does not record the missing first choice. A second shopper who would have bought the same 9½ but finds its neighbours uncomfortable walks out. That lost sale is invisible unless someone recorded the request. The third customer might find another model. To the manager looking only at the till, that can look like a win for one style and a vote of no confidence in the other.\n\nThis creates an awkward feedback loop. A small allocation produces a quick stockout. The stockout suppresses recorded sales in that size and may inflate them in the next size up or down. If the next order follows recorded sales mechanically, the original allocation can start to look justified even when it was the reason the numbers looked that way."
+          },
+          {
+            "heading": "How often will people compromise?",
+            "text": "In one study, Yi-Chun Akchen and Felipe Caro inferred that about a quarter of unmet demand spilled over into adjacent sizes of the same style in a large footwear retailer’s data. The researchers used a model to infer preferences shoppers did not reveal directly at the till. In another study, Songtao Li and colleagues used roughly 1.5m sales and inventory records across 217 stores, with more than 500 men’s footwear products. They estimated that 51.7% of unmet demand spilled into the two nearest sizes of the same style when those sizes were in stock.\n\nThose figures are not a range to apply to any retailer, and taking their average would not improve matters. They come from different data and methods. What they have in common is the finding that the sizes are not independent. An overstocked neighbouring size can capture a sale that a retailer would otherwise lose; it can also disguise a size the retailer is systematically underbuying. Neither study establishes the demand for any particular size in a different country or chain."
+          },
+          {
+            "heading": "What a buyer should ask to see",
+            "text": "The simplest improvement would be to put stock and sales on the same timeline. Start with how many pairs arrived, then note when each size was available, when it sold out and whether it was replenished. Compare the rate at which sizes sell while in stock, rather than counting pairs sold across a period in which some sizes could not be bought. Even that is not a clean test if weekends, markdowns or different customer traffic changed the mix. Matched shops and similar weeks produce a more useful comparison.\n\nThere is also a practical way to hear from people who left empty-handed. Record requests for missing sizes or offer a back-in-stock alert for the exact item. Those signals have biases: some people will not ask, others will request a reminder and never buy. But paired with actual stock history and test allocations, they tell a buyer something the checkout cannot."
+          },
+          {
+            "heading": "A better reason to send the third pair",
+            "text": "A retailer needn’t carry every size in every shop. Each box ties up money and can end up on clearance. The choice is whether an extra pair is likelier to prevent a lost sale than to sit until markdown. That differs for a commuter shoe customers will try in an adjacent size and a running shoe they will not. A small allocation test can answer this better than another season of sending the same mix and calling whatever sold a measure of what people wanted."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Akchen and Caro: On Size Substitution",
+            "url": "https://escholarship.org/uc/item/1138s8fn"
+          },
+          {
+            "label": "Li et al.: sales and stockouts in footwear",
+            "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3696682"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 0,
+            "kind": "compare",
+            "title": "The same empty shelf",
+            "caption": "Illustrative cases, not measurements. Both shelves are empty, but the initial stocks differed.",
+            "steps": [
+              {
+                "label": "Shop A",
+                "note": "Ten pairs arrived and ten sold."
+              },
+              {
+                "label": "Shop B",
+                "note": "Two pairs arrived and two sold."
+              }
+            ]
+          },
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "Where the first choice goes",
+            "caption": "A schematic showing what the till records, not the probability of each outcome.",
+            "steps": [
+              {
+                "label": "Preferred fit gone",
+                "note": "A shopper’s first choice cannot be bought."
+              },
+              {
+                "label": "Neighbour sold",
+                "note": "The checkout records the other size."
+              },
+              {
+                "label": "Or no sale",
+                "note": "A shopper who leaves may never appear in the data."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Cybersecurity defence",
+        "title": "A better front door still needs a lost-key policy",
+        "deck": "Passkeys make it harder to hand a login secret to the wrong website. The promises a company makes about account recovery determine how much of that protection survives.",
+        "sections": [
+          {
+            "heading": "The secret you never type",
+            "text": "Most people think of a stronger login as an extra thing to type. A password is followed by a six-digit code; the account now feels better defended. That is an improvement over a password alone in many situations, but the user still has to judge where the code belongs. The code is valid proof only because the service will accept it for a brief period, not because it carries a record of the website to which the person typed it.\n\nA passkey changes the division of labour. The person can unlock a credential with a fingerprint, a face or a device PIN as supported by their setup. Software does the website check. Instead of sending a memorised secret, the device uses a private key to prove that it holds a credential associated with the correct service. The service stores a corresponding public key; the biometric, if used, is a local unlocking mechanism, not a face scan that the website needs to receive."
+          },
+          {
+            "heading": "What the site actually checks",
+            "text": "At registration the service associates the public part of the credential with the account. At sign-in it sends a fresh challenge. The authenticator signs that challenge using the private key, and the service checks the signature and that the response belongs to the intended service. A copied response is not a reusable password. And a lookalike address does not get the browser to offer the credential for the genuine site simply by looking convincing.\n\nNIST describes this as binding the proof to the verifier’s name. In everyday terms, the identity of the website is part of the check, not a decision left entirely to a person in a hurry. That is the security improvement a nicer-looking login screen cannot deliver on its own. It also explains the limit: this protects the authentication step. It does not promise that a person will never approve an unwanted transaction or that a compromised device or stolen existing session is harmless."
+          },
+          {
+            "heading": "The day the phone disappears",
+            "text": "Now suppose a customer loses the one phone they are accustomed to using. If the credential is synchronised and the customer has another trusted device, they may be able to continue with far less disruption. It is a strong argument for offering synced passkeys to ordinary customers: fewer genuine lockouts mean less pressure to invent an exception at the help desk. But the customer’s ability to regain the sync account matters too. The convenience is not entirely free of dependency.\n\nFor a very sensitive job, an organisation may instead prefer credentials that are not exportable from the authenticator. NIST’s highest assurance level requires non-exportable keys. That gives up some of the convenience of synchronisation, and someone has to plan for damaged hardware, departing employees and devices left in taxis. The sensible question is not whether one kind of key is always superior. It is which failure the organisation can handle without undoing the security it paid for."
+          },
+          {
+            "heading": "The help desk is part of the design",
+            "text": "A website can offer excellent sign-in protection and still make it routine to regain account access via a substantially weaker check. From the customer’s point of view there is one account; from the operator’s point of view, login, recovery and permissions may be handled by three different teams. The technology changes the odds only if those teams agree what level of proof matters for the actions the account can take.\n\nThe alternative is not to strand everyone who loses a device. It is to set up recovery while the user still has access: support an independent backup method suitable for the account, notify users of important credential changes, and add review when a recovery request would give someone sensitive access. The FIDO Alliance’s guidance treats recovery as a design decision rather than an afterthought. For an employer, rehearsing the lost-device case is more informative than counting how many staff enrolled in passkeys."
+          },
+          {
+            "heading": "What to put in the progress report",
+            "text": "A useful rollout report would show how many people actually use the stronger method, how often they need recovery, and how often that recovery falls back to a weaker route. It would also separate account entry from high-risk actions such as changing a beneficiary. The first decision is whether this is the right user; the second is whether this is the right transaction. A better login is worth building. It earns its keep when people can lose their keys without the organisation losing its standards."
+          }
+        ],
+        "sources": [
+          {
+            "label": "NIST: authentication, phishing resistance and recovery",
+            "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+          },
+          {
+            "label": "FIDO Alliance: replacing passwords and one-time codes",
+            "url": "https://fidoalliance.org/wp-content/uploads/2024/07/FIDO_EDWG_Displace-password-OTP-authentication-with-passkeys-FINAL_Approved.docx.pdf"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "A proof, not a password",
+            "caption": "Simplified sign-in. The service verifies proof without receiving the private key.",
+            "steps": [
+              {
+                "label": "New challenge",
+                "note": "The service sends a fresh request."
+              },
+              {
+                "label": "Device signs",
+                "note": "The credential is bound to the intended service."
+              },
+              {
+                "label": "Service verifies",
+                "note": "The public key checks the signed response."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "If a device is lost",
+            "caption": "Simplified trade-off; actual recovery depends on service and account settings.",
+            "steps": [
+              {
+                "label": "Synced passkey",
+                "note": "An existing trusted device can make continuity easier."
+              },
+              {
+                "label": "Device-bound key",
+                "note": "Access without that key depends on a planned backup or recovery."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -444,6 +681,43 @@
       "title": "Why Webb’s first look at one star showed 18",
       "note": "It looks like a mistake until you realise each dot comes from a different mirror. NASA shows the first image and explains how engineers used it to align the telescope.",
       "url": "https://science.nasa.gov/blogs/webb/2022/02/11/photons-received-webb-sees-its-first-star-18-times/"
+    }
+  ],
+  "2026-12-13": [
+    {
+      "tag": "Logistics",
+      "source": "Port of Rotterdam",
+      "title": "What happens when a ship plugs into the quay",
+      "note": "Shore power lets a ship switch off its onboard generators while berthed. The port explains what it takes to make that simple-sounding change work.",
+      "url": "https://www.portofrotterdam.com/en/port-future/energy-transition/ongoing-projects/shore-power-rotterdam"
+    },
+    {
+      "tag": "Internet infrastructure",
+      "source": "Cloudflare Radar",
+      "title": "When four subsea cables failed off Africa",
+      "note": "The traffic charts show how the same regional disruption could look very different from one country to the next.",
+      "url": "https://blog.cloudflare.com/undersea-cable-failures-cause-internet-disruptions-across-africa-march-14-2024/"
+    },
+    {
+      "tag": "Applied AI",
+      "source": "Google Research",
+      "title": "How to forecast a flood on a river without a gauge",
+      "note": "Two models tackle different problems: how much water will pass down the river and which land it may cover. Google explains why urban flash floods required a different approach.",
+      "url": "https://blog.google/innovation-and-ai/technology/research/flood-prediction-ai/"
+    },
+    {
+      "tag": "Engineering",
+      "source": "European Space Agency",
+      "title": "The satellite that sees wood through leaves",
+      "note": "Counting leaves is not the same as measuring forest carbon. ESA shows how long-wavelength radar helps estimate the wood under the canopy, with early results from central Africa.",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/biomass/esa-s-biomass-goes-live-with-data-now-open-to-all"
+    },
+    {
+      "tag": "South African business",
+      "source": "South African Reserve Bank",
+      "title": "Where old rand notes go to die",
+      "note": "The Reserve Bank describes the less visible side of cash: how banknotes and coins are produced, distributed and eventually destroyed.",
+      "url": "https://www.sarb.co.za/en/home/what-we-do/banknotes-and-coin/Banknotes-and-coins-production"
     }
   ]
 }
