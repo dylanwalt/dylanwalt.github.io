@@ -175,4 +175,12 @@ if (await exists(path.join(waltReadsSource, "index.html"))) {
   }
 }
 
+// Aqua Rush: publish only the self-contained concept page.
+const aquaRushSource = path.join(root, "aqua-rush", "index.html");
+if (await exists(aquaRushSource)) {
+  const aquaRushDist = path.join(dist, "aqua-rush");
+  await mkdir(aquaRushDist, { recursive: true });
+  await cp(aquaRushSource, path.join(aquaRushDist, "index.html"));
+}
+
 console.log(`Exported ${sites.length} sites to ${path.relative(root, dist)}.`);
