@@ -607,6 +607,287 @@
           }
         ]
       }
+    ],
+    "2026-12-14": [
+      {
+        "tag": "South African business",
+        "title": "Tiger Brands sold more for less. Its shares jumped 11%.",
+        "deck": "The reported sales figure fell. A trip down the rice aisle explains why that was not the whole story.",
+        "sections": [
+          {
+            "heading": "A strange sort of bad news",
+            "text": "On November 26th Tiger Brands reported that annual revenue had fallen from R34.39bn to R34.23bn. By the Johannesburg close its shares had risen from R267.03 to R297.46. A company best known for things that sit in kitchen cupboards had just shed sales and added 11.4% to its share price in one session. Both facts are true. They are not, by themselves, an explanation of each other.\n\nThe useful place to begin is not with the share price but with the word “sales”. Tiger supplied two ways to read it. One tells you how many rand the reported business took in. The other asks how the products and businesses it still counts on performed against a comparable set last year. That distinction can sound like an accountant’s footnote. In this instance it changes the sign."
+          },
+          {
+            "heading": "What stayed on the shelf",
+            "text": "The reported figure includes turnover from the businesses and products in each year’s accounts. Tiger’s comparable calculation excludes disposed businesses and discontinued products from the comparison. On that basis, it says sales rose 3.3%, from R32.34bn to R33.40bn. Its comparable sales volume was up 4.5%, while its measure of prices fell 1.2%. The extra volume was sufficient to outweigh the price decline.\n\nNeither ruler is fraudulent, and neither does both jobs. If you want to know how much revenue was booked, use the reported totals. If you want to know whether the continuing range generated more sales on the company’s stated basis, use the comparable ones. The latter is management’s pro-forma measure, not a replacement for the accounts. How much credence to give it depends on what has been removed and why."
+          },
+          {
+            "heading": "The economics of a bag of rice",
+            "text": "Grains shows the mechanism more clearly than the group total. Tiger reported 7.3% more volume and 9.5% lower prices in that segment. It attributed the price decline to softer commodity prices and described managing shelf prices in hot cereals and rice to compete. In the same segment, operating margin went from 10.4% to 16.2%.\n\nCharging less and earning a larger operating margin can coexist. A food manufacturer does not pay a constant cost for every bag. Commodity inputs can become cheaper. The rent and some of the other expenses of keeping a factory running do not rise one-for-one with the number of bags it makes. If the plant can use spare capacity, selling more can spread some of those costs. And a company can sell more of products that earn it better margins, even as its overall selling-price measure falls.\n\nAll three are relevant here. Tiger points to cheaper inputs, higher throughput and a more favourable product mix in Grains. The results do not let us isolate how much margin came from each. A future price cut made while input costs are rising might tell a different story."
+          },
+          {
+            "heading": "What the market does and doesn’t tell us",
+            "text": "The broader market rose too. Sharenet’s session report puts the All Share up 1.8% and the food-producers index up 5.69%. The latter is a useful reminder that the sector had a strong day, not a clean comparison portfolio: it is a sector index, not an index built solely out of unaffected peers. Tiger’s larger move is nevertheless notable. At group level its operating margin of 12.6% topped the 12% guidance the company cited.\n\nOne plausible reading is that investors found more in the stronger operations than they lost in the reported revenue headline. Another is that a broadly positive session helped amplify the reaction. The tape does not give an independent tally of motives, and a rising share price cannot establish that any particular strategy will keep working. It captures what people were willing to pay that afternoon, not a verdict on the next crop or the next pricing decision."
+          },
+          {
+            "heading": "The numbers to watch next",
+            "text": "The more revealing follow-up is whether volume and margins hold together when commodity prices stop helping. If the additional bags reflect lasting shelf competitiveness, a portion of the improvement can persist even as some cost savings fade. If customers were mostly responding to low prices made possible by unusually favourable inputs, sustaining both gains will be harder. Watching reported revenue alone would obscure that distinction just as badly on the way down as it did on the way up.\n\nThere is a simple habit worth keeping. When a food company says it grew, ask which products it still sells, how many it sold and what it kept after running the factories. Then look at the share price. It is a much more interesting number once the other three make sense."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Tiger Brands audited results commentary",
+            "url": "https://www.tigerbrands-ir-digital.com/reports/2026/Tiger-Brands-AFS-2026/commentary.php"
+          },
+          {
+            "label": "Tiger Brands results announcement, November 26th",
+            "url": "https://www.sharedata.co.za/v2/scripts/SENS.aspx?id=567736"
+          },
+          {
+            "label": "Sharenet: November 26th JSE market report",
+            "url": "https://www.sharenet.co.za/der/index.php?date=20261126"
+          }
+        ],
+        "stats": [
+          {
+            "value": "+11.4%",
+            "label": "Tiger Brands share-price move on results day"
+          },
+          {
+            "value": "−0.5%",
+            "label": "Reported annual revenue"
+          },
+          {
+            "value": "+3.3%",
+            "label": "Comparable annual revenue"
+          }
+        ],
+        "chart": {
+          "title": "Tiger Brands: the results-day move",
+          "currency": "R",
+          "caption": "JSE closing prices, rand per share, 25–26 November 2026. The prior close is the 26 November close less the reported R30.43 daily move. Two session closes, not intraday data or a total-return series.",
+          "points": [
+            {
+              "label": "25 Nov",
+              "value": 267.03
+            },
+            {
+              "label": "26 Nov",
+              "value": 297.46,
+              "event": "Audited results published; +11.4% at the close"
+            }
+          ]
+        },
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "compare",
+            "title": "Two ways to count sales",
+            "caption": "The company’s reported and comparable figures answer different questions. The illustration does not encode their relative size.",
+            "steps": [
+              {
+                "label": "Reported",
+                "note": "Count what was booked in each year’s accounts."
+              },
+              {
+                "label": "Comparable",
+                "note": "Exclude disposed businesses and discontinued products from both years."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "flow",
+            "title": "From shelf to factory",
+            "caption": "One way a cheaper product can coexist with a better margin. Tiger reported several factors, not a measured contribution from each.",
+            "steps": [
+              {
+                "label": "Shelf price",
+                "note": "Lower prices can make rice and cereals more competitive."
+              },
+              {
+                "label": "More volume",
+                "note": "More packs move through the factories."
+              },
+              {
+                "label": "Unit economics",
+                "note": "Throughput, cheaper inputs and product mix can support margin."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Logistics",
+        "title": "Why being early can cost a fruit exporter",
+        "deck": "Missing a Cape Town ship is easy to understand. Arriving too soon for it takes a little explaining.",
+        "sections": [
+          {
+            "heading": "A deadline at the wrong address",
+            "text": "On July 30th 2024 Maersk told customers that the Nele Maersk would call at a different terminal in Cape Town. It blamed congestion at the original berth and yard. The replacement terminal was already accepting refrigerated containers for the ship, the advisory said, and was due to stop at 10pm the next day.\n\nThe time was not when the ship would sail. It was when the terminal expected to stop receiving a certain kind of cargo for it. For an exporter, mixing those clocks can turn what looks like an ample margin into a missed booking. The move also illustrates a stranger problem: reaching the correct gate too soon can cost money even when the ship has plenty of room."
+          },
+          {
+            "heading": "The yard is not a warehouse",
+            "text": "A terminal has to make room for containers that will leave on several ships and others that are waiting to go inland. Yard space is finite. A refrigerated box, or reefer, also needs a suitable power connection while it waits. Unless the box fits the terminal’s plan, accepting it earlier increases the time it uses a slot and, for a reefer, potentially a plug. When the box needs to move again to get at another, the early delivery may also create work.\n\nThe stack window is the period in which the terminal normally accepts export containers for a particular vessel call. Cape Town’s published schedules distinguish dry and refrigerated boxes. A stack can be provisional before it is firm. This is why one vessel name on a booking is not quite enough to dispatch the truck: the terminal, cargo type and latest published window matter as well.\n\nThe tariff rules show that the window is more than a suggestion. Transnet Port Terminals’ 2026 book makes early acceptance subject to approval and provides for additional charges. Late acceptance is at the operator’s discretion. Those rules illustrate the economics. They do not establish what anybody paid in the 2024 case, or that anyone got in late."
+          },
+          {
+            "heading": "The work starts well before the gate",
+            "text": "The truck is not the first link. The Western Cape government’s study of port congestion describes an export journey that can start with collecting and inspecting an empty container, continue through a packhouse or cold store, and only then reach the terminal. The paperwork runs in parallel. Maersk publishes shipping-instruction deadlines separately from the stack dates. A timely box does not cure late documents, and timely documents do not reserve an extra morning at the gate.\n\nThat separation matters when a terminal changes. A cold store can be ready, a driver booked and an exporter’s documents complete, yet the vehicle still has to reach a different gate inside the applicable window. The ship may keep its old name on every booking record. The two things the driver needs most, the delivery address and time, can still move."
+          },
+          {
+            "heading": "Should everyone simply aim earlier?",
+            "text": "It is sensible for one exporter to leave more slack than it thinks it will need. But where it holds that slack matters. A truck sent implausibly early may wait outside, be turned away or require an exception. A terminal that lets every load arrive well ahead may spend the scarce resources that a more orderly flow was meant to preserve.\n\nA buffer upstream can make more sense if a cold store has space and the box or produce can stay at the required conditions. That is not always cheap, either. The store may have other bookings; a truck held back may no longer be available; and time spent in the chain still matters for perishable cargo. The best response is not a blanket rule to hold everything until the last minute. It is to place the spare time where it can be managed rather than assume the gate will absorb it."
+          },
+          {
+            "heading": "The status worth asking for",
+            "text": "Even a successful gate entry does not mean the box is on the boat. After delivery the terminal still has to stage and load it. A customer asking for an update should therefore receive a precise event: the box reached the terminal, or the box was loaded. The Maersk advisory does not report which customers made either milestone, and a notice about one vessel does not tell us today’s gate times.\n\nIt does show why the precise wording matters. An export plan needs at least three clocks: the documents deadline, the terminal’s receiving window and the vessel’s schedule. An address has to travel with the second one. “The truck is early” means very little until you know which clock the truck is early for."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Maersk’s Nele terminal-change advisory, July 2024",
+            "url": "https://www.maersk.com/news/articles/2024/07/30/nele-maersk-422s-426n-cape-town-terminal-change"
+          },
+          {
+            "label": "Transnet Port Terminals 2026 tariff book, early and late arrival rules",
+            "url": "https://www.transnet.net/getFile.ashx?id=8701#page=21"
+          },
+          {
+            "label": "Transnet Cape Town terminal schedule: dry and reefer columns",
+            "url": "https://www.transnet.net/SubsiteRender.aspx?id=8185344"
+          },
+          {
+            "label": "Western Cape Cape Town Port Congestion and Efficiency Study",
+            "url": "https://www.westerncape.gov.za/edat/files/wcg-blob-files?file=2024-10%2Ffinal_report.transportercongestion.prdw_0.pdf&type=file#page=9"
+          },
+          {
+            "label": "Maersk South Africa export information and documentation",
+            "url": "https://www.maersk.com/local-information/imea/south-africa/export"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "The gate’s three states",
+            "caption": "A schematic for one vessel call; no live slot times or implied permission.",
+            "steps": [
+              {
+                "label": "Before opening",
+                "note": "Early acceptance requires approval and can add charges."
+              },
+              {
+                "label": "Window open",
+                "note": "The gate normally receives boxes for this call."
+              },
+              {
+                "label": "After cutoff",
+                "note": "Late acceptance is at the operator’s discretion."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "flow",
+            "title": "Gate-in is not loaded",
+            "caption": "A simplified workflow, not a record of what any container did in July 2024.",
+            "steps": [
+              {
+                "label": "Empty box",
+                "note": "Collect and inspect the refrigerated container."
+              },
+              {
+                "label": "Cold store",
+                "note": "Prepare and load the produce for dispatch."
+              },
+              {
+                "label": "Terminal gate",
+                "note": "The box is accepted into the yard."
+              },
+              {
+                "label": "Vessel",
+                "note": "Loading is a separate event."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Engineering & cyber defence",
+        "title": "The outage that looked like an attack",
+        "deck": "Cloudflare’s failure was not an intrusion. The harder question was why routine internal data could make so much of the internet look broken.",
+        "sections": [
+          {
+            "heading": "Two failures, one misleading clue",
+            "text": "On November 18th 2025 Cloudflare engineers saw problems across a network that sits between many websites and their visitors. Then its public status page went down. The status page was hosted separately. If both systems had failed at once, a common external cause did not sound far-fetched. Cloudflare says some of its responders initially suspected a large attack.\n\nThe status-page problem, it later said, was a coincidence. The outage itself began with a database permissions change inside Cloudflare. The distinction matters. If you think a flood of unwanted traffic is overwhelming a system, you look for a way to keep that traffic out. If your system is receiving a bad instruction from inside, putting a stronger guard at the public door solves the wrong problem."
+          },
+          {
+            "heading": "The small thing that got big",
+            "text": "One of Cloudflare’s services helps website operators distinguish ordinary visitors from automated requests. A machine-learning component uses features, individual signals it can score, to help make that distinction. Software that produced the configuration for those signals began seeing extra entries after the database change. It generated a file larger than the receiving software was built to handle.\n\nThere was nothing obviously unreasonable about having a limit. A system that evaluates requests at enormous scale cannot allow every piece of data to consume unlimited memory. The problem, according to Cloudflare’s postmortem, was where and how the limit was enforced. When an oversized file arrived, part of the software that processed web traffic failed, returning errors on affected requests. A protection intended to keep one component predictable could cause the very traffic it guarded to fail.\n\nThe permissions change was introduced gradually, and at first the file-generation process alternated between producing good and bad versions. That meant the network could look as if it was recovering before failing again. To an engineer watching a dashboard, it could resemble a hostile burst followed by a lull. To an engineer who could tie each change in errors to the configuration that had just landed, it was another clue entirely."
+          },
+          {
+            "heading": "Why not just use a bigger limit?",
+            "text": "Raising the limit could have accepted this particular file if it were the only fault. It would not answer the more useful question: should a file be allowed to reach most of a network before anyone sees how production software reacts to it? With a bigger limit, some future malformed file could cross another boundary. And accepting duplicates silently might change the bot score even if it kept the site online.\n\nA better choice has several parts. Check the candidate data before promoting it. Let a small part of the network try a change under monitored conditions. Keep the last good version available, and make it possible to stop a rollout without depending on the thing that has broken. Each of these measures does a different job. Checking only its size might miss a syntactically valid file that has a bad effect. Monitoring a small group can catch that effect, but only if the rollout can actually be halted."
+          },
+          {
+            "heading": "What changed afterward",
+            "text": "Cloudflare stopped producing and spreading the file, then put a known-good version back into distribution. The company says core traffic was largely back by 14:30 UTC; it timestamps normal operation across its systems later, at 17:06. A customer trying a single webpage in the interim might have formed a different view from the response team looking at aggregate traffic. Both observations can be accurate.\n\nIn May 2026 Cloudflare described work it calls Fail Small, including health checks on changes to configuration and mechanisms to stop bad updates from spreading. It says the changes would have avoided the November outage and a separate December one. That is the operator’s assessment of specific past cases. It is not evidence that it has eliminated all the ways a routine change can hurt service."
+          },
+          {
+            "heading": "A better question than ‘who did it?’",
+            "text": "To an affected customer, the distinction between an outage and an attack need not be visible in the error page. That does not make the distinction unknowable. Useful evidence includes whether failures follow a particular internal change, whether an unchanged part of the service looks different and whether restoring the previous version restores traffic. Those are stronger clues than the fact that more than one screen went red.\n\nThe lesson is not that responders were foolish to consider an attack. Early in an incident, testing a plausible explanation is sensible. The lesson is to build a system that can make its explanations compete. One check for a suspicious signal, one for the last change and one for the user’s actual experience can turn an hour of guesswork into a much better question."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Cloudflare’s November 18th 2025 postmortem",
+            "url": "https://blog.cloudflare.com/18-november-2025-outage/"
+          },
+          {
+            "label": "Cloudflare’s May 2026 resilience follow-up",
+            "url": "https://blog.cloudflare.com/code-orange-fail-small-complete/"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "How an internal change reached users",
+            "caption": "A simplified account of the failure, not a reconstruction of traffic or rollout timing.",
+            "steps": [
+              {
+                "label": "Database change",
+                "note": "The configuration generator begins to see extra entries."
+              },
+              {
+                "label": "Oversized file",
+                "note": "A file sent to the network exceeds a component’s limit."
+              },
+              {
+                "label": "Public errors",
+                "note": "The affected request-processing software returns failures."
+              }
+            ]
+          },
+          {
+            "section": 3,
+            "kind": "compare",
+            "title": "Same change, different reach",
+            "caption": "The two rollout patterns differ in what can stop the spread. This is not a measured comparison.",
+            "steps": [
+              {
+                "label": "Wide release",
+                "note": "One faulty configuration can reach many locations quickly."
+              },
+              {
+                "label": "Limited release",
+                "note": "A small trial and health checks can halt the spread before it widens."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -718,6 +999,43 @@
       "title": "Where old rand notes go to die",
       "note": "The Reserve Bank describes the less visible side of cash: how banknotes and coins are produced, distributed and eventually destroyed.",
       "url": "https://www.sarb.co.za/en/home/what-we-do/banknotes-and-coin/Banknotes-and-coins-production"
+    }
+  ],
+  "2026-12-14": [
+    {
+      "tag": "Engineering",
+      "source": "US Department of Energy",
+      "title": "A battery made of two lakes",
+      "note": "A diagram follows the same water uphill when electricity is plentiful and downhill when it is needed. The difference between power and stored energy becomes unusually easy to see.",
+      "url": "https://www.energy.gov/cmei/water/how-pumped-storage-hydropower-works"
+    },
+    {
+      "tag": "Fintech",
+      "source": "Bank of England",
+      "title": "Where the money in a new bank loan comes from",
+      "note": "Follow the money on the day a bank grants a loan, and again on the day it gets repaid. This is a plain explanation of a balance-sheet trick with real limits.",
+      "url": "https://www.bankofengland.co.uk/explainers/how-is-money-created?sf129973328=1"
+    },
+    {
+      "tag": "Earth science",
+      "source": "US Geological Survey",
+      "title": "Can you drill for hydrogen?",
+      "note": "Finding hydrogen underground is not the same as finding a commercial field. The geologists explain what has to happen for a gas that readily escapes or gets consumed to accumulate.",
+      "url": "https://www.usgs.gov/news/featured-story/potential-geologic-hydrogen-next-generation-energy"
+    },
+    {
+      "tag": "Navigation",
+      "source": "NIST",
+      "title": "Why your phone needs several clocks to find you",
+      "note": "The satellites transmit timing signals, not your location. NIST explains how a receiver can turn those signals into a position, even without an atomic clock of its own.",
+      "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-your-location-using-gps"
+    },
+    {
+      "tag": "Space",
+      "source": "NASA",
+      "title": "How a tiny dip in light gives away an entire planet",
+      "note": "A distant planet can reveal itself by passing in front of its star. NASA explains how astronomers can then use the surviving light to learn what is in its atmosphere.",
+      "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"
     }
   ]
 }
