@@ -888,6 +888,315 @@
           }
         ]
       }
+    ],
+    "2026-12-15": [
+      {
+        "tag": "Business & markets",
+        "title": "The chip machine that can earn more after it leaves the factory",
+        "deck": "ASML sold fewer new lithography systems in 2025, yet grew sales. One source of growth: chipmakers paid to get more out of the machines they already owned.",
+        "sections": [
+          {
+            "heading": "Fewer boxes, more business",
+            "text": "In 2025 ASML sold 300 new lithography systems, down from 380 a year earlier. Yet its total sales rose from €28.3bn to €32.7bn. It would be easy to conclude that the Dutch company simply charged more for each machine. That misses two changes. It sold a different mix of equipment, and it collected a record sum from chipmakers for work on equipment already installed. The second part is particularly revealing: a customer can add production without waiting for another machine to arrive.\n\nService and field options brought in €8.19bn in 2025, up from €6.49bn in 2024. That increase accounts for roughly two-fifths of the increase in company sales, not all of it. By the third quarter of 2026, ASML was reporting €3.29bn in that category in a single quarter. Management pointed to demand for productivity upgrades when explaining why the figure beat its own guidance. These are sales figures, not share prices, and the full-year numbers tell a different story from a single quarter."
+          },
+          {
+            "heading": "A factory prints a chip one layer at a time",
+            "text": "Lithography is an elaborate form of projection. A pattern is projected onto a light-sensitive coating on a silicon wafer. Subsequent processing transfers that pattern into the material below. Repeating the process builds up layers of circuitry. ASML's extreme-ultraviolet machines are used for some of the layers with the smallest details; older or less expensive techniques can do work on layers that do not need them. Two machines can therefore count equally in the annual tally while doing very different jobs and bringing in very different amounts of revenue.\n\nWhat the factory buys is not just a finer drawing. It buys a way to print that drawing repeatedly, at commercially useful speeds and with few defects. For a production manager, a tool capable of printing more wafers in a shift can be valuable even if nothing about the chip design changes. If the fabrication plant is already constrained by another step, however, making this machine faster might just deliver the next queue sooner. The value of the upgrade depends on where the plant is actually short of capacity."
+          },
+          {
+            "heading": "Buying capacity in a different form",
+            "text": "ASML says upgrades to its NXE:3800E tools helped move some sales that would otherwise have been classified as system revenue into installed-base revenue in 2025. That qualification matters. The latter category is not simply maintenance contracts, and it is not sensible to describe all of it as subscription income. An installed fleet can need routine service; it can also buy substantial improvements when extra wafer capacity becomes valuable. Those purchases need not arrive evenly.\n\nFor a customer, the comparison is between two different timetables. A new machine needs an order, a production slot at the supplier and work to bring it into production at the plant. An upgrade still needs installation and qualification, and can take equipment temporarily out of service. But if it improves the right machines, it can add output without allocating another full tool position. For ASML, that means it can sell part of an expansion to a factory even when the factory is not taking delivery of a new unit. It is a different commercial proposition from selling a spare part to keep yesterday's capacity running."
+          },
+          {
+            "heading": "What the next numbers can settle",
+            "text": "The strongest alternative explanation for ASML's sales growth is that it is a familiar capital-goods cycle with a richer product mix. There is some truth in that. The company recognised sales of more extreme-ultraviolet systems in 2025 than in 2024, even as the total number of new lithography tools sold fell. A unit count is a blunt instrument for a business that sells both established equipment and machines for the most demanding layers. More expensive models can lift system sales without a similar rise in volume. That does not explain away the separately disclosed increase in service and field options.\n\nThe two parts of the business may also move together. In a boom, chipmakers can order new tools and pay to speed up the ones they already have. In a slowdown, they may preserve essential servicing but put some discretionary upgrades off. The filings do not break out enough about contract terms to show how much of this revenue would hold up in a downturn. Watch both net system sales and field options, rather than treating the latter as a guaranteed cushion. The number of machines crossing the loading dock tells you how many were delivered; it cannot tell you how much capacity ASML sold."
+          }
+        ],
+        "sources": [
+          {
+            "label": "ASML: audited 2025 annual report, financial review",
+            "url": "https://www.investor.asml.com/annual-reports/2025/financials"
+          },
+          {
+            "label": "ASML: 2025 full-year sales and systems sold",
+            "url": "https://www.investor.asml.com/news-releases/news-release-details/q4-2025-financial-results"
+          },
+          {
+            "label": "ASML: October 2026 results",
+            "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026"
+          },
+          {
+            "label": "ASML: how microchips are made",
+            "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made"
+          },
+          {
+            "label": "ASML: 2024 full-year figures including comparative 2023 sales",
+            "url": "https://investor.asml.com/news-releases/news-release-details/q4-2024-financial-results"
+          }
+        ],
+        "stats": [
+          {
+            "value": "300",
+            "label": "New lithography systems sold in 2025, down from 380"
+          },
+          {
+            "value": "€8.19bn",
+            "label": "2025 net service and field option sales"
+          },
+          {
+            "value": "25%",
+            "label": "Approximate share of 2025 total sales from service and field options"
+          }
+        ],
+        "chart": {
+          "title": "Revenue from service and field options",
+          "currency": "€",
+          "caption": "Full-year net sales for ASML’s installed-base business, in billions of euros. Includes upgrades, not just maintenance. Company revenue, not the stock price.",
+          "points": [
+            {
+              "label": "2023",
+              "value": 5.62
+            },
+            {
+              "label": "2024",
+              "value": 6.494
+            },
+            {
+              "label": "2025",
+              "value": 8.193,
+              "event": "ASML reported more NXE field upgrades."
+            }
+          ]
+        },
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "Printing one layer of a chip",
+            "caption": "A schematic of pattern transfer, not a scale model.",
+            "steps": [
+              {
+                "label": "Pattern",
+                "note": "The mask contains the pattern for one layer."
+              },
+              {
+                "label": "Light",
+                "note": "The system projects it onto a coated wafer."
+              },
+              {
+                "label": "Transfer",
+                "note": "Further processing transfers the pattern to the wafer."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Two ways to add wafer capacity",
+            "caption": "Both routes need qualification; which pays depends on the factory bottleneck.",
+            "steps": [
+              {
+                "label": "Add a tool",
+                "note": "Install and qualify a new system alongside the others."
+              },
+              {
+                "label": "Upgrade a tool",
+                "note": "Change an installed system to get more work from it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "South African business",
+        "title": "A faster crane won’t necessarily get a container out of Durban faster",
+        "deck": "A 25-year deal aims to raise capacity at Durban’s biggest container terminal. The test is whether the rest of a shipment can keep up.",
+        "sections": [
+          {
+            "heading": "The clock the importer cares about",
+            "text": "A crane operator can tell you how many containers came off a ship in an hour. An importer is more likely to ask when one particular container can reach a warehouse. The two questions sound like different ways of measuring the same job. Sometimes they are. But the container might now be waiting in the yard for a usable truck appointment, paperwork or an onward train. A faster crane can move the wait somewhere less visible without making the full journey much shorter.\n\nThat is the useful way to read the deal between Transnet and International Container Terminal Services, a Philippine terminal operator, at Durban’s Pier 2. The partners signed a 25-year agreement in December 2025 and began the management transition in January 2026. Transnet holds a majority stake in the joint vehicle and ICTSI operates the terminal. The partners expect capacity to rise from 2m to 2.8m twenty-foot equivalent units, or TEUs, a standard measure of container space. Their figures describe expected capacity, not 800,000 additional units already moved. A 40-foot container counts as two of those units."
+          },
+          {
+            "heading": "A container has several queues",
+            "text": "For one box coming ashore, the ship must first get a berth. A crane lifts it to equipment that takes it into the yard. It then needs an identified position where it can sit and later be collected. For exports, a version of the process runs in reverse, with a vessel cut-off that matters very much to the shipper. Each leg has its own labour, machines and paperwork. A delay in one can leave the others waiting or force equipment to move containers again to reach the one needed next.\n\nThe Pier 2 partners’ announcement sets an expectation of moving from 18 to 28 gross crane moves per hour. Faster cranes can genuinely help. A vessel that spends less time alongside leaves room for another ship, and more reliable sailing time is valuable to shipping lines. But the same improvement can put boxes into the yard faster than trucks or trains take them out. A busy yard then leaves less space to place the next container where it will be easy to retrieve. The terminal needs more than a fast crane; it needs a plan for where those boxes go."
+          },
+          {
+            "heading": "The railway has a separate bargain",
+            "text": "South Africa is also opening its freight railway to more operators. The World Bank’s July 2026 policy-loan fact sheet describes it as a distinct part of the reform alongside the Durban deal. One initiative changes who runs a terminal; the other changes who may carry goods over a railway. Neither by itself provides a train at the hour a particular shipment needs one. An operator still needs locomotives and wagons, people to run them, a usable slot and a customer with enough freight heading to the right destination to make the route pay.\n\nThere has been a recovery on the wider network. Transnet’s integrated reports put rail volumes at 151.7m tonnes in financial 2024, 160.1m in 2025 and about 167.9m in 2026. Those figures include large commodity flows, not just Durban containers. They cannot tell an importer whether a dependable container service exists on a specific route, nor isolate how much of the increase comes from competition rather than improvements to the incumbent. They are a reason to investigate the right route, not an answer about it."
+          },
+          {
+            "heading": "The best report card follows the box",
+            "text": "The simplest defence of the pier investment is probably right: a broken or slow crane does not become less important because the railway also needs work. The right response is not to wait for every part of the chain to improve at once. It is to measure how much each change helps the customer and see where delays go next. On the water side that means vessel waiting time and time at berth. On land it means how long boxes sit before release, how predictable collection is and whether an onward connection is missed.\n\nA useful public scorecard would put those times alongside volumes, distinguish imports from exports and show unusually slow journeys as well as the middle of the distribution. It should also allow for demand: a quiet month can shorten queues without a permanent improvement. If berth times fall and inland collection becomes more predictable even as volumes rise, there is a stronger case that the deal is working. Crane moves remain worth counting. They are an explanation of the result, not the result itself."
+          }
+        ],
+        "sources": [
+          {
+            "label": "ICTSI: Pier 2 agreement, capacity and crane targets",
+            "url": "https://www.ictsi.com/press-releases/transnet-and-ictsi-seal-partnership-dct-pier-2"
+          },
+          {
+            "label": "ICTSI: January 2026 transition notice",
+            "url": "https://cdnweb.ictsi.com/s3fs-public/2026-01/Amended%20ICTSI%20Signs%20Agreement%20to%20be%20Strategic%20Partner%20for%20the%20Operation%20and%20Development%20of%20DCT2%20at%20the%20Port%20of%20Durban%2C%20South%20Africa_0.pdf#page=2"
+          },
+          {
+            "label": "World Bank: July 2026 infrastructure reform factsheet",
+            "url": "https://www.worldbank.org/en/news/factsheet/2026/07/22/south-africa-infrastructure-modernization-and-job-creation-development-policy-loan"
+          },
+          {
+            "label": "Transnet: 2026 integrated report, rail volumes",
+            "url": "https://www.transnet.net/getFile.ashx?id=27947#page=27"
+          },
+          {
+            "label": "Transnet: 2025 integrated report, comparative rail volumes",
+            "url": "https://www.transnet.net/getFile.ashx?id=6139#page=25"
+          }
+        ],
+        "stats": [
+          {
+            "value": "25 years",
+            "label": "Term of the Pier 2 agreement"
+          },
+          {
+            "value": "2.8m TEU",
+            "label": "Expected terminal capacity, not actual throughput"
+          },
+          {
+            "value": "28/hour",
+            "label": "Expected gross crane moves, from 18"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "One box, four handoffs",
+            "caption": "Schematic of an import journey. It does not represent observed times at Durban.",
+            "steps": [
+              {
+                "label": "Berth",
+                "note": "The vessel takes its place alongside the quay."
+              },
+              {
+                "label": "Crane",
+                "note": "The box is lifted off the ship."
+              },
+              {
+                "label": "Yard",
+                "note": "The box waits until the next leg is ready."
+              },
+              {
+                "label": "Inland",
+                "note": "A truck or a train carries it away."
+              }
+            ]
+          },
+          {
+            "section": 3,
+            "kind": "compare",
+            "title": "A quicker lift, two possible outcomes",
+            "caption": "The alternatives show where delay can move, not a forecast of the concession.",
+            "steps": [
+              {
+                "label": "Pickup keeps up",
+                "note": "The yard clears and the faster lift can shorten the journey."
+              },
+              {
+                "label": "Pickup falls behind",
+                "note": "The box comes ashore sooner but waits longer in the yard."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Applied AI",
+        "title": "The AI that ran Google’s cooling had a local veto",
+        "deck": "Google learned to cut cooling energy without letting a prediction model decide what counted as safe. The two jobs belonged to different systems.",
+        "sections": [
+          {
+            "heading": "The thermostat is already automatic",
+            "text": "When a room warms up, a thermostat can switch on the air conditioning. A large data centre is not quite that simple. It has many sources of heat and several pieces of equipment that can move it. More than one combination of settings will keep the servers within acceptable conditions, but those combinations need not use the same amount of power. Weather and computing loads also change. The question is not whether a computer can turn a fan on. It is whether the existing system can do the same cooling job for less electricity.\n\nGoogle and DeepMind tried to answer that in two stages. In 2016 they described a system that suggested adjustments to operators; Google reported that it reduced energy used for cooling by as much as 40% in its initial work. In 2018 they described a system that could send adjustments straight to the cooling controls, with staff still supervising. The newer system had deliberately tighter limits. Google reported a roughly 30% improvement in a measure of cooling efficiency compared with its historical baseline. The figures are for differently described deployments and metrics; they do not establish that automation made the result worse."
+          },
+          {
+            "heading": "A forecast is not an instruction",
+            "text": "Every five minutes, the 2018 system took a snapshot of the cooling equipment using readings from thousands of sensors. Its models predicted what combinations of changes would do to energy consumption. The system discarded actions it was not confident about and chose from the options inside the safety limits defined by operators. These were forecasts made from observed conditions, not knowledge of what would certainly happen once a pump or fan was adjusted.\n\nThe proposed instruction then encountered a second set of limits in the data centre itself. The local controller checked it before implementation. Staff could also turn off AI control, letting the facility revert to its existing on-site rules. That division of responsibility is worth more attention than the particular kind of model. The cloud system was allowed to look for cheaper ways to operate. It was not given authority to redefine local operating limits because a calculation suggested a saving. That meant the facility did not need to choose between accepting every recommendation and manually entering all the good ones."
+          },
+          {
+            "heading": "The denominator changes the story",
+            "text": "The company measured its 2018 result using electricity input per unit of cooling delivered, not electricity used by all the equipment in the building. Most of a data centre’s power does not go to cooling in an efficient hyperscale facility. The International Energy Agency puts cooling’s share at around 7% for efficient hyperscale sites and above 30% for less-efficient enterprise sites. Those are examples of differences between facilities, not measurements of Google's trial sites.\n\nFor a rough illustration, if cooling accounts for 10 of every 100 units of a site’s electricity, making the same cooling load require 30% less electricity saves three units across the site, assuming everything else stays fixed. On a big site three units can be worth a great deal. But it is not 30 units, and a more efficient building can still consume more electricity if it runs more servers. Neither headline means Google reduced the total power used by its computing business by anything close to the quoted percentages. The performance report came from the companies deploying the system, not an independent comparison across operators."
+          },
+          {
+            "heading": "When would an ordinary controller do?",
+            "text": "A plausible alternative is to give experienced operators better conventional rules. If a facility behaves similarly from one day to the next, a simple rule may capture most of the saving with less to tune or maintain. The model earns its keep if it can consistently find useful combinations across a range of conditions that would be awkward to cover with fixed rules. Google’s operators described learning to distribute cooling work across more pieces of equipment in some circumstances. That is not a universal instruction: what helps depends on which equipment is installed and how efficiently it runs at different loads.\n\nAn operator borrowing the idea should compare electricity per unit of cooling under similar weather and computing loads, count overrides and check that conditions for the servers do not deteriorate. Then compare the saving with the cost of operating and checking the new system. The best evidence would not be a model finding a clever setting once. It would be a building using less energy over many ordinary days while remaining perfectly able to say no."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Google and DeepMind: 2016 recommendation system",
+            "url": "https://blog.google/company-news/outreach-and-initiatives/environment/deepmind-ai-reduces-energy-used-for/"
+          },
+          {
+            "label": "Google and DeepMind: 2018 direct control, checks and reported measurements",
+            "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/safety-first-ai-autonomous-data-center-cooling-and-industrial-control/"
+          },
+          {
+            "label": "International Energy Agency: data centre equipment and cooling energy shares",
+            "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+          }
+        ],
+        "stats": [
+          {
+            "value": "5 minutes",
+            "label": "Interval between 2018 model snapshots"
+          },
+          {
+            "value": "≈30%",
+            "label": "Cooling-efficiency improvement reported by Google in 2018, not whole-site power"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "How one cooling decision is made",
+            "caption": "Schematic of the published design, not a live controller.",
+            "steps": [
+              {
+                "label": "Observe",
+                "note": "Sensors describe the current state of the cooling equipment."
+              },
+              {
+                "label": "Propose",
+                "note": "The cloud system searches for an efficient permitted setting."
+              },
+              {
+                "label": "Verify locally",
+                "note": "The site controller checks its own limits before acting."
+              },
+              {
+                "label": "Act or decline",
+                "note": "The plant applies allowed settings; operators can exit AI control."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Same improvement, different denominators",
+            "caption": "Illustration with 10 cooling units out of 100 total, not actual Google site consumption.",
+            "steps": [
+              {
+                "label": "Cooling only",
+                "note": "Using seven units instead of ten is a 30% saving on cooling."
+              },
+              {
+                "label": "Whole facility",
+                "note": "Using 97 units instead of 100 is a 3% saving at the site."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -1036,6 +1345,43 @@
       "title": "How a tiny dip in light gives away an entire planet",
       "note": "A distant planet can reveal itself by passing in front of its star. NASA explains how astronomers can then use the surviving light to learn what is in its atmosphere.",
       "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"
+    }
+  ],
+  "2026-12-15": [
+    {
+      "tag": "Logistics",
+      "source": "US Postal Service",
+      "title": "When mail travelled through pipes under New York",
+      "note": "Before the city had reliable motor delivery, pressurised tubes moved mail between post offices. The best part is not that they worked, but which journeys they could never replace.",
+      "url": "https://news.usps.com/2024/02/16/a-pipe-dream-realized/"
+    },
+    {
+      "tag": "Space engineering",
+      "source": "European Space Agency",
+      "title": "Why a spacecraft flies past planets to slow down",
+      "note": "Mercury is closer to the Sun, but getting there means shedding orbital energy. ESA explains how a planet helps a spacecraft do that without carrying all the fuel.",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/what-are-gravity-assists"
+    },
+    {
+      "tag": "Fintech",
+      "source": "Bank of England",
+      "title": "What happens after the card reader says yes",
+      "note": "Your card can be accepted before the banks have settled what they owe each other. A cup of coffee is enough to show why those are separate events.",
+      "url": "https://www.bankofengland.co.uk/explainers/how-do-card-payments-work"
+    },
+    {
+      "tag": "Measurement",
+      "source": "NIST",
+      "title": "How a kilogram stopped being a lump of metal",
+      "note": "A laboratory balance uses electricity and motion to recover a unit of mass. The device is elaborate; the problem it solves is simple: how do you keep a standard from drifting?",
+      "url": "https://www.nist.gov/si-redefinition/kilogram/kilogram-kibble-balance"
+    },
+    {
+      "tag": "Mechanical design",
+      "source": "Cable Car Museum",
+      "title": "How a cable car grabs a moving cable",
+      "note": "The motor is not on the tram. It is the grip underneath the car that makes the difference between sitting still and climbing a San Francisco hill.",
+      "url": "https://www.cablecarmuseum.org/the-grip.html"
     }
   ]
 }
