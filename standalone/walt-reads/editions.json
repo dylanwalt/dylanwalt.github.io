@@ -1197,6 +1197,281 @@
           }
         ]
       }
+    ],
+    "2026-12-16": [
+      {
+        "tag": "South African business",
+        "title": "South Africa’s R14.48bn spectrum auction left one lot unsold",
+        "deck": "MTN and Vodacom spent more than R10bn between them on mobile airwaves. For one slice of useful spectrum, the price tag was only part of the cost.",
+        "sections": [
+          {
+            "heading": "The lot nobody bought",
+            "text": "At the end of South Africa’s March 2022 spectrum auction, only one lot remained unsold. It was not at some exotic frequency for which phones and equipment had yet to be invented. It sat in the 800-megahertz band, in the same part of the dial as spectrum that other buyers had agreed to pay for. By then six bidders had committed R14.48bn. The puzzle was why an auction that attracted so much money left a useful asset on the shelf.\n\nThe answer lies in the difference between buying the right to use an airwave and agreeing to put it to a particular use. ICASA’s council minutes identify the unsold block as the one linked to a nationwide obligation to reach 99.8% of the population. A right to serve an extra customer can be valuable. A commitment to cover places that the buyer would otherwise reach later, or not at all, has a cost. Both were bundled into the same lot."
+          },
+          {
+            "heading": "A radio licence is not a tower",
+            "text": "Start with the distinction an investor would make. A licence lets an operator transmit on specified frequencies under specified conditions. To turn that right into a mobile service, it still needs equipment at sites, connections back into the network and power. The handset has to be able to hear the base station, and the base station has to be able to hear the handset. A payment at auction buys no shortcut around any of that.\n\nDifferent bands change the economics. Lower-frequency spectrum is generally better at travelling farther and reaching into buildings, all else equal. That can make it attractive for filling coverage gaps. Higher-frequency bands can offer wider blocks and help carry traffic where many people compete for capacity in the same place. A city operator and a company trying to cover long stretches of road are buying different things even if both talk about adding megahertz. What matters is the service a band allows them to deliver with the sites and equipment they can afford."
+          },
+          {
+            "heading": "What the operators actually paid",
+            "text": "The auction totals reveal both the scale of the stakes and the limits of reading too much into one figure. ICASA listed Vodacom’s total commitment at R5.38bn and MTN’s at R5.15bn. Together they accounted for about 73% of the total. Yet the two bought different mixes. Vodacom’s awards included 700 MHz and a substantial allocation at 2,600 MHz; MTN took 800 MHz and more at 3,500 MHz than Vodacom. Their total bills were close; the underlying portfolios were not.\n\nExisting holdings and network plans can make the same lot worth different amounts to two buyers. And auction spending is neither the size of an operator’s infrastructure budget nor a forecast of what its subscribers will pay next year. Prices will also reflect competition, deployment and the costs of serving customers. Looking at one line in the auction table tells you how much a company committed to acquiring a bundle, not how quickly the bundle will start paying back."
+          },
+          {
+            "heading": "What could explain an unsold lot?",
+            "text": "One possibility is that the spectrum itself was unattractive. But two winners acquired holdings at 800 MHz, which weakens the case that the whole band was unwanted. Another is that bidders had finite budgets or valued other lots more given what they already owned. The public results cannot disclose what each operator would have paid for that exact block with no coverage obligation, or demonstrate that the obligation alone caused it to go unsold. They do identify the condition that made the lot different.\n\nThat distinction matters when government wants rural service and Treasury revenue from the same auction. A licence condition puts some of the rollout cost on the winning operator. Lowering the reserve price might help if there is a bidder willing to build at a lower combined price. If the expensive part is building and maintaining service in particular places, a cheaper licence may still leave a gap. A separate, competitively awarded coverage contract would make it easier to see what the country is paying for, but would itself need public funding and credible measurement."
+          },
+          {
+            "heading": "The better scorecard",
+            "text": "An auction concludes on a day; a network is built over years. To judge this one, put the cheque beside evidence of what got switched on: coverage where calls used to fail, usable speeds where the network was full, and the cost of keeping those gains available. Population coverage also differs from geographic coverage; a distant road can matter without many people living along it. The useful legacy of the unsold lot is that it makes the trade-off unusually visible. South Africa found plenty of appetite for more spectrum. It did not establish that every public-service ambition could be purchased with the same auction design."
+          }
+        ],
+        "sources": [
+          {
+            "label": "ICASA: final auction results, by band and bidder",
+            "url": "https://www.icasa.org.za/news/2022/icasa-concludes-successful-spectrum-auction-and-collects-more-than-r14-4-billion-proceeds"
+          },
+          {
+            "label": "ICASA council minutes: the unsold lot and its coverage condition (section 5.13)",
+            "url": "https://www.icasa.org.za/uploads/files/31032022-Council-Minutes.pdf#page=9"
+          },
+          {
+            "label": "ICASA: policy and technical background to the auction",
+            "url": "https://www.icasa.org.za/news/2020/plans-for-the-licensing-of-high-demand-spectrum-and-the-woan"
+          },
+          {
+            "label": "GSMA: how different mobile bands are used",
+            "url": "https://www.gsma.com/connectivity-for-good/spectrum/5g-spectrum-guide-2/"
+          }
+        ],
+        "stats": [
+          {
+            "value": "R14.48bn",
+            "label": "Total spectrum auction commitments, March 2022"
+          },
+          {
+            "value": "~73%",
+            "label": "Share of auction value from Vodacom and MTN combined"
+          },
+          {
+            "value": "99.8%",
+            "label": "Population coverage obligation on the unsold lot"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "compare",
+            "title": "Two jobs for spectrum",
+            "caption": "A simplified comparison. Coverage and capacity also depend on the network design and the amount of spectrum available.",
+            "steps": [
+              {
+                "label": "Lower band",
+                "note": "Useful when coverage and reach are the main concern."
+              },
+              {
+                "label": "Higher band",
+                "note": "Wider channels can help serve concentrated demand."
+              }
+            ]
+          },
+          {
+            "section": 3,
+            "kind": "flow",
+            "title": "The cost behind a licence",
+            "caption": "Illustrates why a coverage commitment changes the deal; it does not estimate the cost of the unsold lot.",
+            "steps": [
+              {
+                "label": "Bid",
+                "note": "Pay for the right to transmit."
+              },
+              {
+                "label": "Build",
+                "note": "Add or upgrade sites, connections and power."
+              },
+              {
+                "label": "Operate",
+                "note": "Keep service available in required areas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Applied AI",
+        "title": "Sweden asked AI which mammograms needed a second reader",
+        "deck": "A randomised trial turned an AI prediction into a staffing decision. The real test was what happened between screenings.",
+        "sections": [
+          {
+            "heading": "A second pair of eyes",
+            "text": "A hospital looking to make mammography more efficient has a tempting option: show a radiologist a machine’s opinion about every image and hope the work goes faster. A Swedish trial tried something more consequential. It let the system help decide which examinations needed a second radiologist. The idea was to spend specialist time where it could do more good, while still having a radiologist review every examination. If that sounds like a subtle implementation choice, consider what it put at stake: a woman with a scan assigned to one reader no longer had the benefit of two independent reviews.\n\nThe Mammography Screening with Artificial Intelligence trial, known as MASAI, randomly assigned 105,934 women to AI-supported screening or the standard two-reader process. The screening appointment itself stayed the same. Afterwards, the system scored examinations for risk, sent them for one or two human reads as appropriate, and provided visual support by marking suspicious findings for radiologists. What was tested was an entire workflow in an organised screening programme, not an algorithm taking an exam by itself."
+          },
+          {
+            "heading": "Why a faster reading room was not enough",
+            "text": "The early numbers looked promising. Researchers reported about 44% less screen-reading work and detected 6.4 cancers during screening per 1,000 women in the assisted group, compared with 5.0 in the usual group. These outcomes answer two different questions. The first describes how many image reads the programme needed. It is not a 44% cut in every radiologist’s hours or in the cost of screening. The second tells you how many cancers were found during screening, but not by itself whether women were better off.\n\nA programme can find more cancers because it catches important disease sooner. It can also find slow-growing disease that might never have caused problems during a patient’s lifetime. The two possibilities can coexist. And a reading process can find more disease overall while missing particular cancers that matter. That is why the follow-up outcome deserves more attention than the productivity figure on the front page."
+          },
+          {
+            "heading": "The cases that become visible later",
+            "text": "The trial’s primary outcome counted interval cancers: cases that were not found at screening but were diagnosed before the next scheduled round or within two years of the last scheduled screen. Think of that interval as a second check on the original decision. It includes disease that may have been present but was not detected, as well as some disease that appeared or became detectable later. An interval case therefore does not automatically mean a radiologist made a mistake.\n\nResearchers observed 1.55 interval cancers per 1,000 participants in the assisted group, against 1.76 in the comparison group. The study met its prespecified test that the assisted process was not unacceptably worse on this outcome. The lower observed rate is encouraging, but the uncertainty around it means the study did not establish superiority on that measure. Sensitivity, which describes how well the screening process identified people with cancer in the study’s analysis, was higher. Specificity, the ability to correctly classify people without it, was 98.5% for both groups. None of those results proves an improvement in survival."
+          },
+          {
+            "heading": "The decision the model actually changed",
+            "text": "One reason the trial is useful beyond radiology is that it tested a precise decision: when to spend a scarce second read. The alternative of giving a machine complete responsibility for some examinations would be a different experiment. So would buying software that marks the same images but leaves staffing and review exactly as before. A manager cannot credit the results of the tested combination to either of those alternatives.\n\nThere are also good reasons not to copy the numbers into another hospital’s budget. Reader arrangements vary across health systems. Where one person already reads most mammograms, there is less opportunity to save reads by moving from two to one. Labelling a scan as higher risk might affect attention as well as staffing, and that effect depends on how the software presents its judgment. A useful rollout would monitor workload, recalls and later diagnoses in its own population, rather than assuming that an estimate from a Swedish trial transfers unaltered."
+          },
+          {
+            "heading": "What survives the hype",
+            "text": "The practical question before an AI purchase is what human decision will change and how you will find out if the change hurts somebody. Sweden could count reading work immediately, then examine later diagnoses against a randomised control group. That is a more useful design than keeping a tally of how many times a tool was used. MASAI gives evidence for allocating a scarce expert check differently under the conditions studied. It leaves open how much patient benefit that produces over longer periods and what happens when the same workflow is used elsewhere."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Lund University: results and the screening workflow",
+            "url": "https://www.lunduniversity.lu.se/node/9639"
+          },
+          {
+            "label": "MASAI investigators: 2026 follow-up and primary results, abstract",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41620232/"
+          },
+          {
+            "label": "MASAI investigators: earlier detection and workload results, abstract",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39904652/"
+          }
+        ],
+        "stats": [
+          {
+            "value": "105,934",
+            "label": "Participants randomly assigned"
+          },
+          {
+            "value": "~44%",
+            "label": "Fewer screen reads in the earlier analysis"
+          },
+          {
+            "value": "1.55 vs 1.76",
+            "label": "Interval cancers observed per 1,000; superiority not established"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 0,
+            "kind": "compare",
+            "title": "Who reads the scan?",
+            "caption": "Both trial arms included human readers. Only the assisted arm used AI to vary how many.",
+            "steps": [
+              {
+                "label": "Standard",
+                "note": "Two radiologists read each examination."
+              },
+              {
+                "label": "AI-supported",
+                "note": "The score helps assign one or two readers and highlights suspicious findings."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "flow",
+            "title": "Why follow-up matters",
+            "caption": "This shows the order of observation, not the time to diagnosis for an individual.",
+            "steps": [
+              {
+                "label": "Screen",
+                "note": "Some cancers are detected at the visit."
+              },
+              {
+                "label": "Between visits",
+                "note": "Track cancers diagnosed after screening."
+              },
+              {
+                "label": "Compare groups",
+                "note": "Test whether the assisted pathway preserves screening performance."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Engineering",
+        "title": "Why the people closest to an earthquake may get the latest warning",
+        "deck": "A phone alert can outrun shaking. It cannot get a head start until sensors register the earthquake, and the lost seconds matter most close to the source.",
+        "sections": [
+          {
+            "heading": "The race starts underground",
+            "text": "A person near a fault might feel strong shaking before their phone sounds. Someone farther away might get enough notice to move away from a window or get under a table. Both could be receiving alerts from the same equipment, working as designed. Earthquake early warning has an awkward property: its least useful place can be the place where the danger is greatest.\n\nThe reason is that the warning system gets no advance notice of the break. The ground first begins to rupture. Seismic waves travel through the country around it. Relatively fast primary waves, called P-waves, reach instruments before later waves that can produce stronger shaking. The instruments send their readings to computers, which estimate the event and send information to services that can issue an alert. The communication signal travels much faster than shaking through rock. Its advantage is the difference in travel times, after paying back the seconds lost to detection, decisions and delivery."
+          },
+          {
+            "heading": "Where the warning cannot win",
+            "text": "Picture two towns on the same road away from the source. By the time the first instruments have seen enough to trigger an estimate, the dangerous shaking might already be entering the nearer town. There is more distance left to the second town, so an electronic message has a better chance of arriving in time. The US Geological Survey calls the area where an alert can arrive too late the blind zone. Its boundary is not a fixed circle: the depth and geometry of the rupture, locations of instruments and the time taken to interpret and deliver the alert all matter.\n\nThere is also a difference between a phone receiving a message and its owner doing something useful with it. If the notice beats the shaking by two seconds, the person may be in the middle of another task when it arrives. A machine configured in advance has less to interpret. For equipment with a safe predefined response, a few seconds may be useful even when they would barely give a person time to react. That is a reason to measure usable lead time rather than the number of phones to which a signal was sent."
+          },
+          {
+            "heading": "Why a bigger network does not fix everything",
+            "text": "In its illustration based on the 1994 Northridge earthquake, USGS separates three boundaries. One is set by the time required to form an alert. The next adds an assumed two seconds for transmission to users. The last adds a further assumed five seconds for people to react. These are inputs to an illustration, not a claim that modern users in that earthquake received alerts at those times. Its value is in making clear where the seconds go. Buying a faster server only addresses one part of that sequence.\n\nPutting more instruments near possible sources can improve the chance of early detection. Faster distribution can leave more of the interval available to act. Neither makes the alert a prediction. A system also needs enough evidence to estimate how severe the shaking is likely to be in different locations. Pushing every uncertain initial signal straight to every phone could save time on some events at the cost of more false alarms or unnecessary interruptions. Waiting for a stronger signal can improve confidence but uses the same time that the recipients need. Better engineering can improve both sides of that trade-off, but it cannot eliminate uncertainty in the first seconds of a rupture."
+          },
+          {
+            "heading": "The map is the product",
+            "text": "The geography helps explain why warnings differ between countries. USGS notes that Mexico City can be far enough from major offshore source areas to receive substantial warning in some events. An earthquake close to a city does not come with that separation. The useful comparison is between places and earthquake types, not between the longest warnings any two systems have advertised.\n\nFor a school, useful measures would include how often alerts gave people enough time to take a familiar protective action. For a piece of industrial equipment, the important question might be whether the message reached it before a particular shaking threshold and whether its automatic response was safe. Neither is captured by an average warning that includes places too far away to be at much risk.\n\nThe closer a town sits to a possible rupture, the more its safety may depend on measures that do not wait for a text: how buildings are designed, whether heavy objects are secured and what people have already practised. A warning buys an interval in which other preparations can pay off. Around the source, there may be no interval to buy."
+          }
+        ],
+        "sources": [
+          {
+            "label": "USGS: the blind zone and the Northridge illustration",
+            "url": "https://www.usgs.gov/programs/earthquake-hazards/science/blind-zone-earthquake-early-warning"
+          },
+          {
+            "label": "USGS: how ShakeAlert works",
+            "url": "https://www.usgs.gov/media/images/earthquake-early-warning-basics-0"
+          },
+          {
+            "label": "USGS: comparison of early warning systems around the world",
+            "url": "https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning-around-world"
+          },
+          {
+            "label": "USGS: the limits of theoretical warning times",
+            "url": "https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning-fine-tuning-best-alerts"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 0,
+            "kind": "flow",
+            "title": "The warning starts after the rupture",
+            "caption": "The stages are schematic; their lengths do not represent measured times.",
+            "steps": [
+              {
+                "label": "Rupture",
+                "note": "Seismic waves spread away from the source."
+              },
+              {
+                "label": "Sense",
+                "note": "Instruments register the earlier waves."
+              },
+              {
+                "label": "Estimate",
+                "note": "Computers estimate who may feel strong shaking."
+              },
+              {
+                "label": "Deliver",
+                "note": "Electronic alerts race the shaking."
+              }
+            ]
+          },
+          {
+            "section": 1,
+            "kind": "compare",
+            "title": "Same earthquake, two experiences",
+            "caption": "Distance can help an alert arrive first, but local conditions and processing delays also matter.",
+            "steps": [
+              {
+                "label": "Close to the source",
+                "note": "Strong shaking may arrive before there is time to act."
+              },
+              {
+                "label": "Farther away",
+                "note": "The message may beat the shaking by useful seconds."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -1382,6 +1657,43 @@
       "title": "How a cable car grabs a moving cable",
       "note": "The motor is not on the tram. It is the grip underneath the car that makes the difference between sitting still and climbing a San Francisco hill.",
       "url": "https://www.cablecarmuseum.org/the-grip.html"
+    }
+  ],
+  "2026-12-16": [
+    {
+      "tag": "Logistics",
+      "source": "Port of Rotterdam",
+      "title": "Why a ship in Rotterdam took on two fuels at once",
+      "note": "A container ship received two fuels separately and blended them on board. The interesting part is what a port has to get right before a new fuel becomes routine.",
+      "url": "https://www.portofrotterdam.com/en/news-and-press-releases/first-ethanol-bunkering-rotterdam-port-successful"
+    },
+    {
+      "tag": "Economics",
+      "source": "Bank of England",
+      "title": "What does inflation mean when shoppers pay different prices?",
+      "note": "Airfares have long moved around. Loyalty discounts and more personalised pricing bring the same measurement problem to the supermarket trolley.",
+      "url": "https://www.bankofengland.co.uk/bank-insights/2026/this-time-its-personal-the-rise-of-dynamic-personalised-pricing-and-what-it-means-for-inflation"
+    },
+    {
+      "tag": "Engineering",
+      "source": "NASA",
+      "title": "How a satellite estimates the flow of a river",
+      "note": "A spacecraft can observe the shape of water from above. Working out how much water moves downstream every second is a different, more interesting problem.",
+      "url": "https://science.nasa.gov/blogs/science-news/2026/01/05/swot-offers-river-discharge-estimate/"
+    },
+    {
+      "tag": "Energy",
+      "source": "National Energy System Operator",
+      "title": "How do you restart a grid when there’s no power to start it?",
+      "note": "Britain’s system operator explains how a few generators can start on their own and bring the grid back in small pieces.",
+      "url": "https://www.neso.energy/energy-101/electricity-explained/how-do-we-balance-grid/what-restoration"
+    },
+    {
+      "tag": "Aviation",
+      "source": "US National Transportation Safety Board",
+      "title": "How a flight lined up with a taxiway instead of a runway",
+      "note": "The investigators show how an overlooked closure, a plausible-looking view and a missing instrument cross-check combined. A concise case study in why independent checks matter.",
+      "url": "https://www.ntsb.gov/investigations/pages/dca17ia148.aspx"
     }
   ]
 }
