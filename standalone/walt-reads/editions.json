@@ -1472,6 +1472,290 @@
           }
         ]
       }
+    ],
+    "2026-12-17": [
+      {
+        "tag": "South African business",
+        "title": "How Pick n Pay raised R8.5bn without giving up Boxer",
+        "deck": "Boxer’s 2024 listing put a price on the profitable chain inside a struggling retailer. The deal bought Pick n Pay time, but it also changed who would get the upside if Boxer kept growing.",
+        "sections": [
+          {
+            "heading": "The company inside the company",
+            "text": "On 25 November 2024, investors learned they would pay R54 for a Boxer share. Three days later, the discount grocer was trading above R63 on the Johannesburg Stock Exchange. The price move was striking. The more interesting number was 65.6%. That was the stake Pick n Pay retained in a business it had owned outright. It had raised billions from Boxer without handing somebody else the keys.\n\nWhy would a supermarket group dilute its stake in one of its strongest businesses just when it needed that business most? Start with the difference between making money and having money available. A subsidiary may be profitable, but a parent with thin liquidity needs cash it can use now. Hoping that the subsidiary will make enough over several years is a poor answer to a bill that comes due sooner. Selling the entire business would solve the cash problem more decisively, but leave the parent without its stake in the next decade of growth."
+          },
+          {
+            "heading": "Two ways to ask shareholders for money",
+            "text": "The first step was a R4bn rights offer at Pick n Pay. A rights offer gives existing shareholders a chance to buy new shares. If they take up the offer in proportion to what they already own, they can preserve their stake. Pick n Pay said it received about R8.2bn in applications, although the amount raised remained R4bn. Excess demand is a sign that investors were willing to write cheques on the offered terms, not a measure of how much cash landed in the company.\n\nThe second step brought investors into Boxer itself. The offer allocated roughly 157.4m new Boxer shares at R54 apiece. The structure matters: the listing notice describes newly issued shares rather than a simple sale of existing shares on the market. Pick n Pay’s annual report presents the R8.5bn placement as the second leg of its group recapitalisation. New outside owners bought into Boxer, while Pick n Pay’s 300m shares represented a smaller percentage of the enlarged share count. The two steps brought in R12.5bn gross on the announced figures, before costs. They asked for money from investors with quite different reasons to provide it."
+          },
+          {
+            "heading": "What the first trade tells us",
+            "text": "At R54, the offer implied a Boxer equity value of about R24.7bn. The first reported trade of R63.01 and close of R63.51 on 28 November put a higher price on the shares that traded that day. The closing price was 17.6% above the offer. But Boxer did not go back and add 17.6% to the proceeds. Allocated investors had already agreed to pay R54. Subsequent trades shifted money between buyers and sellers, not into the original offer.\n\nWhy didn't the sellers just demand that higher price? They needed a large deal to clear at an agreed price, not a handful of orders to cross on the exchange. A tightly allocated book can create a large gap between the offer and the first trades. For a group raising capital under pressure, the cost of a failed or reduced offering matters alongside the possibility of leaving money on the table. We can see how much the shares rose. We cannot know that buyers would have committed to all 157.4m shares at the opening price, or how much of the rise reflected scarcity rather than a reassessment of Boxer’s prospects."
+          },
+          {
+            "heading": "A price for the good business",
+            "text": "Boxer had R37.4bn in FY2024 turnover and R2.1bn in trading profit, according to the JSE’s listing release. Its results were now easier to value on their own. A buyer who liked discount groceries could own Boxer without buying the rest of Pick n Pay. Conversely, a Pick n Pay shareholder kept indirect exposure but now shared more of Boxer’s economics with outside owners. A listing produces a visible valuation; it does not make the parent’s stake equivalent to cash in the bank. Selling enough to give up control would be a different transaction.\n\nThe deal changed the question facing Pick n Pay shareholders. Before, it was whether the group could get enough breathing room to repair its main supermarket operation. Afterwards, it was whether the repairs were worth the new capital and the Boxer stake given up. There is a useful test of that bargain: can the main business become a sustainable generator of cash without another exceptional financing event? The money raised and the first-day share price are both measurable. Neither answers that question."
+          }
+        ],
+        "sources": [
+          {
+            "label": "JSE-hosted announcement: the final offer and Boxer share count",
+            "url": "https://senspdf.jse.co.za/documents/SENS_20241125_S497736.pdf"
+          },
+          {
+            "label": "Pick n Pay: 2025 integrated annual report and recapitalisation",
+            "url": "https://www.picknpayinvestor.co.za/pdf/annual-report/2025/integrated-annual-report-2025-singles.pdf#page=3"
+          },
+          {
+            "label": "Pick n Pay: subscriptions to the rights offer",
+            "url": "https://www.picknpay-ir.co.za/media/pick-n-pay-receives-r82bn-in-applications-for-its-r4bn-rights-offer"
+          },
+          {
+            "label": "JSE: Boxer listing and FY2024 trading figures",
+            "url": "https://www.jse.co.za/news/news/boxer-leading-soft-discount-retailer-lists-johannesburg-stock-exchange"
+          },
+          {
+            "label": "Daily Maverick: first trade and closing price reported on the day",
+            "url": "https://www.dailymaverick.co.za/article/2024-11-28-all-smiles-as-discount-retailer-boxer-makes-splashy-debut-on-jse/"
+          }
+        ],
+        "chart": {
+          "title": "Boxer: from the offer to the first close",
+          "currency": "R",
+          "caption": "Rand per share. Offer price from the JSE filing; first trade and close on 28 November 2024 as reported by Daily Maverick. The first point is an allocation price, not an exchange trade.",
+          "points": [
+            {
+              "label": "25 Nov · Offer announced",
+              "value": 54,
+              "event": "R54 allocation price"
+            },
+            {
+              "label": "28 Nov · First trade",
+              "value": 63.01,
+              "event": "First exchange trade"
+            },
+            {
+              "label": "28 Nov · Close",
+              "value": 63.51
+            }
+          ]
+        },
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "Two capital raises, two sets of shares",
+            "caption": "Financing steps, not a diagram of the legal cash transfers.",
+            "steps": [
+              {
+                "label": "Pick n Pay rights offer",
+                "note": "Existing shareholders applied for new Pick n Pay shares. R4bn raised gross."
+              },
+              {
+                "label": "Boxer IPO",
+                "note": "Selected investors subscribed for new Boxer shares. R8.5bn placement."
+              },
+              {
+                "label": "Control stays put",
+                "note": "Pick n Pay kept a 65.6% holding in Boxer."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "A price is not always proceeds",
+            "caption": "The offer and the market trade involved different transactions.",
+            "steps": [
+              {
+                "label": "Offer",
+                "note": "R54 determined what allocated investors paid into the deal."
+              },
+              {
+                "label": "Exchange",
+                "note": "Trades above R63 changed the market value, not the cash already raised."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Applied AI",
+        "title": "Boston changed its traffic lights without giving Google the switches",
+        "deck": "The city used a model to spot mistimed signals and its own engineers to decide what to change. The results show where a narrow AI system can earn its keep, and what its scorecard still misses.",
+        "sections": [
+          {
+            "heading": "A red light for nobody",
+            "text": "You pass a green light and reach the next intersection just as it turns red. The street crossing yours is empty. Enough people make roughly the same trip at roughly the same time for the pattern to show up in traffic data, yet no single driver knows whether it happens every Tuesday or just on the day they are late. Finding out can be more work than fixing it.\n\nBoston’s partnership with Google Research, which began analysing intersections in April 2024, exploited that imbalance. Google used driving trends from Maps to model where motorists stopped and how long they waited. Boston’s traffic engineers received suggestions, checked them and changed selected signal plans on the city's own equipment. Google did not need the authority to operate the signals. In the city’s account, staff implemented recommendations at 114 intersections across 20 neighbourhoods. That count describes how far the approach spread, not how many junctions improved."
+          },
+          {
+            "heading": "What a few seconds can buy",
+            "text": "A signal plan divides time among competing movements. A green light for the main road can mean a red light for the side road or a wait to cross on foot. A timing adjustment can change the length of a green period. It can also change when the period starts relative to another light. The second option is easy to miss if you inspect each junction alone.\n\nThink of cars leaving one green light in a group. By looking at when the front of that group tends to reach the next intersection, an engineer can try to give it a green window there too. The two lights needn't turn green together; it is the delay between them that matters. When it works, a car can pass both lights without getting extra green time at either. When the corridor carries heavy traffic both ways, the arrivals may call for incompatible timings. There is no single offset that makes every driver lucky.\n\nGoogle says its model examines stopping patterns, wait times and the coordination of nearby junctions. Operationally, the useful output is a short list of suspected problems and proposed changes. That changes the search cost for the engineering department. Engineers could retime signals before this project. The interesting question is whether they can identify more worthwhile adjustments with the staff and hardware they already have."
+          },
+          {
+            "heading": "The difference between twenty and thirty-three",
+            "text": "Boston’s 2025 announcement reported an average reduction of 13.5% in delay and 20% in unnecessary stops across newly retimed intersections during phase two, with INRIX helping evaluate results. The city’s headline figure, up to 33% fewer unnecessary stops, describes certain congested sites. It is a best-case figure, not what a driver should expect at a randomly chosen intersection. None of these numbers is a citywide change in trip time.\n\nAn alternative explanation deserves a look. A junction may be selected after a particularly bad stretch, then get better anyway. School holidays, roadworks, or changes in commuter traffic can move a before-and-after result in either direction. The public summary establishes that timings were changed in a real city and that the evaluation found improvements. It doesn't settle how much the model added over conventional engineering, or how much of the effect persisted. A convincing next comparison would look at similar junctions that were not changed, over the same dates, and count delays on side streets as well as on the main road."
+          },
+          {
+            "heading": "Measure the people the model does not see well",
+            "text": "A traffic dashboard can make one outcome very easy to count: how often a car stops. A city has other duties that are harder to infer from driving trends. A pedestrian needs enough time to cross. A late bus full of passengers may matter more than several private cars. A side street should not inherit an hour of longer waits because a corridor looks better on a chart. Even for drivers, a change that pushes a queue around the next corner may look successful if that corner isn't measured.\n\nBoston’s arrangement leaves decisions with the department that can weigh those trade-offs. To judge the next set of changes, it would be useful to see travel time by approach, pedestrian wait and bus delay, checked across weeks rather than a single good afternoon. There will still be intersections where existing engineers can match the recommendation or where the timings are constrained by safety and geometry. That is what makes the example practical: the model can save time by pointing to a problem, even when the right choice is to leave a light alone."
+          }
+        ],
+        "sources": [
+          {
+            "label": "City of Boston: 2025 deployment and phase-two outcomes",
+            "url": "https://www.boston.gov/news/mayor-wu-announces-expansion-project-green-light-signal-optimization-program"
+          },
+          {
+            "label": "Google Research: the recommendation workflow",
+            "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/google-ai-project-greenlight/"
+          }
+        ],
+        "stats": [
+          {
+            "value": "114",
+            "label": "intersections with recommendations implemented, per Boston"
+          },
+          {
+            "value": "13.5%",
+            "label": "average delay reduction in Boston’s phase-two report"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "compare",
+            "title": "Same green time, different start",
+            "caption": "Conceptual sequence; not a reconstruction of any Boston junction.",
+            "steps": [
+              {
+                "label": "Uncoordinated",
+                "note": "Cars leave one light together and meet a red at the next."
+              },
+              {
+                "label": "Timed to arrivals",
+                "note": "The next green begins when the group tends to reach it."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "flow",
+            "title": "From trips to a retiming decision",
+            "caption": "The controller remains under the city’s authority.",
+            "steps": [
+              {
+                "label": "Observe",
+                "note": "Driving trends flag a recurring pattern of stops."
+              },
+              {
+                "label": "Recommend",
+                "note": "The model proposes a change to a specific signal plan."
+              },
+              {
+                "label": "Review",
+                "note": "City engineers decide whether and how to apply it."
+              },
+              {
+                "label": "Measure",
+                "note": "Check what changed, including approaches that might now wait longer."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Logistics",
+        "title": "Maersk bought the ship. Then it had to find the fuel.",
+        "deck": "A vessel that can burn methanol creates demand for a product few ports can reliably supply. A long-term purchase agreement was Maersk’s way of making the missing market more likely to exist.",
+        "sections": [
+          {
+            "heading": "A long first tank",
+            "text": "In 2023 the Laura Mærsk was due to sail approximately 21,500 kilometres from the shipyard in Ulsan, South Korea, to Copenhagen. For Maersk the unusual part of that trip was not the route. It was the need to find enough lower-emissions methanol for it. The company announced that it had secured fuel for the maiden voyage before the ship set off.\n\nThe vessel was a feeder, a relatively small container ship by the standards of the main routes between continents. It could carry about 2,100 twenty-foot-equivalent containers. That made it a useful place to learn how crews, engines and fuel suppliers would cope. The demonstration was real, but it answered a narrow question. A shipping line can make special arrangements for the maiden voyage of a closely watched vessel. It is harder to make those arrangements routine across a fleet whose ships cannot wait at a port for the tank to be filled."
+          },
+          {
+            "heading": "Why a flexible engine helps",
+            "text": "A conventional ship can rely on an established market for marine fuel. A new fuel faces a coordination problem. If a port or supplier invests in making it available before there are dependable buyers, it risks paying for an underused operation. If an owner orders ships that rely on an unusual fuel, it risks having ships that cannot economically follow the routes customers need. Both sides can reasonably prefer to let the other move first.\n\nThe ship’s dual-fuel engine gives the owner an escape hatch: the vessel can operate on methanol or conventional fuel. That makes the order less of a gamble on exactly which ports will supply methanol and when. It also makes the emissions promise conditional. A ship might spend more time on conventional fuel than its designer intended if suitable methanol is expensive or unavailable. Count the vessels and you know the fleet’s capability. Count the relevant fuel actually used and you can start judging what the owners achieved.\n\nA different design would be to wait for plentiful fuel before ordering ships. That would save some early buyers from paying for capacity they barely use. It would also leave producers with little evidence that enough buyers will turn up. The flexible engine and the long-term contract are two ways to get off that stalemate without asking the first vessel to depend on a single fuel."
+          },
+          {
+            "heading": "How to give a factory a customer",
+            "text": "In November 2023 Maersk announced a long-term purchasing agreement with Goldwind. It said the deal covered annual volumes of 500,000 tonnes of bio-methanol and e-methanol, with first volumes then expected in 2026. The company said that volume could support the first 12 large methanol-capable ships it had on order at the time. The number is the announced volume, not evidence that half a million tonnes was produced, delivered or burnt in the first year.\n\nThat kind of contract, known as an offtake agreement, gives a prospective producer something it can point to when deciding whether to build a plant. The buyer, in turn, is less exposed to a spot market that may not have enough fuel for its fleet. The trade-off is commitment: both sides are making decisions about future volumes and market conditions that are still uncertain. The public announcement does not disclose enough to establish the fuel price or the deal’s economics for either side.\n\nThere is a useful distinction between a contract and an actual refuelling. Maersk separately reports that the Laura Mærsk received e-methanol in 2025 from the newly opened Kassø facility in Denmark. That is evidence of a real delivery from Kassø, not proof of deliveries under the Goldwind agreement or of enough supply globally."
+          },
+          {
+            "heading": "From a tank label to an emissions result",
+            "text": "Methanol identifies the fuel, but it does not tell you how that fuel was made. A molecule produced using fossil resources can look the same at the engine as one made using lower-emissions inputs. The International Maritime Organization’s lifecycle method therefore asks what happened both before the fuel went into the tank and after it reached the ship. A comparison limited to the exhaust misses the energy used to make and deliver the fuel.\n\nFor a cargo owner, the useful figures are the amount of lower-emissions fuel actually purchased and used, and the verified lifecycle emissions of that fuel compared with the alternative. For a shipping company, availability along the route and the additional cost matter as much as whether an engine can use it. The Laura Mærsk showed that the machinery and at least part of the supply chain could work together. The larger experiment is whether that chain can deliver enough volume, repeatedly, at a price customers will bear."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Maersk: securing the fuel for the 2023 maiden voyage",
+            "url": "https://www.maersk.com/news/articles/2023/06/13/maersk-secures-green-methanol"
+          },
+          {
+            "label": "Maersk: Goldwind purchase agreement",
+            "url": "https://www.maersk.com/news/articles/2023/11/22/maersk-signs-landmark-green-methanol-offtake-agreement"
+          },
+          {
+            "label": "Maersk: announced annual volume and original fleet assumptions (p. 23)",
+            "url": "https://www.maersk.com/~/media_sc9/maersk/corporate/sustainability/files/resources/2023/maersk-sustainability-report-2023.pdf#page=23"
+          },
+          {
+            "label": "Maersk: actual e-methanol refuelling at Kassø in 2025",
+            "url": "https://www.maersk.com/sustainability/climate/decarbonising-ocean-shipping"
+          },
+          {
+            "label": "IMO: measuring emissions over the full fuel lifecycle",
+            "url": "https://www.imo.org/en/ourwork/environment/pages/lifecycle-ghg---carbon-intensity-guidelines.aspx"
+          }
+        ],
+        "stats": [
+          {
+            "value": "2,100 TEU",
+            "label": "Laura Mærsk’s nominal container capacity"
+          },
+          {
+            "value": "500,000 t/yr",
+            "label": "annual volume announced in the Goldwind deal; not deliveries"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "compare",
+            "title": "One ship, two possible outcomes",
+            "caption": "Engine capability is the same; the fuel used determines the emissions comparison.",
+            "steps": [
+              {
+                "label": "Suitable fuel available",
+                "note": "The vessel can use methanol with a verified lower lifecycle footprint."
+              },
+              {
+                "label": "Fuel not available",
+                "note": "Conventional fuel can keep the vessel operating on the route."
+              }
+            ]
+          },
+          {
+            "section": 3,
+            "kind": "flow",
+            "title": "Follow emissions from source to ship",
+            "caption": "A schematic system boundary, not a carbon estimate.",
+            "steps": [
+              {
+                "label": "Make the fuel",
+                "note": "Feedstock and energy used in production matter."
+              },
+              {
+                "label": "Deliver it",
+                "note": "Transport and preparation add to upstream emissions."
+              },
+              {
+                "label": "Use it",
+                "note": "Combine upstream emissions with what happens on board."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -1694,6 +1978,43 @@
       "title": "How a flight lined up with a taxiway instead of a runway",
       "note": "The investigators show how an overlooked closure, a plausible-looking view and a missing instrument cross-check combined. A concise case study in why independent checks matter.",
       "url": "https://www.ntsb.gov/investigations/pages/dca17ia148.aspx"
+    }
+  ],
+  "2026-12-17": [
+    {
+      "tag": "Logistics",
+      "source": "Panama Canal Authority",
+      "title": "How the Panama Canal reuses water between ships",
+      "note": "The new locks recycle 60% of the water used in a lockage, according to the canal authority. Look for the water-saving basins halfway down: they explain how a larger lock can still draw less fresh water.",
+      "url": "https://pancanal.com/en/green-route-strategy/"
+    },
+    {
+      "tag": "Manufacturing",
+      "source": "Toyota",
+      "title": "How a textile loom shaped Toyota’s assembly line",
+      "note": "Toyota traces its stop-on-abnormality principle to automatic looms. An early stop is conspicuous and costly, which is precisely why it can be cheaper than quietly making the same mistake for a whole shift.",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/production/system/change.html"
+    },
+    {
+      "tag": "Engineering",
+      "source": "U.S. Geological Survey",
+      "title": "The hard part of a fish ladder is finding the front door",
+      "note": "A staircase around a dam is no use if migrating fish swim straight past it. The researchers put different entrances in a test channel to see which flow helped American shad find their way in.",
+      "url": "https://www.usgs.gov/news/featured-story/usgs-research-helps-american-shad-find-their-way"
+    },
+    {
+      "tag": "Money",
+      "source": "Reserve Bank of Australia",
+      "title": "The plastic bubble that becomes Australian banknotes",
+      "note": "Follow the material from pellets through a three-storey bubble to a finished note with a clear window. The central bank includes the production video and a full transcript.",
+      "url": "https://www.banknotes.rba.gov.au/production-and-distribution/production/"
+    },
+    {
+      "tag": "Space",
+      "source": "NASA",
+      "title": "The asteroid whose orbit kept changing after DART",
+      "note": "The initial impact was only part of the story. NASA combined spacecraft images and Earth-based observations to see how a small asteroid’s orbit evolved as material escaped in the weeks afterward.",
+      "url": "https://www.nasa.gov/missions/dart/nasa-study-asteroids-orbit-shape-changed-after-dart-impact/"
     }
   ]
 }
