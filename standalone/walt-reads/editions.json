@@ -1756,6 +1756,288 @@
           }
         ]
       }
+    ],
+    "2026-12-18": [
+      {
+        "tag": "South African business",
+        "title": "Why Capitec sells mobile data without owning the towers",
+        "deck": "A South African bank decided that the airtime button was worth more than a commission. Its experiment shows what a big customer base can do, and what it still has to rent.",
+        "sections": [
+          {
+            "heading": "The button was already there",
+            "text": "The easiest place for Capitec to find someone who needed mobile data was not a shop selling mobile phones. It was the Capitec app. Customers were already using it to top up prepaid phones. In its account of the September 2022 launch of Capitec Connect, the bank said eight million clients already bought prepaid airtime and data through its digital channels. It did not need to persuade them that a banking app was a reasonable place to buy a bundle. They had settled that question themselves.\n\nThe change was easy to miss. A bank selling another network’s airtime is a distributor. When it offers its own mobile service, it gets to decide what the bundle looks like and whose name appears on the bill or top-up. That is a different business, even if a purchase still begins with the same few taps. Capitec’s annual report puts net income from Connect at R442m in the year to February 2026, against R193m the previous year. That is the bank’s reported income measure for Connect, not a claim that it made R442m of stand-alone profit after every cost."
+          },
+          {
+            "heading": "Which business owns which part?",
+            "text": "A mobile network needs radio spectrum, sites, equipment and the people who keep it working. A mobile virtual network operator sells a mobile service over infrastructure it does not own. In Capitec’s case, its FAQ says Connect uses MTN’s national infrastructure through Cell C. Capitec can focus on drawing up offers and selling them to customers; the radio signal still comes from somebody else’s network.\n\nThe split matters because the two sides are good at different things. A network has an expensive system to run whether an individual customer uses an extra gigabyte or not. Selling capacity wholesale can bring it a customer it might not otherwise have won, though there is a trade-off if the reseller takes someone who would have paid the network directly. Capitec, meanwhile, can put the service where many people are already looking at their balance and buying airtime. In FY2025 it reported that four-fifths of sales were through the app. That is evidence of where purchases took place, not proof of what it cost to acquire those customers."
+          },
+          {
+            "heading": "A bundle is also a bet about usage",
+            "text": "Capitec’s own price list makes the design choices visible. It lists bundles with an expiry date alongside a non-expiring option. On the published examples, an unlinked customer pays R45 for 1GB without a bundle expiry, or R25 for 1GB valid for seven days. The more useful choice depends on what the customer will actually use: paying less for data that disappears before you need it is not necessarily cheaper. Nor does no expiry on a bundle mean a SIM can be left inactive indefinitely; the bank describes an inactivity policy separately.\n\nThe service can also give clients extra data on eligible prepaid purchases when they link their Connect number to their bank account. That could make the bank and the mobile service more useful together. It could also cost money if a reward mostly goes to people who would have used both anyway. The existence of a reward tells us the behaviour Capitec wants; the public figures do not tell us how much of that behaviour the reward bought."
+          },
+          {
+            "heading": "What would make the case stronger?",
+            "text": "There are signs this is more than a SIM people collect and forget. In its August 2026 half-year release, Capitec reported 1.8m Connect clients active in the previous three months, versus 1.1m a year earlier, while data usage climbed from 14.9m GB to 34.3m GB. Those figures tell us usage deepened. They do not separate customers who switched their main line from those who added a second SIM for a cheap bundle. And they do not disclose the wholesale price of each unit of network capacity.\n\nAn investor looking for the next clue should watch two things: whether active users keep buying after their first offers, and whether net income keeps pace as usage rises. More gigabytes mean more traffic, but not necessarily more margin. A wholesale price change, heavier use of discounted data, or weaker repeat purchases could separate those trends. Conversely, growth would look more durable if customers continued buying regular bundles without unusually generous introductory incentives.\n\nThe part worth copying is not necessarily the SIM. It is the decision to notice a small thing customers already do, then ask which part of it the distributor could do better itself. Capitec chose the product and the checkout, not the tower. Whether it keeps earning more from that choice depends partly on how much the tower owner charges for everything the app cannot do."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Capitec FY2026 integrated annual report, p. 23",
+            "url": "https://www.capitecbank.co.za/globalassets/pages/investor-relations/financial-results/2026/annual-report/integrated_annual_report_2026.pdf#page=23"
+          },
+          {
+            "label": "Capitec August 2026 interim results",
+            "url": "https://www.capitecbank.co.za/blog/news/2026/interim-results/"
+          },
+          {
+            "label": "Capitec’s launch account and existing prepaid customer base",
+            "url": "https://www.capitecbank.co.za/blog/news/2023/capitecs-strive-for-digital-financial-inclusivity-sees-a-17-growth-in-headline-earnings/"
+          },
+          {
+            "label": "Capitec: network and linking FAQ",
+            "url": "https://www.capitecbank.co.za/were-here-to-help/faqs/"
+          },
+          {
+            "label": "Capitec’s published prepaid bundle prices",
+            "url": "https://www.capitecbank.co.za/personal/connect/capitec-bundles/"
+          },
+          {
+            "label": "Capitec FY2025 results summary, p. 11",
+            "url": "https://www.capitecbank.co.za/globalassets/pages/investor-relations/financial-results/2025/audited-results/cpify25_summary.pdf#page=11"
+          }
+        ],
+        "stats": [
+          {
+            "value": "R442m",
+            "label": "Capitec Connect FY2026 net income, as reported"
+          },
+          {
+            "value": "1.8m",
+            "label": "Connect clients active in the three months to August 2026"
+          }
+        ],
+        "chart": {
+          "title": "The income from Capitec’s mobile service",
+          "currency": "R",
+          "caption": "Figures in millions of rand. Capitec Connect net income, as reported in the FY2026 annual report. Financial years ended February; not the share price or stand-alone net profit.",
+          "points": [
+            {
+              "label": "FY2025",
+              "value": 193,
+              "event": "R193m reported"
+            },
+            {
+              "label": "FY2026",
+              "value": 442,
+              "event": "R442m reported"
+            }
+          ]
+        },
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "From the app to the antenna",
+            "caption": "The commercial and radio layers are separate. The diagram does not show how the partners divide income.",
+            "steps": [
+              {
+                "label": "Capitec app",
+                "note": "The customer buys data or airtime."
+              },
+              {
+                "label": "Capitec Connect",
+                "note": "The bank offers the mobile plan and bundle."
+              },
+              {
+                "label": "Cell C and MTN",
+                "note": "Connect uses MTN infrastructure through Cell C."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Same gigabyte, different expiry",
+            "caption": "This compares two published offers for an unlinked number, not lifetime costs.",
+            "steps": [
+              {
+                "label": "Seven days",
+                "note": "R25 buys 1GB that must be used within the bundle window."
+              },
+              {
+                "label": "No bundle expiry",
+                "note": "R45 buys 1GB without that deadline, subject to the SIM’s service terms."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Logistics",
+        "title": "The fastest blood delivery may also be the one you never make",
+        "deck": "In Rwanda, quick dispatch by drone was associated with less expired blood. The economic puzzle is why moving inventory faster might let hospitals hold less of it.",
+        "sections": [
+          {
+            "heading": "Two ways to run out",
+            "text": "Imagine a small hospital with one last unit of a particular blood product. Keep two next time and the second may expire before it is needed. Keep one and an unexpectedly busy night could leave the hospital short. An emergency does not wait for demand to even out over the month, and a blood bank cannot salvage a product simply because it was expensive to collect and prepare. When roads make replenishment slow or unpredictable, putting extra stock close to the patient is a rational response. It is also a way to create waste.\n\nRwanda changed the replenishment option. Researchers studying 20 health facilities counted 12,733 orders carried by drone from March 2017 to December 2019. About 43% were classified as emergency orders. The interesting question was not just how quickly one order could travel through the air. It was whether having that option changed what expired on the shelves."
+          },
+          {
+            "heading": "What the clock actually measured",
+            "text": "The recorded drone deliveries averaged 49.6 minutes. For the emergency-delivery comparison, the authors used two sets of estimated road times: one from regional blood centres and another from Google Maps. The resulting estimated time advantages were 79 and 98 minutes, respectively. Those are not measurements from paired races with a car and a drone dispatched at the same instant. Both road comparisons are estimates. The difference varied markedly by hospital and road conditions, sometimes amounting to only a few minutes.\n\nThe distinction changes the procurement question. Buying an air delivery service because it won against an estimated slow road route makes more sense in places where the road really is the bottleneck. In a hospital near a blood centre, or on a good road where a scheduled van is already bringing several orders, the value of air transport may be smaller. And an average cannot tell a hospital how often the service arrives too late in the small number of cases when nearly every minute matters."
+          },
+          {
+            "heading": "Why the expiry numbers matter",
+            "text": "Before a delivery system can save stock, someone has to trust it enough to change a decision. A hospital could keep a smaller buffer for rarely needed products. A central blood centre could hold some of the inventory for several hospitals instead of each one keeping an extra unit for itself. Sharing that buffer can reduce waste if demand is not surging everywhere at once and the central stock is compatible with what people need. It can also leave more units in circulation at the centre where there are more chances to use them before they expire.\n\nUsing administrative records from before and after the service began, the study estimated 7.1 fewer expired units per month across the facilities after introduction, equivalent in its analysis to a 67% reduction at 12 months. It did not have a separate control group. Other changes to ordering, stock management or demand could also have affected expirations. The result is consistent with the idea that quick replenishment let sites waste less, but the study did not directly establish which staff decisions changed. It also did not measure patient outcomes."
+          },
+          {
+            "heading": "When the van still wins",
+            "text": "It is tempting to put the drone on one side of a spreadsheet and the existing road service on the other. That compares vehicles. A better comparison is between operating plans. One plan might keep scheduled ground distribution for predictable demand and rely on rapid dispatch for rare, urgent orders. Another might place more stock at a facility that is repeatedly short. A third might fix the slow part of the ordering process if the dispatch is often late before anyone has set off. None of these choices comes out of the flight speed alone.\n\nTo tell which works, a service would need to record its time from request to receipt, including cancelled and diverted orders, and track stockouts, expirations and the costs of both ground and air delivery. It would also need to look separately at hospitals with easy and difficult routes. If availability rose only at the remote sites, making every hospital buy the same service could undo some of the case for using it. If expiry fell but stockouts rose, the inventory saving would carry a cost not visible in the waste data.\n\nThis is what makes the Rwandan case useful beyond drones. The fastest vehicle does not itself reduce expiry. A replenishment option that people can count on might change how much stock has to wait for an emergency in the first place. The research measured a promising change in timing and waste. The investment decision still turns on how often fast delivery changes the outcome, and what it costs to make it dependable."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Full open-access study, The Lancet Global Health",
+            "url": "https://www.thelancet.com/article/S2214109X22000481/pdf"
+          },
+          {
+            "label": "Rwanda National Health Research publication record",
+            "url": "https://rbc.gov.rw/rnhrr/pub?code=279"
+          }
+        ],
+        "stats": [
+          {
+            "value": "49.6 min",
+            "label": "Mean recorded drone delivery time in the study"
+          },
+          {
+            "value": "67%",
+            "label": "Estimated lower expirations at month 12; no control group"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 0,
+            "kind": "compare",
+            "title": "Two places to keep the buffer",
+            "caption": "A conceptual inventory choice. The study did not measure exact buffer sizes.",
+            "steps": [
+              {
+                "label": "Extra stock at each hospital",
+                "note": "Immediate access where it sits, but quiet sites may not need it before expiry."
+              },
+              {
+                "label": "Stock pooled at a blood centre",
+                "note": "More sites can draw from one buffer if fast delivery is reliable."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "flow",
+            "title": "From faster delivery to less waste",
+            "caption": "The proposed mechanism, not proof that staff changed each step.",
+            "steps": [
+              {
+                "label": "Shorter replenishment",
+                "note": "An urgent order can arrive sooner."
+              },
+              {
+                "label": "Change the buffer",
+                "note": "Staff may be able to hold less unused stock nearby."
+              },
+              {
+                "label": "Fewer expirations",
+                "note": "Fewer units face a long wait on a quiet shelf."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Applied AI",
+        "title": "The AI productivity trial that people stopped wanting to join",
+        "deck": "The first software experiment found a slowdown. Its follow-up exposed a trickier problem: once tools become useful to some people, asking them to switch them off changes who volunteers.",
+        "sections": [
+          {
+            "heading": "Put the stopwatch on the whole job",
+            "text": "A coding assistant can send back a page of code before its user finishes a sip of coffee. That is easy to see. The harder part is everything the programmer does after the code arrives: understanding the suggestion, deciding if it belongs in this project, running tests and redoing the pieces that looked better than they were. If an experiment stops its timer when the first draft appears, it measures a useful feat, but not quite the job an employer is paying for.\n\nIn early 2025, the research group METR tried a test closer to that job. Sixteen experienced open-source developers worked on 246 real tasks in large projects they already knew. Each task was randomly assigned to a group in which AI could be used or a group in which it could not. In that setting, allowing AI made tasks take 19% longer on average. The authors’ February 2026 update restated a confidence interval running from 2% to 39% longer. The result was about those developers, those tasks and those tools, not every programmer or every model that has appeared since."
+          },
+          {
+            "heading": "When the expert has the head start",
+            "text": "A newcomer has to discover where a project keeps its settings, what the tests mean and who relies on a particular bit of code. To a longtime maintainer, many of those answers are already familiar. The assistant may have less to teach that second person, and still need enough context to avoid a plausible but wrong suggestion. A clever reorganisation can be a nuisance if a task only required changing two lines in a way that preserves an obscure compatibility rule. In that case, typing was not the expensive activity; deciding what should not change was.\n\nThat explanation fits why the result might differ from a contest on isolated programming problems. It is not proof that reviewing suggestions alone caused the slowdown. The trial estimates what happened when experienced people were allowed to use the tools, with all the workflow changes that permission can induce. It does not isolate the cost of prompting, review, coding habits or checking mistakes. Nor does it measure benefits such as mentoring a newcomer or tackling work a team would not otherwise attempt."
+          },
+          {
+            "heading": "The missing volunteers",
+            "text": "When METR returned to the question with later tools, some developers said they would rather not take part than be asked to do half their tasks without AI. Some participants also chose not to submit particular jobs for the trial because they did not want to risk having to do those jobs without the tools. Random assignment makes the comparison fair for the jobs that actually go into the lottery. It cannot put the missing developers or missing jobs back in.\n\nMETR noticed other changes, too. It reduced pay for participation, which may have changed who was willing to sign up. Estimating time on individual tasks became harder for developers who ran several agents concurrently. A programmer can spend ten minutes arranging for two agents to work in parallel; waiting time, hands-on time and time until both tasks are done are then three different numbers.\n\nThe later estimates pointed towards speedups for the sampled groups, but their uncertainty intervals included a slowdown. METR judged the evidence too weak to say how large the broader improvement was. Losing enthusiasts could make an estimate look less favourable for AI, but it does not tell us by how much. The enthusiasts’ beliefs are themselves not a stopwatch reading."
+          },
+          {
+            "heading": "A better question for a team",
+            "text": "A manager can still run a useful local test. First decide whether the bottleneck is programmer attention or the time until a reviewed change can ship. Then choose work that represents what the team actually does, record what did not make it into the test, and use the same acceptance bar in both conditions. Track time to an accepted change, reviewer effort and rework, not just completed tickets or a pleasant feeling at the keyboard. If agents run in parallel, keep hands-on minutes separate from elapsed time.\n\nThe test may produce different answers for different jobs. An assistant could save time on unfamiliar scaffolding but slow down a maintainer fixing a delicate problem in a part of the codebase they know well. Showing both results is more useful than rounding them into a company-wide productivity number. It tells people where to change how they work.\n\nMETR’s initial trial showed why it is worth timing a real job. Its follow-up showed why it is worth asking which real jobs people will let you time. If the best candidates for assistance are the first to disappear from the sample, better randomisation inside that sample cannot solve the whole problem."
+          }
+        ],
+        "sources": [
+          {
+            "label": "METR’s 2025 developer productivity trial",
+            "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+          },
+          {
+            "label": "METR’s follow-up and study-design update",
+            "url": "https://metr.org/blog/2026-02-24-uplift-update/"
+          },
+          {
+            "label": "Full trial methods and possible explanations",
+            "url": "https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf"
+          }
+        ],
+        "stats": [
+          {
+            "value": "246",
+            "label": "Real tasks in the early-2025 randomised study"
+          },
+          {
+            "value": "+19%",
+            "label": "Average time with AI allowed in the early-2025 trial"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 0,
+            "kind": "flow",
+            "title": "Where the timer should stop",
+            "caption": "A schematic of an accepted software change. It does not assign time or credit to any one stage.",
+            "steps": [
+              {
+                "label": "Choose a real task",
+                "note": "The job comes from the project, not a made-up puzzle."
+              },
+              {
+                "label": "Write and test",
+                "note": "Draft, check and fix the change."
+              },
+              {
+                "label": "Reach acceptance",
+                "note": "Use a comparable definition of done."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Fair assignment cannot replace missing work",
+            "caption": "Both examples describe the sample, not how big any bias was.",
+            "steps": [
+              {
+                "label": "A submitted task",
+                "note": "The trial can assign AI allowed or not allowed fairly."
+              },
+              {
+                "label": "A withheld task",
+                "note": "The trial learns nothing directly about a task that never enters it."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -2015,6 +2297,43 @@
       "title": "The asteroid whose orbit kept changing after DART",
       "note": "The initial impact was only part of the story. NASA combined spacecraft images and Earth-based observations to see how a small asteroid’s orbit evolved as material escaped in the weeks afterward.",
       "url": "https://www.nasa.gov/missions/dart/nasa-study-asteroids-orbit-shape-changed-after-dart-impact/"
+    }
+  ],
+  "2026-12-18": [
+    {
+      "tag": "Engineering",
+      "source": "Network Rail",
+      "title": "Why British railways paint some rails white",
+      "url": "https://www.networkrail.co.uk/campaigns/hot-weather-and-the-railway/",
+      "note": "When the steel gets hot, a painted rail and a slower train solve different parts of the same problem. The operator explains which fixes work on the rails and which work on the wires overhead."
+    },
+    {
+      "tag": "Aviation",
+      "source": "NASA Earth Observatory",
+      "title": "A jet’s white streak can outlast the jet by hours",
+      "url": "https://science.nasa.gov/earth/earth-observatory/the-evolution-of-a-contrail-78154/",
+      "note": "Satellite images show a straight exhaust trail spreading into a cloud. The surprise is that a line that looks artificial from the ground can eventually become hard to distinguish from natural cirrus."
+    },
+    {
+      "tag": "Markets",
+      "source": "Bank of England",
+      "title": "What central banks do with the bonds they bought",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/quantitative-easing",
+      "note": "An accessible explanation of why a central bank buys bonds to influence long-term borrowing costs, and what happens when it lets those holdings run down or sells them."
+    },
+    {
+      "tag": "Weather",
+      "source": "NOAA",
+      "title": "Why thunder sometimes cracks and sometimes rolls",
+      "url": "https://www.noaa.gov/jetstream/lightning/sound-of-thunder",
+      "note": "A lightning bolt is not a single point making a single noise. The diagrams explain how different parts of the bolt can reach your ears at different times."
+    },
+    {
+      "tag": "Measurement",
+      "source": "NIST",
+      "title": "What an atomic clock counts",
+      "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-second",
+      "note": "A pendulum and an atomic clock both need something repeatable. The hard part is finding a repeatable tick that people on opposite sides of the world can agree on."
     }
   ]
 }
