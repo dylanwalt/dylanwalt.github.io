@@ -2038,6 +2038,275 @@
           }
         ]
       }
+    ],
+    "2026-12-19": [
+      {
+        "tag": "South African business",
+        "title": "Canal+ bought MultiChoice. It did not buy control of the licence.",
+        "deck": "The R125 cash offer settled what shareholders got. A separate deal determined who would control the right to broadcast in South Africa.",
+        "sections": [
+          {
+            "heading": "One purchase, two kinds of control",
+            "text": "On 10 December 2025 MultiChoice disappeared from the Johannesburg Stock Exchange. That is the cleanest moment in a messy takeover: five days earlier Canal+ had completed its acquisition. A shareholder who had followed the saga from the first approach could now put a number on the outcome. The French group offered R125 in cash for each share it did not already own. But if the shareholder had asked what exactly Canal+ now controlled, the answer required a diagram rather than a price.\n\nThe company that holds the commercial subscription television broadcasting licence in South Africa was carved out before implementation. The Competition Tribunal’s July 2025 explanation makes the consequence unusually explicit: neither Canal+ nor MultiChoice Group would exercise control over that company, known in the merger documents as LicenceCo, as defined under the Competition Act. The acquired group and the licensed broadcaster are not interchangeable, even if someone watching the rugby recognises only one brand."
+          },
+          {
+            "heading": "How the price moved",
+            "text": "Canal+ did not start at R125. In early February 2024 it floated R105 per share in a non-binding proposal, which the MultiChoice board rejected. Canal+ subsequently crossed 35% ownership. The Takeover Regulation Panel ruled that it had to make an offer for the shares it did not hold. The eventual mandatory offer was R125. The joint announcement distinguished that price from the regulatory minimum, approximately R105. Crossing the threshold explains why an offer had to be made; it does not explain all of the extra R20.\n\nA share price and an offer price also answer different questions. The April terms announcement used a pre-approach closing price of R75 to illustrate the premium. That does not mean an investor who learned of the transaction could simply buy at R75 and redeem at R125. Once the offer became known, the market had to weigh what the shares would be worth without it, the chance regulators would approve, and how long a holder would wait to get paid. A premium quoted against an earlier close describes the buyer’s terms, not a return available to everyone."
+          },
+          {
+            "heading": "Why not just buy everything?",
+            "text": "The Tribunal’s account points to restrictions on foreign control of South African broadcasting services under the Electronic Communications Act. This was not a problem a higher price to shareholders could fix. The parties separated LicenceCo and committed to a structure in which historically disadvantaged people and workers would hold the majority of its equity, economic and voting interests. That included a direct stake held through an employee-focused trust. The approval also put constraints on the licence holder’s governance documents so that control would not quietly follow the commercial relationship.\n\nThe distinction is more than a matter of which name is on a certificate. A group that produces programmes, negotiates rights or sells technology can have considerable commercial influence without having legal control of the licensed broadcaster. Conversely, a separate board and shareholders do not make one organisation commercially independent of its biggest partner. The useful question is which decisions the broadcaster can make for itself, and what happens if the two businesses disagree. The published conditions answer part of that question; the way the companies operate will answer more."
+          },
+          {
+            "heading": "The savings are a target. The carve-out is a condition.",
+            "text": "A simple explanation for the deal is that two media businesses can buy and distribute some things more cheaply together. Canal+ has given that idea a figure: by 2030 it targets more than €400m of annualised savings measured against operating profit before amortisation, and more than €300m on a free-cash-flow basis. These are management targets, not savings already earned. It is possible to spread the cost of a technology platform across more customers; it is not possible to assume a sports rights contract in one territory automatically gives the buyer the right to show the same match in another.\n\nThe approval itself also put limits on what could happen quickly. It includes a three-year commitment against South African retrenchments resulting from the merger and commitments on local content and procurement. Those conditions do not tell us that subscribers will pay less, or that spending on a given show will rise. To judge the deal from the sofa, watch which packages and content change, and at what price. To judge it from the shareholder register, watch whether reported cash flows justify the price and the integration costs. R125 answered what Canal+ was prepared to pay. It could not answer either of those later questions."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Canal+ and MultiChoice: joint offer circular announcement",
+            "url": "https://www.canalplusgroup.com/en/mandatoryoffermultichoice/multichoice-post-56"
+          },
+          {
+            "label": "Canal+: mandatory offer terms and reference price",
+            "url": "https://www.canalplusgroup.com/en/press/mandatory-offer-by-canal-in-respect-of-multi-choice"
+          },
+          {
+            "label": "South Africa’s Competition Tribunal: merger conditions",
+            "url": "https://comptrib.co.za/info-library/press-room/competition-tribunal-approves-canal-and-multichoice-merger-with-conditions"
+          },
+          {
+            "label": "Canal+: completion and delisting",
+            "url": "https://investors.canalplusgroup.com/en/shareholders/multichoice-acquisition/"
+          },
+          {
+            "label": "Canal+: 2030 savings targets",
+            "url": "https://investors.canalplusgroup.com/en/news-events/financial-news/synergies-target-canalplus-mcg/"
+          }
+        ],
+        "stats": [
+          {
+            "value": "R125",
+            "label": "Cash offer per remaining share"
+          },
+          {
+            "value": "35%",
+            "label": "Shareholding threshold crossed before mandatory offer"
+          },
+          {
+            "value": "3 years",
+            "label": "Protection against merger-related retrenchments in South Africa"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "How the takeover offer came about",
+            "caption": "A sequence of decisions, not a share-price chart.",
+            "steps": [
+              {
+                "label": "R105 proposal",
+                "note": "MultiChoice’s board rejected the non-binding approach."
+              },
+              {
+                "label": "35% crossed",
+                "note": "The takeover regulator required an offer for remaining shares."
+              },
+              {
+                "label": "R125 in cash",
+                "note": "The final offer was above the regulatory minimum."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "The group and the broadcaster",
+            "caption": "The Tribunal kept control of the licence holder separate from control of the group.",
+            "steps": [
+              {
+                "label": "MultiChoice Group",
+                "note": "Canal+ completed its acquisition in December 2025."
+              },
+              {
+                "label": "LicenceCo",
+                "note": "Carved out before the merger, with separate ownership and governance."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Applied AI",
+        "title": "The geometry AI that knew when to draw another line",
+        "deck": "AlphaGeometry made progress by assigning invention and verification to different systems. Its result is as much about the test as it is about the model.",
+        "sections": [
+          {
+            "heading": "The missing line",
+            "text": "Draw an isosceles triangle. The two sides that meet at the top are equal, and you want to show that the two angles along the base are equal as well. A drawing makes that fact look obvious. It does not prove it: perhaps the illustrator just made the triangle look symmetrical. One way to give a reason is to draw from the top vertex to the midpoint of the base. Now the two smaller triangles have three matching side lengths. Their corresponding angles must match. The most useful object in the proof was not in the original question.\n\nThat is a small version of the problem DeepMind and New York University tackled with AlphaGeometry. Rules for comparing triangles are easy to write down. The difficult part is choosing the extra point, line or circle that makes those rules useful. A proof checker can distinguish valid reasoning from invalid reasoning once given the steps. It cannot necessarily tell you which promising step to try next, any more than the rules of chess tell you which legal move is best."
+          },
+          {
+            "heading": "The division of labour",
+            "text": "AlphaGeometry uses a rule-based engine to derive what it can from the objects it has. If deductions reach the desired result, it has a proof. If they run out, a trained model proposes a construction that might help. The engine tries reasoning with the new object in place. A suggestion can be fruitless without poisoning the proof, because the model is not the authority on whether the conclusion follows. The system can try other suggestions rather than having to bluff its way to an answer.\n\nWhy not rely on deduction alone? On some problems that is exactly enough. But once the missing ingredient is an object that was never named, an exhaustive search needs to decide what objects to make in the first place. Why not use the language model alone? It might produce an elegant explanation, but sounding like a proof does not make it one. The architecture is useful because one part can be inventive without also being asked to grade its own work. That is a more interesting design choice than simply giving a larger model more examples."
+          },
+          {
+            "heading": "Where a hundred million examples came from",
+            "text": "There are not nearly enough annotated Olympiad solutions to train on at that scale, especially if the aim is to learn which additions rescue a stalled proof. The researchers worked in the other direction. By generating geometric configurations and using deduction to see what followed from them, they could turn some resulting deductions into problems with known proofs. The examples are synthetic in the sense that the questions were made by a machine; their value is that the derivations can be checked. The team reports generating 100 million examples without relying on human demonstrations.\n\nThat choice shifts the bottleneck. A human author is not needed to write each exercise, but a researcher still has to choose the mathematical language, the permitted constructions and the rules that check the results. A system can therefore be excellent at exploring the world it has been given while still failing to represent an interesting problem outside that world. More synthetic examples do not, by themselves, expand what the proof engine can express."
+          },
+          {
+            "heading": "What 25 out of 30 does not say",
+            "text": "On the authors’ benchmark of 30 translated Olympiad geometry problems drawn from 2000 through 2022, AlphaGeometry solved 25; the prior method they used for comparison solved ten. DeepMind estimates that human gold medallists averaged 25.9 on those same problems. That is a substantial result on a specified set, not a claim that the program sat a full Olympiad, read every question in its original language or could earn a gold medal. Formalising an informal diagram or sentence is work, and it was not what this score measured.\n\nThe feature to borrow is narrower, and more practical. When facing a task with a reliable way to check proposed answers, separate the ability to find ideas from the authority to accept them. A system can tolerate several bad suggestions when each can be cheaply discarded, and a good suggestion must still earn its place. Where the test is incomplete or the input has been translated wrongly, that guarantee ends. AlphaGeometry’s most revealing achievement is not that a model could draw a useful line. It is that the rest of the system did not have to trust it."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Google DeepMind and NYU: AlphaGeometry explainer and benchmark",
+            "url": "https://deepmind.google/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/"
+          },
+          {
+            "label": "Trinh et al.: original Nature paper",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10794143/"
+          }
+        ],
+        "stats": [
+          {
+            "value": "25 of 30",
+            "label": "Problems solved on the authors’ geometry benchmark"
+          },
+          {
+            "value": "10 of 30",
+            "label": "Solved by the previous method used for comparison"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 0,
+            "kind": "flow",
+            "title": "An extra line makes a proof possible",
+            "caption": "A simple illustrative proof, not a benchmark problem.",
+            "steps": [
+              {
+                "label": "Start with equal sides",
+                "note": "An isosceles triangle gives you two known lengths."
+              },
+              {
+                "label": "Join the top to the midpoint",
+                "note": "You get two smaller triangles with three matching sides."
+              },
+              {
+                "label": "Compare their base angles",
+                "note": "The angles match because the triangles are congruent."
+              }
+            ]
+          },
+          {
+            "section": 1,
+            "kind": "compare",
+            "title": "Suggesting versus proving",
+            "caption": "The learned model searches; the rule-based engine decides what follows.",
+            "steps": [
+              {
+                "label": "Suggest a construction",
+                "note": "A model proposes a point, line or circle worth trying."
+              },
+              {
+                "label": "Check the consequences",
+                "note": "A deduction engine applies explicit rules rather than accepting the suggestion as a proof."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Aviation engineering",
+        "title": "Why roughly 6,000 Airbuses needed attention after one incident",
+        "deck": "A short-lived flight-control upset led to a fleet-wide precaution. The number measures shared exposure, not how often the problem happened.",
+        "sections": [
+          {
+            "heading": "One flight, thousands of aircraft",
+            "text": "An airliner in smooth air does not normally pitch down without being told to. When a JetBlue A320 did so in October 2025, the US National Transportation Safety Board opened an investigation. The crew diverted. But the event did not stay a matter for one airline. On 28 November Airbus called for precautionary action across part of the A320 family. On 1 December it put the number of potentially affected aircraft at about 6,000 and said that fewer than 100 still needed modification. The size of the response poses a puzzle: how can a problem found on one flight require attention on so many aircraft?\n\nThe answer is that the population exposed to a fault is not the number of times the fault has happened. Airlines buy aircraft from many batches and operate them in different places, but different aircraft can carry the same flight-control computer configuration. Once investigators identify a credible problem that follows a configuration, regulators can act on the inventory of aircraft that have it. They need not wait for a second fleet of symptoms to reveal itself."
+          },
+          {
+            "heading": "What a flight computer adds",
+            "text": "In a fly-by-wire airliner the cockpit controls send electrical signals; computers interpret those signals, use other information about the aircraft’s state and command the actuators that move flight-control surfaces. The point is not just to replace a cable with a wire. This architecture allows the relationship between a pilot’s input and the aircraft’s response to reflect the conditions in which it is flying. It also means that computing equipment now sits on a path where a wrong result matters.\n\nA familiar response to an electronics failure is to add a spare. But there is a difference between a component that fails independently and multiple units sharing a design or software fault. For example, two appliances on the same power strip offer no protection against the strip losing power. In flight controls the analogy is only about shared dependencies; it is not a description of the A320’s redundancy or an assertion that all its computers failed together. The lesson is to ask not just how many backups exist, but which kinds of failure they are independent of."
+          },
+          {
+            "heading": "What was known when the decision was made",
+            "text": "Airbus said that intense solar radiation might corrupt data important to flight controls. That was the manufacturer’s explanation of a possible mechanism, not a final accident finding. The NTSB preliminary report documents the event and identifies a software design concern as a possible contributing factor; the European Union Aviation Safety Agency treated the configuration as an unsafe condition requiring action. These documents have different jobs. One investigates what happened to the particular plane; the other sets what operators must do when there is enough evidence of risk elsewhere in the fleet.\n\nThe earlier emergency directive was subsequently superseded by a July 2026 European directive covering replacement of the relevant flight-control computers. This too is a useful distinction. An immediate precaution can narrow exposure while a fuller fix and clearer definitions of the affected equipment are worked out. A later directive need not mean the first response was a mistake. Conversely, announcing that most aircraft were modified does not mean the underlying physics was settled at the moment they were returned to service."
+          },
+          {
+            "heading": "What the weekend measured",
+            "text": "The near-term achievement was a rollout rather than a discovery. Airbus and the airlines had to identify affected aircraft, make the specified changes, and get them back into service. The numbers released on 1 December are a progress report, from the manufacturer, on that work. They do not tell us how many flights were delayed, how many passengers were affected or how likely an individual aircraft was to experience the problem. In particular, dividing one incident by the number of potentially affected aircraft would not yield a useful risk estimate. There is no denominator of comparable flights or exposure in that calculation.\n\nIt is tempting to say either that software made aircraft fragile or that the speed of the fix proves there was little wrong. Neither follows. A common configuration can create a wide area of exposure, and clear configuration records can also make the response quick. The revealing measure is how reliably the industry can tell which planes need the fix and verify they received it, without waiting for certainty about every detail of the triggering event. That is why a safety intervention can be large even when the initiating event is rare."
+          }
+        ],
+        "sources": [
+          {
+            "label": "NTSB: preliminary investigation ENG26LA004",
+            "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GeneratePreliminaryReport/201942/pdf"
+          },
+          {
+            "label": "Airbus: 28 November 2025 precautionary action",
+            "url": "https://mediaassets.airbus.com/pm_38_774_774993-mdoy49d4ws.pdf"
+          },
+          {
+            "label": "Airbus: 1 December 2025 rollout update",
+            "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2025-12/airbus_provides_update_on_deployment_of_a320_family_precautionary_fleet_measures.pdf"
+          },
+          {
+            "label": "EASA: July 2026 directive superseding emergency directive",
+            "url": "https://ad.easa.europa.eu/ad/2026-0134"
+          }
+        ],
+        "stats": [
+          {
+            "value": "~6,000",
+            "label": "Aircraft potentially affected, per Airbus"
+          },
+          {
+            "value": "<100",
+            "label": "Still requiring modification in Airbus’s 1 December 2025 update"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 0,
+            "kind": "flow",
+            "title": "How one incident became a fleet check",
+            "caption": "The stages of the response, not a count of in-flight events.",
+            "steps": [
+              {
+                "label": "One flight investigated",
+                "note": "A pitch excursion prompted a safety investigation."
+              },
+              {
+                "label": "Shared configuration identified",
+                "note": "Operators could check which aircraft were potentially affected."
+              },
+              {
+                "label": "Fleet action",
+                "note": "Affected aircraft required a specified modification."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Two documents, different questions",
+            "caption": "An investigation and a directive serve different purposes.",
+            "steps": [
+              {
+                "label": "Investigation",
+                "note": "Reconstruct what happened on the flight and evaluate explanations."
+              },
+              {
+                "label": "Directive",
+                "note": "Define the affected equipment and required action to reduce exposure."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -2334,6 +2603,43 @@
       "title": "What an atomic clock counts",
       "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-second",
       "note": "A pendulum and an atomic clock both need something repeatable. The hard part is finding a repeatable tick that people on opposite sides of the world can agree on."
+    }
+  ],
+  "2026-12-19": [
+    {
+      "tag": "Logistics",
+      "source": "World Shipping Council",
+      "title": "Why one ship can dominate a year’s container losses",
+      "note": "Worldwide losses more than doubled in 2025, but one ship accounted for 640 of the estimated 1,478 containers lost. The report is a good lesson in why a rising annual total need not mean that a typical voyage has become dramatically riskier.",
+      "url": "https://www.worldshipping.org/news/world-shipping-council-releases-containers-lost-at-sea-report-2026-update"
+    },
+    {
+      "tag": "South African business",
+      "source": "South African Government",
+      "title": "Who gets paid when rooibos leaves the farm?",
+      "note": "South Africa’s rooibos agreement uses a levy on the farmgate price to share proceeds with San and Khoi communities. This explains where the first R12.2m went and why collecting the money and distributing it are separate problems.",
+      "url": "https://www.gov.za/news/media-statements/foresty-fisheries-and-environment-payment-benefits-rooibos-san-and-khoi"
+    },
+    {
+      "tag": "Finance",
+      "source": "Bank of England",
+      "title": "How gold changes hands without leaving a vault",
+      "note": "A gold bar can change owners in London without budging. The central bank explains how it records title to specific bars and why custody close to a liquid market matters.",
+      "url": "https://www.bankofengland.co.uk/bank-insights/2026/banking-services-for-central-bank-customers"
+    },
+    {
+      "tag": "Engineering",
+      "source": "NASA",
+      "title": "Why Webb is wrapped in five thin layers, not one thick one",
+      "note": "An infrared telescope can be blinded by its own warmth. NASA explains why the shield’s gaps and shape matter as much as the material.",
+      "url": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-does-webb-stay-cold/"
+    },
+    {
+      "tag": "Fintech",
+      "source": "Bank for International Settlements",
+      "title": "What if payment networks could plug into one another?",
+      "note": "Two countries can each move money instantly at home without being able to do it across their border. Nexus explains the case for a common connection rather than a separate integration for every pair of countries.",
+      "url": "https://www.bis.org/project/nexus"
     }
   ]
 }
