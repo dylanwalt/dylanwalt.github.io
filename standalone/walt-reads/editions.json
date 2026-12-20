@@ -2307,6 +2307,257 @@
           }
         ]
       }
+    ],
+    "2026-12-20": [
+      {
+        "tag": "South African business",
+        "title": "What a private freight train actually buys from Transnet",
+        "deck": "Eleven operators signed access agreements. For a shipper deciding whether to leave the road, the paperwork is only the first test.",
+        "sections": [
+          {
+            "heading": "A route is not a train",
+            "text": "A coal producer can buy a locomotive and still have no way to get its coal to port. It needs permission to run on somebody else’s track, time on the timetable and a terminal that can take the load when it arrives. That helps explain a curious feature of South Africa’s freight-rail opening. In May 2026, the Transnet Rail Infrastructure Manager said it had signed access agreements with all eleven companies allocated slots. In the same announcement it said operators were still preparing to start, with some targeting late 2026 and others 2027. The agreement was real; the train movement was a separate achievement.\n\nThe distinction matters because the country’s rail problem has two parts. Not enough trains or crews may be available to carry what customers want to send. And the track, signals, yards or terminal may not be able to handle the trains even if an operator can muster them. Opening access brings more companies into the first problem. The second still has to be fixed on a shared network."
+          },
+          {
+            "heading": "The product is a path through time",
+            "text": "Imagine two freight trains reaching opposite ends of a single-track stretch. Each may have permission to use the same route; they cannot safely occupy that stretch at the same time. If there is a passing loop, the planner might hold one train there and send the other through. The useful unit of capacity is a path: a planned passage through a series of places at coordinated times. It is closer to a linked set of appointments than a road toll.\n\nThat is why the infrastructure manager’s annual application process asks for details of rolling stock, crews and facilities as well as origin and destination. A railway cannot tell whether a proposed service fits by counting requests alone. A long, slow train may occupy a section for longer than a shorter one. A train that cannot be unloaded at the end of its trip can hold up wagons and disrupt the next run. Version 4 of the Network Statement lists separate freight applications for each route and a R125,000 application fee per freight route. That is a fee for applying, not the charge for carrying a tonne."
+          },
+          {
+            "heading": "Where competition can help",
+            "text": "Under the reform, the infrastructure manager allocates access while the incumbent train operator can compete with new operators. A shipper that could not get a dependable service from the incumbent might find another operator willing to commit locomotives, crews and a timetable to its cargo. That option matters even before there are dozens of trains: a credible alternative can change which customers the incumbent works hardest to keep.\n\nThe strongest counterargument is that operators will gravitate to routes where the freight is predictable and the trains can run full. It is easier to justify rolling stock for a regular mine-to-port movement than for cargo spread among many smaller customers. That would not make competition pointless. It would mean that adding a carrier on one corridor tells us little about the economics of another. It also matters whether an entrant is carrying freight that would otherwise have gone by truck or serving a customer whose cargo was already on rail."
+          },
+          {
+            "heading": "Measure departures, not announcements",
+            "text": "Transnet’s annual report shows rail volumes rising from 160.1 million tonnes in its 2025 financial year to 167.9 million in 2026. It points to work on locomotives and wagons and better coordination of maintenance and train operations. That is an observed improvement. It should not be confused with the infrastructure manager’s estimate that the access allocations could introduce 24 million tonnes of capacity. The first number measures cargo moved; the second describes what the allocations are expected to make possible. They are not two pieces of the same sum.\n\nThe first thing to look for next is not another total for the number of routes awarded. It is a record of trains actually run against paths allocated, by corridor, with cancellations and completed tonnage. A route that runs regularly might convince a shipper to commit what currently sits on trucks. A path that is routinely cancelled is worth less, no matter how attractive it looked in a bid. Until the corridor figures show which of those results applies, nobody can tell how much of the announced capacity is commercially useful.\n\nA signed agreement removes the barrier that says only one operator can sell you the train service. It does not remove a broken signal, add a passing loop or free a berth. The open-access test is whether a shipper can plan a departure and a handover next week, then do it again the week after."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Transnet annual report: 2025 and 2026 freight volumes",
+            "url": "https://www.transnet.net/getFile.ashx?id=27947#page=27"
+          },
+          {
+            "label": "TRIM: May 2026 access agreements and readiness",
+            "url": "https://www.transnet.net/getFile.ashx?id=15869#page=1"
+          },
+          {
+            "label": "TRIM: annual train path applications",
+            "url": "https://www.transnet.net/RenderPage.aspx?id=5387619"
+          },
+          {
+            "label": "TRIM: purpose and operating structure",
+            "url": "https://www.transnet.net/TRIM"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "What one train path has to connect",
+            "caption": "A schematic, not an actual route or timetable.",
+            "steps": [
+              {
+                "label": "Dispatch window",
+                "note": "The train starts when the first section is available."
+              },
+              {
+                "label": "Shared track",
+                "note": "Other trains and maintenance have to fit around each movement."
+              },
+              {
+                "label": "Arrival handover",
+                "note": "The destination must be ready to accept the load."
+              }
+            ]
+          },
+          {
+            "section": 3,
+            "kind": "compare",
+            "title": "Capacity is not cargo",
+            "caption": "Two figures from Transnet publications describe different things and must not be added.",
+            "steps": [
+              {
+                "label": "167.9m tonnes moved",
+                "note": "Reported freight volume in the 2026 financial year."
+              },
+              {
+                "label": "24m tonnes of capacity",
+                "note": "Estimated potential capacity from allocations, not freight carried."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Business and markets",
+        "title": "Costco’s membership fee is not the whole profit story",
+        "deck": "America’s warehouse club made $5.9bn in fees last financial year. The more interesting number is what shoppers do after they have paid to get in.",
+        "sections": [
+          {
+            "heading": "The receipt before the shopping",
+            "text": "Most retailers get paid when a customer buys something. Costco gets paid when a customer decides it is worth being allowed to buy something. In the year to August 30th 2026, the listed warehouse club recorded $5.91bn in membership fees and $9.23bn in net income. The two numbers are close enough to make for a tempting explanation: sell the goods at cost, and keep the subscriptions as profit.\n\nThe numbers do not say that. Membership fees sit near the top of the income statement, before expenses. Net income comes after operating costs, interest and tax. More importantly, the two sides of the business are connected. Nobody renews for the pleasure of carrying a card. Take away the low prices, the range or the conveniently placed petrol station and the right to enter would be less valuable. Take away the fee and the company loses a source of revenue that supports the model. A better question for investors is why one side makes the other stronger."
+          },
+          {
+            "heading": "The shelf is deliberately short",
+            "text": "A warehouse can be enormous and still be stingy with choice. Costco says a core warehouse carries fewer than 4,000 active stock-keeping units. A stock-keeping unit is a product in a particular size or variant: the same detergent in two sizes counts twice. That limit means the company is not trying to carry every version a shopper might want. It is trying to sell more of the versions it chooses.\n\nConcentrating demand on fewer items can make each order larger and reduce the number of awkward, slow-moving products a store must track and store. Delivering goods on pallets and selling larger packs can simplify the trip from truck to shelf. That is not magic purchasing power. It is a choice to give up some sales from shoppers who need a smaller pack or a specific brand. The trade is worthwhile only if enough people value the price and are willing to store the resulting quantities at home. For a household without a car, room for bulk products or a nearby warehouse, a good price on paper may not be a good deal."
+          },
+          {
+            "heading": "Why the fee is not pure profit",
+            "text": "One useful check is to look at the merchandise itself. The fiscal 2026 annual report shows a gross margin of 11.09% on net sales, versus 11.12% the prior year. Gross margin is the part of merchandise sales left after the reported cost of selling that merchandise, before the separate selling and administrative line. The margin is thin for a reason, but it is not zero. At Costco’s scale, even a thin margin supplies a large sum to pay for wages, buildings and the rest of the operation.\n\nNor does the full fee get booked as revenue when a member hands it over. Costco recognizes membership revenue over the year of membership. It accounts separately for rewards earned by members on qualifying purchases, deducting the Executive reward from sales. Those choices matter if you are tempted to subtract annual fee revenue from annual net income and call the remainder the profit on goods. That calculation ignores shared costs, taxes, member rewards and the shopping trips a different membership policy might lose."
+          },
+          {
+            "heading": "The useful question to ask of a renewal",
+            "text": "Fees rose from $4.83bn in fiscal 2024 to $5.91bn in fiscal 2026, with a fee increase, new sign-ups and upgrades among the reasons Costco lists. Worldwide renewal was 89.8% at both the 2025 and 2026 financial year-ends. Its November 2026 quarter showed 90.0% worldwide. These figures suggest the extra revenue did not coincide with a sharp drop in the reported renewal rate. They do not show what renewal would have been without the fee increase or what each particular cohort did.\n\nThere is a plausible rival explanation for any good quarter: shoppers may simply be spending more per basket, or the company may be opening more warehouses. The same November quarter showed net sales rising from $65.98bn to $74.36bn and paid membership from 81.4m to 84.6m from a year earlier. More than one thing was moving. Market participants who want to test the membership thesis should watch renewal, existing-store sales and paid members together rather than attributing all growth to the price of a card.\n\nA rival can imitate the annual charge in an afternoon. Reproducing the assortment, supplier volumes and repeated visits that make paying it rational is harder. The odd thing about Costco is not that it sells a subscription. It is that its best argument for renewal is usually the last ordinary shopping trip."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Costco fiscal 2026 Form 10-K: business, margins and fees",
+            "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+          },
+          {
+            "label": "Costco November 2026 quarter: sales, members and renewal",
+            "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm"
+          }
+        ],
+        "chart": {
+          "title": "Costco annual membership fee revenue",
+          "currency": "US$bn",
+          "caption": "Reported fiscal years, rounded to two decimal places. Company revenue from membership fees, not profit or share price.",
+          "points": [
+            {
+              "label": "FY2024",
+              "value": 4.83
+            },
+            {
+              "label": "FY2025",
+              "value": 5.32,
+              "event": "First fiscal year after US and Canada fee increase"
+            },
+            {
+              "label": "FY2026",
+              "value": 5.91
+            }
+          ]
+        },
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "How a smaller assortment can earn a renewal",
+            "caption": "An explanation of the strategy, not a measured estimate of savings.",
+            "steps": [
+              {
+                "label": "Fewer variants",
+                "note": "Select the pack sizes and brands likely to sell quickly."
+              },
+              {
+                "label": "Bigger orders per item",
+                "note": "Concentrate purchases rather than scattering them across near substitutes."
+              },
+              {
+                "label": "Repeat shopping",
+                "note": "Keep the price and convenience good enough to justify next year’s fee."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Why these two numbers cannot be subtracted",
+            "caption": "Both come from Costco’s 2026 accounts, but sit at different levels of the income statement.",
+            "steps": [
+              {
+                "label": "$5.91bn in fees",
+                "note": "Membership revenue before allocating associated costs or tax."
+              },
+              {
+                "label": "$9.23bn in net income",
+                "note": "Profit for the whole company, after operating expenses and tax."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Applied AI",
+        "title": "Nigeria’s flood forecast had to clear a payments bottleneck",
+        "deck": "A programme in Kogi tried to send cash before floodwaters peaked. The hardest delays were not all in the forecast.",
+        "sections": [
+          {
+            "heading": "A few days you can spend",
+            "text": "A flood warning is different for someone who can pay for transport. The person with savings can move children and supplies while the road is open. The person without savings might receive the same warning and still have to wait. GiveDirectly’s 2024 programme in Kogi state, Nigeria, put this distinction at the centre of its response. Instead of waiting until the river peaked, it tried to pay people early enough to act. In that setting a forecast is not just information for an app; it is one input into a decision to release money.\n\nThe programme reported sending early payments to 3,250 people between August 29th and October 6th. The flood peaked on October 21st according to the hydrological data and satellite imagery cited by GiveDirectly. Roughly another 1,400 people received money on October 24th after checks in two wards were resolved. Both groups received cash. Only the first received it before the peak. That distinction is more informative than a headline number for everyone paid."
+          },
+          {
+            "heading": "What the model actually predicts",
+            "text": "Rain on two catchments does not always produce the same flood. Ground conditions, geography and earlier rainfall influence how much water reaches a river and when. Conventional hydrological models estimate these processes; learning from past river measurements offers another way to estimate their combined effect. The Google-led research published in Nature trained on records from thousands of gauges, then tested forecasts against measurements from locations and time periods withheld from training. The withheld gauges mattered: without them, researchers could not check how the model behaves where local data are scarce.\n\nFor the river events studied, the authors found the AI model could give predictions five days in advance with reliability similar to or better than the conventional global system’s same-day estimates. That is a comparison in a particular study, not a promise of five days’ notice at every settlement. It concerns river flow, not whether every street or house will be under water. And a model can perform well by one measure while still being too uncertain for a high-stakes decision at one place."
+          },
+          {
+            "heading": "Making the prediction actionable",
+            "text": "The Kogi team needed something more specific than a river forecast. It preselected vulnerable communities using historical flooding, poverty indicators and local knowledge. It worked with hydrology specialists to turn forecasts into maps of where water might spread. GiveDirectly describes a trigger based on a forecast that 20% of a community’s area would flood. The team watched predictions and checked them against local observations, including water levels. That made the community more than a set of dots on a map.\n\nThe trade-off is sharp. Waiting for more confidence can mean paying after families have had to decide whether to move. Acting earlier can mean spending scarce funds in places where the water never reaches homes. A forecast of area inundated is also not a census of need: a map may show a large submerged field while missing a handful of particularly exposed houses. The 20% rule was part of this programme’s design, not an optimal cutoff established by the study. A different river, budget or population might warrant another trigger."
+          },
+          {
+            "heading": "A payment queue is part of the warning system",
+            "text": "GiveDirectly had learned in an earlier Kogi effort that enrolling too few people ahead of time left it unable to send enough money quickly. The 2024 programme reports 38,000 people pre-enrolled, far more than ultimately received early payments. It used a mobile self-enrolment process alongside verification. But not everyone with a phone was eligible, and some of the people most in need could lack phone access entirely. Verification meant calls and work on the ground. Holding payments in two wards because of identity issues shows what can happen even after the flood signal arrives in time.\n\nRecipients told the charity they had used the first transfer to move people and belongings, buy essentials or protect produce. Those reports show what early cash can make possible. They do not, by themselves, isolate how much loss the AI prevented relative to a conventional forecast or to a locally triggered payment. A stronger comparison would record who received cash before their own evacuation or crop decision, what they did differently and what happened to similarly exposed people given later help.\n\nThe project’s most useful lesson is that forecast lead time and usable lead time are different. If a payment list still needs checking when the river rises, building the list sooner might buy more time than making the model slightly better."
+          }
+        ],
+        "sources": [
+          {
+            "label": "GiveDirectly: 2024 Kogi programme, triggers and early payments",
+            "url": "https://www.givedirectly.org/flood-forecast-ai"
+          },
+          {
+            "label": "Nearing et al., Nature: evaluation of river-flow forecasts",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10954541/"
+          },
+          {
+            "label": "GiveDirectly: lessons from earlier flood pilots",
+            "url": "https://www.givedirectly.org/flood-pilots"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 2,
+            "kind": "flow",
+            "title": "How a forecast becomes a cash decision",
+            "caption": "Simplified programme sequence. Not every stage is automatic.",
+            "steps": [
+              {
+                "label": "River forecast",
+                "note": "Predict how flows are likely to change."
+              },
+              {
+                "label": "Map exposure",
+                "note": "Estimate what area might flood and check local observations."
+              },
+              {
+                "label": "Confirm recipients",
+                "note": "Use the prepared list and resolve eligibility issues."
+              },
+              {
+                "label": "Release cash",
+                "note": "Pay while people still have time to act."
+              }
+            ]
+          },
+          {
+            "section": 3,
+            "kind": "compare",
+            "title": "Two groups, two different windows",
+            "caption": "Payment timing is measured against the overall flood peak, not each household’s own deadline.",
+            "steps": [
+              {
+                "label": "3,250 early recipients",
+                "note": "Paid between 29 August and 6 October, before the 21 October peak."
+              },
+              {
+                "label": "About 1,400 later recipients",
+                "note": "Paid on 24 October after checks in two wards."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -2640,6 +2891,43 @@
       "title": "What if payment networks could plug into one another?",
       "note": "Two countries can each move money instantly at home without being able to do it across their border. Nexus explains the case for a common connection rather than a separate integration for every pair of countries.",
       "url": "https://www.bis.org/project/nexus"
+    }
+  ],
+  "2026-12-20": [
+    {
+      "tag": "Ocean engineering",
+      "source": "NOAA",
+      "title": "Why a wall of water can appear on a quiet-looking sea",
+      "note": "Swells can meet in phase, or an opposing current can concentrate their energy. The Agulhas Current makes this more than an abstract physics question for South African waters.",
+      "url": "https://oceanservice.noaa.gov/facts/roguewaves.html"
+    },
+    {
+      "tag": "Astronomy",
+      "source": "European Space Agency",
+      "title": "How to turn off a spacecraft designed to turn itself back on",
+      "note": "Gaia’s backup systems kept it working far beyond its original mission. When it retired, engineers had to unwind those protections deliberately.",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/farewell-gaia-spacecraft-operations-come-to-an-end"
+    },
+    {
+      "tag": "South Africa",
+      "source": "SANBI",
+      "title": "The baobab that anchors a patch of Bushveld in Kirstenbosch",
+      "note": "A short tour of the conservatory’s northern South African plants, from the baobab that loses its leaves in May to orchids that grow on mopane bark.",
+      "url": "https://www.sanbi.org/gardens/kirstenboch/seasons/botanical-society-conservatory/kirstenbosch-conservatory-bushveld-bed-the-baobab/"
+    },
+    {
+      "tag": "Everyday engineering",
+      "source": "US Department of Energy",
+      "title": "The stove that makes the pan do the heating",
+      "note": "An induction hob produces a changing magnetic field rather than heating the glass directly. The quick way to see why some pans work and others don’t: try a magnet on the base.",
+      "url": "https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops"
+    },
+    {
+      "tag": "Optics",
+      "source": "European Southern Observatory",
+      "title": "Why a 39-metre telescope needs a mirror that changes shape",
+      "note": "Collecting more light is only half the job. Follow the light through five mirrors and see which one moves to undo the atmosphere’s blur.",
+      "url": "https://elt.eso.org/mirror/"
     }
   ]
 }
