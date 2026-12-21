@@ -2558,6 +2558,265 @@
           }
         ]
       }
+    ],
+    "2026-12-21": [
+      {
+        "tag": "South African business",
+        "title": "The pension reform that brought the tax bill forward",
+        "deck": "South Africa let workers draw from retirement savings without quitting their jobs. The first numbers show the value of access, but not whether households are better off.",
+        "sections": [
+          {
+            "heading": "The surprise was the tax bill",
+            "text": "When South Africa opened a door into retirement savings in September 2024, the Treasury initially expected about R5bn in tax revenue from savings-component withdrawals in the 2024/25 fiscal year. By the end of February 2025, it was already reporting R11.6bn in collections. That is an unusual headline for a reform meant to improve retirement outcomes: the tax collector was among the first institutions to see a large, visible effect.\n\nThe annual Tax Statistics released in December 2026 offer a different view of the same early period. In the 2025 tax-year assessment data, about 2.2m taxpayers received R44.5bn in savings withdrawals, and about 1.9m paid R11.5bn in tax on those benefits. Do not add that R11.5bn to the February figure. One is based on tax assessments and the other is an earlier fiscal collections snapshot. They measure related activity on different bases."
+          },
+          {
+            "heading": "The old door was in the wrong place",
+            "text": "The reform takes aim at two problems that are easy to confuse. A household can have a sound retirement plan but be short of cash this month. Meanwhile, letting workers cash out large portions of their retirement savings too readily can leave them worse off later. Under the old arrangement, many members could gain access to accumulated pension or provident fund savings when leaving employment, but could not tap those funds while remaining in the job. That made the decision about cash need depend on an unrelated event: leaving an employer.\n\nThe new rules generally split eligible new contributions: a third goes into an accessible savings component, and two-thirds go into a retirement component preserved for retirement. The older balance sits in a vested component, subject to the applicable protections and rules. To make the savings component usable from launch, a once-off transfer seeded it with 10% of the eligible older balance, capped at R30,000. The usual minimum withdrawal is R2,000, and there is ordinarily one savings withdrawal per tax year from the relevant fund or contract. A worker need not resign simply to use that route."
+          },
+          {
+            "heading": "The state gets a billable event",
+            "text": "Withdrawing from the savings component brings taxable income into the present. SARS issues a directive and the fund deducts tax; this is not the more favourable retirement lump-sum table. The rate relevant to an individual depends on their taxable income and the final assessment. The first-year totals therefore tell a story about liquidity and the timing of tax. They do not tell us each household’s rate, what the money was used for, or how much additional tax the state will ultimately collect over workers’ lifetimes.\n\nThe launch also offered access to money accumulated before the reform. A worker who had an existing retirement balance could start with seed capital instead of waiting for new contributions to build. Strong initial demand might reflect enduring cash pressure, that once-off release of balances, or both. There is a useful check against the claim that the rush was entirely a launch phenomenon: SARS reported R11.0bn in two-pot PAYE collections for fiscal 2025/26, against R11.9bn the previous year in that release. That is evidence of continued taxable activity, not proof that withdrawal sizes or behaviour were unchanged."
+          },
+          {
+            "heading": "The comparison that matters",
+            "text": "Calling every withdrawal financial self-harm misses a reasonable alternative. If the other way to cover a necessary expense is costly short-term borrowing, avoiding that interest can have real value. Conversely, a withdrawal used for ordinary spending has a cost that is easy to overlook: the amount no longer compounds in the fund. Even then, comparing the missing future balance with the cash received today is incomplete unless one knows what the household would have done without access.\n\nThe best test is not the tax take, nor even the amount withdrawn. It is whether people who previously would have cashed out when changing jobs preserve more of their savings under the new rules, and whether people with temporary cash shortfalls now meet them at lower cost. That requires following outcomes over time, distinguishing launch seeding from withdrawals funded by ongoing contributions, and comparing members with similar circumstances. A large tax number proves that the door was used. It cannot say whether opening it was a good bargain.\n\nOne sign of success could be less dramatic than the original tax surprise: smaller emergency withdrawals paired with higher balances still invested when people change jobs. The headline receipts alone could not distinguish that outcome from frequent withdrawals that steadily erode retirement savings."
+          }
+        ],
+        "sources": [
+          {
+            "label": "SARS and National Treasury: 2026 Tax Statistics release",
+            "url": "https://www.sars.gov.za/media-release/release-of-the-annual-2026-tax-statistics-by-national-treasury-and-sars/"
+          },
+          {
+            "label": "National Treasury: 2025 Budget Review, revenue trends",
+            "url": "https://archive.treasury.gov.za/documents/National%20Budget/2025Mar/review/Chapter%204.pdf"
+          },
+          {
+            "label": "National Treasury: two-pot rules",
+            "url": "https://www.treasury.gov.za/comm_media/press/2024/2024%20Two-pot%20System%20Updated%20%20FAQ%20August%202024.pdf"
+          },
+          {
+            "label": "SARS: how withdrawals are taxed",
+            "url": "https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/"
+          },
+          {
+            "label": "SARS: 2025/26 fiscal collections",
+            "url": "https://www.sars.gov.za/media-release/sars-crosses-historic-r2-trillion-mark-in-net-revenue-collection-in-our-democracy/"
+          }
+        ],
+        "stats": [
+          {
+            "value": "R44.5bn",
+            "label": "Savings withdrawals in 2025 tax-year assessment data"
+          },
+          {
+            "value": "R11.5bn",
+            "label": "Tax on those benefits in the same assessment data"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "compare",
+            "title": "Two destinations for new contributions",
+            "caption": "Standard split of eligible new contributions, not the division of someone’s entire old balance.",
+            "steps": [
+              {
+                "label": "Savings",
+                "note": "One-third; accessible within the withdrawal rules."
+              },
+              {
+                "label": "Retirement",
+                "note": "Two-thirds; preserved for retirement."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "flow",
+            "title": "Why a withdrawal appears in the tax figures",
+            "caption": "Schematic of the transaction, not a calculation of any individual’s tax.",
+            "steps": [
+              {
+                "label": "Member requests cash",
+                "note": "The fund confirms the savings balance and withdrawal eligibility."
+              },
+              {
+                "label": "Fund obtains a directive",
+                "note": "SARS tells the fund what to withhold."
+              },
+              {
+                "label": "Cash reaches the member",
+                "note": "The amount paid to the member is less than the gross withdrawal when tax is due."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Applied AI",
+        "title": "The chip designer that doesn’t finish the chip",
+        "deck": "Google’s AlphaChip can learn where to put a processor’s biggest blocks. Whether it wins depends on what happens after those blocks are in place.",
+        "sections": [
+          {
+            "heading": "Before there are wires, there are rectangles",
+            "text": "A chip can make sense as a diagram and still be awkward to build. A diagram tells you what needs to communicate with what. It does not tell you where to put everything so that the signals arrive on time, there is room for the wires, and the result performs well. Think of a computing block that reads from memory continuously. Putting it across the chip from that memory may make the drawing neater; it does not make moving the data any easier.\n\nGoogle DeepMind’s AlphaChip addresses one of the earliest physical decisions: where to place relatively large, predesigned blocks, often called macros. These may contain memory or other functions that are laid out already. Smaller components and layers of wiring have to fit around them. Get the large blocks wrong and later tools start from a poor position. Get them right and there is still a long way to go before a factory can make the result."
+          },
+          {
+            "heading": "Why this resembles a game",
+            "text": "The system lays out a block at a time. It receives a description of the connected components, observes which blocks have already been placed, and chooses an available location for the next one. A location that looks sensible early can be a bad move if it leaves a narrow channel between two blocks that must later carry many connections. The quality of the move depends partly on what can happen after it.\n\nReinforcement learning means practising decisions against a score rather than learning to copy a single correct drawing. The score uses fast estimates of quantities such as wire length and congestion. That speed is crucial: evaluating every candidate through the entire chip-design pipeline would make practice much more expensive. DeepMind says it uses pre-training on existing chip blocks before applying the method to new ones. This is the interesting contrast with a search that starts afresh on every block. If designers keep building related chips, useful patterns need not be rediscovered from scratch each time."
+          },
+          {
+            "heading": "What a winning score leaves out",
+            "text": "A placement score is a stand-in for what a designer eventually wants. Later tools have to place smaller components, route actual wires through available layers, and check whether signals arrive within the deadlines the design requires. A layout with a lower estimated wire length can still be disappointing if its toughest paths are slow or its most heavily used channels are full. Judging a method by its own estimated score is like assessing a road network from the total length of its streets, without checking where the traffic gets stuck.\n\nThis is why the independent MacroPlacement project matters. Its researchers made public test cases and compared learning-based and other placement methods in flows that continue beyond floorplanning. Those benchmarks cannot reconstruct every internal detail of Google’s production process. They can test a narrower but useful proposition: does a given placer improve final outcomes on these designs against strong alternatives when the rest of the process is held comparable? A published comparison with a mature placement method is more informative than one against an unusually weak baseline."
+          },
+          {
+            "heading": "The factory, not the leaderboard",
+            "text": "DeepMind reports using AlphaChip-generated layouts in Google’s Tensor Processing Units, including Trillium. That is evidence the method can be useful as part of a real engineering workflow; the company need not prove it is the best possible placer for every design to use it. Equally, the usefulness of a method inside one specialised design team does not mean another team will see the same return. The designs, the experience in the training set, the evaluation tools, and the amount of engineering required to make the pieces fit can all differ.\n\nA purchasing decision, or an engineering decision about building something similar, therefore needs a better comparison than the number of hours on a headline. Put established alternatives and the learned approach through the same downstream flow. Count pre-training, runs that had to be discarded, and the time designers spend correcting results; compare final timing, congestion and other relevant design targets. If the model produces more usable starts without making sign-off harder, it earns its place. The compelling use of AI here is not that a computer can finish a chip by itself. It is that a team might stop doing some of the same hard search over and over."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Google DeepMind: AlphaChip mechanism and TPU use",
+            "url": "https://deepmind.google/blog/how-alphachip-transformed-computer-chip-design/"
+          },
+          {
+            "label": "Google Research: Circuit Training implementation",
+            "url": "https://github.com/google-research/circuit_training"
+          },
+          {
+            "label": "TILOS: independent MacroPlacement benchmarks and results",
+            "url": "https://tilos-ai-institute.github.io/MacroPlacement/"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "From connections to a floorplan",
+            "caption": "Conceptual order, not a timing breakdown or a drawing of a TPU.",
+            "steps": [
+              {
+                "label": "Read the connections",
+                "note": "The design identifies which blocks exchange signals."
+              },
+              {
+                "label": "Place large blocks",
+                "note": "The policy chooses a location for each macro."
+              },
+              {
+                "label": "Score the arrangement",
+                "note": "Quick estimates give the learner feedback."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Two meanings of better",
+            "caption": "A fast estimate helps search. Downstream engineering checks whether the result is usable.",
+            "steps": [
+              {
+                "label": "Fast placement score",
+                "note": "Estimated wiring and congestion help compare many candidates."
+              },
+              {
+                "label": "Downstream checks",
+                "note": "Actual routing and timing can expose costs the estimate missed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Markets",
+        "title": "JetBlue wanted Spirit’s planes, not its cheapest seats",
+        "deck": "A blocked $3.8bn airline deal exposed the difference between buying a rival’s fleet and preserving the competition it provides.",
+        "sections": [
+          {
+            "heading": "What would survive the takeover?",
+            "text": "To an airline shareholder, an Airbus can look like an Airbus. To a traveller searching for the cheapest flight between two particular cities, that same aircraft may be much more valuable in one airline’s hands than in another’s. The distinction sits at the heart of JetBlue’s $3.8bn bid for Spirit. The proposed merger would have combined two challengers to the large US airlines. Yet a federal court blocked it in January 2024, and in March the companies called the deal off.\n\nThe puzzle is why a bigger challenger might leave some customers with less competition. The answer starts with the part of Spirit that did not fit easily into JetBlue’s business: a dense, stripped-down cabin and a product built around very low base fares. JetBlue had a different proposition, including more space and amenities in economy and tiers of service. It could keep flying Spirit’s aircraft without keeping the same offer on the booking screen."
+          },
+          {
+            "heading": "The price mattered even if you never took the flight",
+            "text": "Spirit’s model gave travellers a choice about which services to buy. A passenger who could travel light and did not care where they sat could start with the base fare and avoid some extras. A passenger with luggage and a strong preference about seat selection would need to compare the whole price. Both might book a rival, but Spirit’s presence could influence the rival’s fare. Airlines respond to the choices available to passengers on the same route, not simply to the number of brands operating somewhere in the country.\n\nThe court treated this as a question about individual markets. Someone travelling from Boston to San Diego is not served by a cheap fare between two other cities. Even within the same city pair a connecting flight may not exert the same pressure as a nonstop service. The government’s complaint cited Spirit’s own analysis showing an average 17% fall in industry fares and a 30% rise in passenger numbers when Spirit entered a new route. Those are historical entry estimates presented in litigation, not a prediction that fares would rise 17% if Spirit went away. The direction of the mechanism is more instructive than trying to run the percentage backwards."
+          },
+          {
+            "heading": "A larger JetBlue was a real counterargument",
+            "text": "JetBlue argued that adding Spirit’s fleet, crew and access to airports would let it compete more effectively against larger network carriers. That is a serious claim in a business where planes, staff and airport access are constraints. With a larger operation, a challenger may carry customers to more destinations and compete for passengers who would never switch to a carrier with a limited network. The companies continued to argue that their combination had competitive benefits even when they ended the deal.\n\nThe weak point was the leap from a larger network to better choices for people who prized the lowest possible price. JetBlue planned to bring Spirit’s operation into its own model. More room for each customer is a genuine improvement for some travellers, but in a given airframe, a roomier layout can mean fewer seats to sell. And the disappearance of an independently priced option matters even if a bigger JetBlue pushes legacy airlines harder elsewhere. The court found the prospect of additional rivalry did not offset the likely loss in the markets it examined. That is a judgment about where gains and losses fall, not a claim that no passenger would benefit from the deal."
+          },
+          {
+            "heading": "A blocked merger isn't a rescue plan",
+            "text": "The ruling did not fix Spirit’s business. On May 2nd 2026 Spirit halted flying and announced a wind-down, citing rising oil prices and other pressures, and saying it could not obtain the funding it needed. The outcome makes the argument for a merger worth taking seriously, but it does not establish that the blocked deal would have closed on its original terms or preserved Spirit’s low fares. Keeping a deal from closing and keeping an airline financially viable are different achievements. A useful comparison is between realistic alternatives: a struggling independent carrier that may cut capacity, a merger that may reconfigure it, or replacement competition that actually arrives with enough planes and attractive schedules. Assuming any of those futures is certain makes the economics look easier than it is.\n\nThe two companies’ March statement said required closing conditions were unlikely to be met by the agreement’s outside date. JetBlue agreed to pay Spirit $69m under the termination arrangement, a separate figure from the proposed purchase price. For a customer, however, neither number captures the test worth watching after any consolidation: on the same dates and routes, how many independently priced seats remain at a comparable total fare? That is the part of an airline transaction a tally of aircraft cannot show."
+          }
+        ],
+        "sources": [
+          {
+            "label": "US District Court: findings of fact and conclusions of law",
+            "url": "https://www.justice.gov/atr/media/1380311/dl"
+          },
+          {
+            "label": "US Department of Justice: complaint and cited Spirit analysis",
+            "url": "https://www.justice.gov/archives/opa/press-release/file/1577506/dl"
+          },
+          {
+            "label": "JetBlue: merger termination and $69m agreement",
+            "url": "https://ir.jetblue.com/news/news-details/2024/JetBlue-Announces-Termination-of-Merger-Agreement-with-Spirit/default.aspx"
+          },
+          {
+            "label": "Spirit: May 2026 wind-down announcement filed with the SEC",
+            "url": "https://www.sec.gov/Archives/edgar/data/1498710/000095010326006723/dp246246_ex9901.htm"
+          }
+        ],
+        "stats": [
+          {
+            "value": "$3.8bn",
+            "label": "Proposed acquisition, not completed"
+          },
+          {
+            "value": "$69m",
+            "label": "Payment JetBlue agreed to make to Spirit at termination"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "How a cheap seat affects another airline’s fare",
+            "caption": "An entry mechanism, not a forecast of any particular fare.",
+            "steps": [
+              {
+                "label": "Low-fare carrier enters",
+                "note": "Passengers see a new option on the same route."
+              },
+              {
+                "label": "Travellers compare",
+                "note": "Some switch; others can still choose an incumbent."
+              },
+              {
+                "label": "Rivals respond",
+                "note": "Matching or lowering fares can keep price-sensitive bookings."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Same aircraft, different product",
+            "caption": "The two models differ in what the customer pays for; this is not a seating diagram.",
+            "steps": [
+              {
+                "label": "Spirit model",
+                "note": "Lower base fare and separately priced extras."
+              },
+              {
+                "label": "JetBlue model",
+                "note": "Different cabin density and service tiers."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -2928,6 +3187,43 @@
       "title": "Why a 39-metre telescope needs a mirror that changes shape",
       "note": "Collecting more light is only half the job. Follow the light through five mirrors and see which one moves to undo the atmosphere’s blur.",
       "url": "https://elt.eso.org/mirror/"
+    }
+  ],
+  "2026-12-21": [
+    {
+      "tag": "Engineering",
+      "source": "NOAA",
+      "title": "The runway that changed number without moving",
+      "note": "Runway numbers follow magnetic north. When north shifts far enough, an airport can have a repainting job even though the concrete never moved.",
+      "url": "https://www.ncei.noaa.gov/news/airport-runway-names-shift-magnetic-field"
+    },
+    {
+      "tag": "South Africa",
+      "source": "SANParks",
+      "title": "How to build a better penguin nest",
+      "note": "Boulders needed boxes that kept predators out without trapping too much heat. The design went through several iterations.",
+      "url": "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes"
+    },
+    {
+      "tag": "Space",
+      "source": "ESA",
+      "title": "What the Sun looks like from below its equator",
+      "note": "Most spacecraft look at the Sun from a similar angle. Solar Orbiter tilted its orbit and looked at a part of our own star we had barely seen.",
+      "url": "https://www.esa.int/ga/articles/about-us/directorates/science/solar-orbiter/solar-orbiter-gets-world-first-views-of-the-sun-s-poles"
+    },
+    {
+      "tag": "Ocean",
+      "source": "NOAA Fisheries",
+      "title": "What the ocean sounds like when you leave a microphone running",
+      "note": "An underwater listening network picks up animals, weather and ships. Separating the sounds is a way to find out how noisy the ocean has become.",
+      "url": "https://www.fisheries.noaa.gov/insight/understanding-sound-ocean"
+    },
+    {
+      "tag": "Logistics",
+      "source": "US Postal Service",
+      "title": "The singing campaign that sold America on the ZIP Code",
+      "note": "A mail-sorting improvement needed people to change what they wrote on envelopes. The post office turned to a mascot, a musical film and Ethel Merman.",
+      "url": "https://news.usps.com/2023/07/27/zip-ing-along-at-60/"
     }
   ]
 }
