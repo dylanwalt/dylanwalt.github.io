@@ -2817,6 +2817,264 @@
           }
         ]
       }
+    ],
+    "2026-12-22": [
+      {
+        "tag": "South African business",
+        "title": "The most valuable thing in the Sixty60 app is a supermarket",
+        "deck": "Shoprite’s delivery channel reached R25.5bn in annual sales. The hardest part to copy is not the screen but the stock, stores and repeat orders behind it.",
+        "sections": [
+          {
+            "heading": "A shop you don’t have to visit",
+            "text": "A supermarket used to draw its catchment area by asking how far a shopper would drive for milk. A grocery app draws it by asking how far a driver can carry the milk before the customer gets impatient. Look at a map of Johannesburg and those might sound like the same question. In a retailer’s accounts and on its shop floor, they are very different. The counter, fridge and stockroom have become part of a second business, one that customers can use without ever seeing them.\n\nShoprite Holdings reported R25.5bn in Sixty60 sales for the year ended June 2026, up 34.5% from a reported R18.9bn the previous year. The service operated from 976 stores nationwide. The filing puts these sales inside its South African supermarket segment, not on top of it. That is a useful hint about what the business is. Sixty60 is not a standalone digital retailer that happens to have a supermarket as a shareholder. It is a new way of placing an order with an old network, and that network does much of the heavy lifting."
+          },
+          {
+            "heading": "The real work starts after checkout",
+            "text": "A delivery promise disappears quickly if a shop cannot find the cereal the app told you it had. In a supermarket, a walk-in customer can pick an alternative in seconds. A delivery picker may need to find an acceptable replacement, leave the item out or signal the decision back to the customer. These small exceptions matter more than the screen they happen on. A big catalogue is not much help if it describes what ought to be on a shelf rather than what can actually be picked.\n\nThe existing network gives Shoprite a useful head start. The stores are already stocked for walk-in trade, which means the online channel need not first open a dedicated warehouse in each suburb. Small areas around many shops can form a larger service area without every driver crossing town. The same arrangement creates a new constraint: a shop laid out to entice a browsing customer is not necessarily laid out for workers filling several baskets against the clock. A busy Saturday creates pressure in both channels at once. The advantage is not free; it is that Shoprite has somewhere to begin."
+          },
+          {
+            "heading": "Sales are not the same as spare cash",
+            "text": "The tempting explanation is that the app created R6.6bn in new demand in a year, the difference between the two reported totals. The group’s results do not show that. Someone who previously visited Checkers and now orders from the sofa can lift the digital number without adding a rand to the group’s merchandise sales. Someone who switches from a rival, orders more often or buys a category they would have bought elsewhere is a different matter. The public total does not tell us how to sort the two.\n\nNor does the value of a basket reveal what it costs to deliver it. Picking, failed deliveries, refunds and rider time can eat into the margin, particularly for small baskets. Shoprite’s acquisition of the remaining half of Pingo brought delivery more directly under its control. Its filing also notes that delivery recoveries and Xtra Savings Plus subscription income are classified as part of the supermarket segment’s merchandise sales after the acquisition. Those details matter when comparing a grocery group with a platform that might report only fees or commissions. Two apps may look interchangeable to the customer and still be selling very different things in their accounts."
+          },
+          {
+            "heading": "Where the next order comes from",
+            "text": "Density is the bit to watch. In an established neighbourhood, repeated orders can keep delivery capacity busy and shorten the gap between one trip and the next. A new location may add a pin to the map without producing either result. Shoprite is also using Sixty60 for categories beyond groceries. Pet supplies are an instructive example: a customer need not download a new app to buy a heavy bag of food. Whether that is a good business depends on the margin and extra handling, not the convenience alone.\n\nA useful test would compare established neighbourhoods before and after the channel gained scale: repeat orders, substitutions, delivery cost per basket and total store-plus-online sales. The public results report growth but not that experiment. For now, the better question is not how quickly a rival could build a similar app. It is how quickly it could get groceries into enough nearby shops, know what was on their shelves, and find enough customers who wanted the service again next week."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Shoprite Holdings FY2026 reviewed results",
+            "url": "https://financialfilings.com/filings/shoprite-holdings-limited/earnings-release/2026/69184685/"
+          },
+          {
+            "label": "Shoprite Holdings FY2025 results presentation",
+            "url": "https://www.shopriteholdings.co.za/docs/financial-results-presentation-2025.pdf"
+          }
+        ],
+        "stats": [
+          {
+            "value": "R25.5bn",
+            "label": "Sixty60 FY2026 sales"
+          },
+          {
+            "value": "976",
+            "label": "Stores serving Sixty60 in FY2026"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "From shelf to doorstep",
+            "caption": "Illustrative order path, not a timing study.",
+            "steps": [
+              {
+                "label": "Stock",
+                "note": "The app can sell what the store can pick."
+              },
+              {
+                "label": "Pick",
+                "note": "A missing item creates a substitution decision."
+              },
+              {
+                "label": "Deliver",
+                "note": "Nearby orders can keep riders busy."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Two identical digital baskets",
+            "caption": "The reported channel total does not separate these outcomes.",
+            "steps": [
+              {
+                "label": "Switches channel",
+                "note": "A Checkers shopper orders online instead."
+              },
+              {
+                "label": "Switches retailer",
+                "note": "An order moves from a rival to Shoprite."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Applied AI",
+        "title": "The weather AI had to learn how to disagree with itself",
+        "deck": "One good forecast is useful. A believable range of bad outcomes can be more valuable, especially when a wrong decision is expensive.",
+        "sections": [
+          {
+            "heading": "A precise forecast can be the wrong product",
+            "text": "Suppose a council must decide on Wednesday whether to move an outdoor event on Saturday. A forecast of modest rain seems reassuring until you discover that several plausible versions of Saturday bring a downpour. The council is not trying to win a competition for the best estimate of rainfall. It is deciding whether the cost of moving the event is smaller than the cost of leaving it in place when things go badly.\n\nThat distinction helps explain a change at the European Centre for Medium-Range Weather Forecasts. In 2025 it put its AI forecasting system into service alongside the physics-based system, then introduced an AI ensemble: many versions of the same forecast. Getting an AI to draw one convincing map was a worthwhile breakthrough. Getting a set of maps whose disagreements mean something turned out to be a different job."
+          },
+          {
+            "heading": "Why the middle can look suspiciously calm",
+            "text": "Forecasters never know precisely what the atmosphere looks like at the start. Observations do not cover every point, measurements have errors, and small differences can matter days later. An ensemble starts multiple forecasts with plausible variations and may also vary how the model evolves them. When the runs give similar answers, the forecast appears more settled; when the runs disagree, their spread is information in its own right.\n\nA common way to train an early machine-learning forecast was to penalise squared errors against the historical answer. If the system faces similar situations that ended with a narrow rain band in different places, it can reduce its average penalty by predicting modest rain across a larger area. That is not always a bad estimate for a point on the map. It is a poor imitation of either actual storm. Run an ensemble whose members all have that tendency and the disagreement can shrink for the wrong reason. The forecasts agree because they have smoothed away some of the thing you were trying to understand.\n\nThe newer ECMWF model is trained to reward the distribution of outcomes rather than only the accuracy of a single central estimate. Noise introduced inside the model helps produce different plausible futures. In its published operational description it had 50 perturbed members and one control member. Even its control has variation generated inside the model. The goal is not the widest possible range: if a warning system flags every outcome as possible, it is useless in a different way. It is a range wide enough often enough, and narrow when the evidence justifies it."
+          },
+          {
+            "heading": "The Alps supplied a useful rebuke",
+            "text": "Storm Hans brought exceptionally heavy precipitation to the southern Alps in April 2025. In its case study, ECMWF reported observed values as high as 446mm over 24 hours. Both its learned and physics-based ensembles gave an early indication that an extreme event was possible. Both underpredicted the maximum, but that problem was more pronounced in the AI ensemble. The centre points to the difference in grid spacing, about 30km for the learned system and about 9km for the physical one, as one likely explanation. A grid square that covers a valley and a mountain cannot describe them both very well.\n\nThat is not a verdict against the new approach. In a French heatwave case the centre examined, the AI ensemble predicted temperatures closer to what was observed. It also reports improvements on several weather measures, while the physics ensemble does better on near-surface wind speed against station observations in its evaluation. The honest summary is more interesting than a leaderboard win. The answer depends on the variable, the location and what counts as a consequential miss."
+          },
+          {
+            "heading": "The forecast that earns trust",
+            "text": "There is a simple test for the user who needs to act on a probability. On days when a model says there is a one-in-five chance of a particular threshold being crossed, does that threshold end up being crossed around one time in five? It takes many comparable cases to answer, particularly when the event is rare. An ensemble mean cannot answer it at all. Neither can a handful of dramatic pictures chosen after the storm.\n\nAn emergency manager might want rain above a threshold within a specific catchment; a wind operator may want the chance of a lull across several sites at once. Both could prefer a system with weaker average scores and better probabilities for their particular decisions. Running the two forecasting approaches alongside one another makes sense while those strengths and weaknesses become clearer. The point of a fast new model is not merely to fill another screen. It is to make a useful difference to what people do before the weather arrives."
+          }
+        ],
+        "sources": [
+          {
+            "label": "ECMWF operational ensemble, evaluation and case studies",
+            "url": "https://www.ecmwf.int/en/newsletter/185/earth-system-science/aifs-ens-becomes-operational"
+          },
+          {
+            "label": "ECMWF AI forecasting launch",
+            "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "compare",
+            "title": "A map and a range",
+            "caption": "Schematic comparison; no probabilities shown.",
+            "steps": [
+              {
+                "label": "Single run",
+                "note": "One plausible position for the rain band."
+              },
+              {
+                "label": "Ensemble",
+                "note": "Several plausible positions and intensities."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "flow",
+            "title": "What the warning depends on",
+            "caption": "A useful decision concerns a threshold in a particular place.",
+            "steps": [
+              {
+                "label": "Compare runs",
+                "note": "See which runs cross the threshold."
+              },
+              {
+                "label": "Check calibration",
+                "note": "Compare probabilities with observed frequencies."
+              },
+              {
+                "label": "Decide",
+                "note": "Weigh the cost of acting against the cost of missing it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Logistics",
+        "title": "What Panama sold when it ran short of water",
+        "deck": "The canal lost one crossing in five during its drought year. It could recover some revenue by selling certainty, but not conjure another lockful of water.",
+        "sections": [
+          {
+            "heading": "The shipping lane that drinks from a lake",
+            "text": "A ship paying to cross Panama is not merely buying a shorter route. It is buying a date on which to cross it. Engines, crew, cargo and onward bookings keep costing money while a vessel waits. A reliable slot can therefore be worth more than a cheap one. The drought that cut the canal’s traffic in fiscal 2024 made that distinction visible in its accounts.\n\nUnlike a sea-level channel, the Panama Canal lifts ships to a lake inland and brings them back down through locks. A lock chamber changes the level of the water under the ship rather than asking the ship to climb anything. The water comes from a watershed that also supplies drinking water. In its reporting on the drought, the authority says that more than half the country’s population depends on water supplied from Gatún and Alhajuela lakes. The institution that arranges departures for container ships cannot ignore the taps on shore."
+          },
+          {
+            "heading": "Two different ways to restrict a crossing",
+            "text": "When rainfall was scarce, managers could reduce both the number of reservations and the maximum draft, the depth of a ship below the waterline. These are different constraints. One determines whether a ship can get through at a given time. The other can change how much it can carry when it does. A shipper unable to fit a full load through can carry less, rearrange the trip or use another route. Each makes a perfectly navigable canal less useful to that customer.\n\nThe Republic of Panama’s filing with the US Securities and Exchange Commission puts total transits at 14,080 in fiscal 2023 and 11,240 in fiscal 2024, a drop of about 20%. Toll revenue fell from about US$3.35bn to US$3.18bn, a decline of only about 5%. The authority reported higher net income over the same period. These statements are compatible: tolls are one source of revenue, and neither tolls nor total revenue are profit. A carrier’s extra costs from waiting or rerouting do not show up as a line in the canal’s expenses.\n\nThe authority attributes resilience to a mix of measures, including a freshwater surcharge, water-saving operations, auctions and booking-system changes. It also reported lower operating costs. The figures show that crossing counts and the financial result moved very differently. They do not show that auctions alone made up for all the missing vessels."
+          },
+          {
+            "heading": "A queue has a price even if no one names it",
+            "text": "If capacity cannot immediately grow, there are several ways to assign it. A queue charges in time. An auction charges in money. An advance reservation can reduce uncertainty, while taking away some flexibility if a vessel is delayed elsewhere. In practice an operator can combine the three. Panama says it offered extra auction slots during the drought as it adjusted available transits. An auction can reveal that some customers would pay a lot for certainty without requiring every customer to pay the same price.\n\nThat is not the same as finding the most socially valuable cargo. A company’s willingness to bid reflects its own economics, not the public importance of the goods on board. Larger customers may have more options if they lose the auction, too. Nor does raising the price necessarily make the shipping system more efficient: some of what the operator gains is money that a carrier or customer now has to pay. The operational question is whether bookings allocate scarce slots better and reduce waiting and schedule disruption. The accounts alone cannot settle it."
+          },
+          {
+            "heading": "Water was the binding constraint",
+            "text": "Total crossings climbed to 13,404 in fiscal 2025 and 13,951 in fiscal 2026. The canal authority pointed to more favourable operating conditions and changing trade flows, among other factors. The recovery matters because it argues against interpreting the drought year simply as a permanent change in demand. The schedules and fees were tools for managing a shortage; normalising water conditions helped restore the ability to move ships.\n\nWatch a different number depending on whose problem you care about. A vessel operator wants to know whether it can reliably cross on the date and at the loading level it planned. The canal authority watches volume and revenue as well as water use. A household wants the tap to work. An auction can help decide who crosses first. It does not decide how much water the system should reserve for people on land, and it cannot do the work of rain."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Panama sovereign filing, canal transits and toll revenue",
+            "url": "https://www.sec.gov/Archives/edgar/data/76027/000119312526408721/d135474dex99d.htm"
+          },
+          {
+            "label": "Canal Authority FY2024 results",
+            "url": "https://pancanal.com/en/presents-financial-results-for-fy24-with-a-focus-on-sustainability-and-the-future/"
+          },
+          {
+            "label": "Canal Authority FY2026 operating results",
+            "url": "https://pancanal.com/en/panama-canal-reports-growth-in-transits-and-tonnage-in-fiscal-year-2026/"
+          }
+        ],
+        "chart": {
+          "title": "Panama Canal vessel transits",
+          "currency": "",
+          "caption": "Total vessel transits by fiscal year ending September, not just deep-draft ship transits. Sources: Panama sovereign disclosure and Canal Authority.",
+          "points": [
+            {
+              "label": "FY2022",
+              "value": 14239
+            },
+            {
+              "label": "FY2023",
+              "value": 14080
+            },
+            {
+              "label": "FY2024",
+              "value": 11240,
+              "event": "Drought restrictions"
+            },
+            {
+              "label": "FY2025",
+              "value": 13404,
+              "event": "Operating capacity recovered"
+            },
+            {
+              "label": "FY2026",
+              "value": 13951
+            }
+          ]
+        },
+        "visuals": [
+          {
+            "section": 0,
+            "kind": "flow",
+            "title": "A lock spends water to move a ship",
+            "caption": "Simplified sequence, not a water-use calculation.",
+            "steps": [
+              {
+                "label": "Enter",
+                "note": "A ship enters the chamber at the lower level."
+              },
+              {
+                "label": "Rise",
+                "note": "Water entering the chamber lifts the ship."
+              },
+              {
+                "label": "Continue",
+                "note": "The ship proceeds when the water levels match."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Two prices for the same shortcut",
+            "caption": "Two ways of allocating scarcity, not estimates of equivalent costs.",
+            "steps": [
+              {
+                "label": "Wait",
+                "note": "A queue costs vessel time and schedule certainty."
+              },
+              {
+                "label": "Reserve",
+                "note": "A slot can turn some of the waiting risk into an explicit fee."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -3224,6 +3482,43 @@
       "title": "The singing campaign that sold America on the ZIP Code",
       "note": "A mail-sorting improvement needed people to change what they wrote on envelopes. The post office turned to a mascot, a musical film and Ethel Merman.",
       "url": "https://news.usps.com/2023/07/27/zip-ing-along-at-60/"
+    }
+  ],
+  "2026-12-22": [
+    {
+      "tag": "Engineering",
+      "source": "NASA",
+      "title": "NASA Achieves Water Recovery Milestone on International Space Station",
+      "note": "The difficult improvement was not treating the easy wastewater. It was recovering the water still left in the salty concentrate after the first pass.",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/"
+    },
+    {
+      "tag": "Marine science",
+      "source": "NOAA Fisheries",
+      "title": "Why Can’t Killer Whales Find and Capture Food? The Ocean Is too Noisy",
+      "note": "Researchers attached tags to see how often a whale’s search turns into a meal. A noisy ship can spoil a hunt without ever making contact.",
+      "url": "https://www.fisheries.noaa.gov/feature-story/why-cant-killer-whales-find-and-capture-food-ocean-too-noisy"
+    },
+    {
+      "tag": "Fintech",
+      "source": "Central Bank of Brazil via BIS",
+      "title": "Emerging technologies, lessons from Pix and Drex, and future perspectives",
+      "note": "Start with the Pix section: a central banker explains why they built common payment infrastructure rather than another wallet.",
+      "url": "https://www.bis.org/speeches/20250529-emerging-technologies-lessons-pix-and-drex-and-future-perspectives"
+    },
+    {
+      "tag": "Food systems",
+      "source": "Our World in Data",
+      "title": "You want to reduce the carbon footprint of your food? Focus on what you eat, not whether your food is local",
+      "note": "A product can travel a long way without transport dominating its footprint. The useful distinction is between how it was produced and how it moved.",
+      "url": "https://ourworldindata.org/food-choice-vs-eating-local"
+    },
+    {
+      "tag": "Water",
+      "source": "U.S. Geological Survey",
+      "title": "Glaciers and Snowpack",
+      "note": "A metre of snow is not a metre of future water. This field overview explains why monitoring snow and ice is a separate problem from measuring a river downstream.",
+      "url": "https://www.usgs.gov/centers/washington-water-science-center/science/glaciers-and-snowpack"
     }
   ]
 }
