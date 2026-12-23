@@ -3075,6 +3075,325 @@
           }
         ]
       }
+    ],
+    "2026-12-23": [
+      {
+        "tag": "Fintech",
+        "title": "Brazil made payments instant. Now it is making recovery faster.",
+        "deck": "A payment network can settle in seconds and still take days to resolve a dispute. Brazil’s Pix shows why the harder engineering problem is often what follows the payment.",
+        "sections": [
+          {
+            "heading": "The trouble with a successful transfer",
+            "text": "A payment confirmation makes an attractive screenshot. A merchant can send goods without waiting for tomorrow's bank statement. Friends can divide a dinner bill without handing one another cash. The same characteristic, however, makes a mistake or a fraudulent payment a particularly uncomfortable experience.\n\nBrazil is a useful place to see the tension. Its central bank’s 2023–25 Pix management report records 79.8bn transactions in 2025, up from 63.4bn in 2024. The network moved more than 35trn Brazilian reais during the year. These figures count transfers, including many purposes other than retail shopping; they are not a measure of fraud or the network’s revenue.\n\nAt this scale, the most difficult question is not necessarily how to make the payment faster. It is how to respond when the person who sent it had every reason to believe they were doing something else."
+          },
+          {
+            "heading": "Two different promises",
+            "text": "An instant payment system makes a promise about settlement. It does not make a promise about whether a customer obtained what they expected. A bank can have an entirely accurate record of the account that sent money, the account that received it, and the amount, while knowing very little about the conversation that persuaded someone to initiate the transfer.\n\nCompare this with a shop that accepts cash. The cashier can distinguish a genuine banknote from a counterfeit one, but the note does not reveal whether the customer was deceived. Digital payments have a similar separation of responsibilities. Authentication establishes something about the person controlling a device or account; transaction records establish the movement of value. Neither proves that the underlying exchange was legitimate.\n\nThere is an obvious solution: allow the sender to reverse anything they regret. That would make the payment less valuable to honest recipients. A seller who has delivered a product needs some confidence that the buyer cannot simply take the money back. Payment finality, consumer protection and the rights of innocent recipients are therefore competing objectives, rather than independent improvements."
+          },
+          {
+            "heading": "A dispute crosses institutional borders",
+            "text": "Pix's special return mechanism, known in Portuguese by the initials MED, is a structured way to handle certain suspected fraudulent transfers. The central bank's 2025 rule change, mandatory from 2 February 2026 for the relevant participants, extended the recovery process beyond the original receiving account. Its September 2026 public FAQ says a victim of fraud, a scam or crime can lodge a request with their institution within 80 days.\n\nThe significance is organisational as much as technical. The institution that received the initial payment might not have all the information needed to resolve a case. A shared recovery process can coordinate the appropriate institutions, permitting them to investigate and, where warranted, return available funds from confirmed fraudulent accounts.\n\nIt is not a universal money-back guarantee. A good-faith recipient is not automatically responsible for an earlier fraudulent transaction; the official framework calls for assessment of the fraud claim. The funds may no longer be available. The amount returned may be partial or zero. Commercial disagreements and ordinary regrets should not be confused with the scope of this mechanism."
+          },
+          {
+            "heading": "The second network",
+            "text": "The economic value of an instant payment depends on more than the cost of the transfer. Consider two businesses accepting the same electronic payment. One can settle in seconds but spends a great deal of staff time reconciling exceptions, responding to disputes and tracking correspondence. The other can do the same settlement, with common records and quicker escalation. The second may have a much lower total cost even if both pay identical transaction fees.\n\nThat difference creates a reason for other products to develop around payment infrastructure. A merchant's software has to identify which order a payment belongs to. Banks need reliable evidence about reported incidents. Customer support needs to see what happened, without guessing which team should own an unresolved case. A faster transfer alone does not improve any of those processes.\n\nThis is why the quality of the recovery procedure should be measured separately. How quickly is a legitimate complaint acknowledged? What fraction of confirmed losses is actually returned? How often are innocent customers inconvenienced? How much labour does resolution require? A falling number of complaints, in isolation, might reflect fewer incidents or simply a harder reporting process. Similarly, a rising amount returned need not mean the system has become less safe; it could reflect better resolution."
+          },
+          {
+            "heading": "Success has a denominator",
+            "text": "Brazil’s changes illustrate an important lesson for payment systems elsewhere. A payment rail is not merely a substitute for an older technology. As it grows, banks, merchants and consumers change their own processes to depend on it. Those dependencies make reliability, evidence and the allocation of responsibility economically important.\n\nIt would be premature to establish the effectiveness of the new process from the size of Pix or from the choice of its design. Its actual results need to be assessed against comparable cases and a consistent definition of confirmed fraud. Measuring the amount recovered without the amount originally lost would give an incomplete picture.\n\nThe enduring achievement of a payment network is not that it can move money astonishingly quickly. It is that people are willing to use it for transactions that matter. The next frontier is to make that confidence survive the occasions on which a perfectly functioning transfer was the start, rather than the end, of the problem."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Banco Central do Brasil: Pix management report 2023–25, pp. 12–14",
+            "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/relatorio_de_gestao_pix/relatorio_gestao_pix_2026.pdf"
+          },
+          {
+            "label": "Banco Central do Brasil: Resolution 493",
+            "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=493&t=107587&tipo=Resolu%C3%A7%C3%A3o+BCB"
+          },
+          {
+            "label": "Banco Central do Brasil: MED public FAQ",
+            "url": "https://www.bcb.gov.br/meubc/faqs/p/o-que-e-e-como-funciona-o-mecanismo-especial-de-devolucao-med"
+          }
+        ],
+        "stats": [
+          {
+            "value": "79.8bn",
+            "label": "Pix transactions in 2025"
+          },
+          {
+            "value": "63.4bn",
+            "label": "Pix transactions in 2024"
+          },
+          {
+            "value": "80 days",
+            "label": "Time window to report eligible fraud to institution"
+          }
+        ],
+        "chart": {
+          "title": "Annual value transferred on Pix (billions of Brazilian reais)",
+          "currency": "R$",
+          "caption": "Central bank management report, chart 2.1.2. Total value of transfers, not retail sales, bank income or fraud losses; 2020 was a partial launch year.",
+          "points": [
+            {
+              "label": "2020",
+              "value": 151,
+              "event": "Pix launched in November"
+            },
+            {
+              "label": "2021",
+              "value": 5204
+            },
+            {
+              "label": "2022",
+              "value": 10891
+            },
+            {
+              "label": "2023",
+              "value": 17117
+            },
+            {
+              "label": "2024",
+              "value": 26407
+            },
+            {
+              "label": "2025",
+              "value": 35328
+            }
+          ]
+        },
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "compare",
+            "title": "Settlement and legitimacy are different questions",
+            "caption": "Conceptual comparison, not transaction timings.",
+            "steps": [
+              {
+                "label": "Settlement",
+                "note": "A verified instruction moves money between accounts."
+              },
+              {
+                "label": "Legitimacy",
+                "note": "The circumstances of the underlying exchange still need evidence."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "flow",
+            "title": "From a report to a decision",
+            "caption": "A simplified consumer-protection workflow; recovery depends on evidence and available balances.",
+            "steps": [
+              {
+                "label": "Report",
+                "note": "Customer contacts their financial institution."
+              },
+              {
+                "label": "Coordinate",
+                "note": "Relevant institutions share the case through the official mechanism."
+              },
+              {
+                "label": "Investigate",
+                "note": "Institutions determine whether the claim is supported."
+              },
+              {
+                "label": "Resolve",
+                "note": "Eligible available funds may be returned in full or part."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "South African business",
+        "title": "The blanket that became a cardboard program",
+        "deck": "A small textile mill's failed experiment offers a rather better introduction to the economics of manufacturing and programming than many computer textbooks.",
+        "sections": [
+          {
+            "heading": "A blanket that didn't behave like one",
+            "text": "A wool and mohair blanket might have seemed a sensible project for Mungo, a South African textile maker. But the material produced in its experiment was not what the design team wanted from a blanket. The trial fabric had a structure better suited to a different product. The company describes how it instead became a limited run of cushion covers.\n\nThere is nothing especially dramatic about a manufacturer discovering a product specification is wrong. What makes this particular case interesting is the machinery used to make the new design. At its mill in Plettenberg Bay, Mungo turned to a mid-century Saurer shuttle loom. A pattern of holes punched into physical cards controlled part of the weaving process. The team discovered it needed to prepare its cards in reverse order.\n\nIt is an unusually tangible encounter with something familiar in modern software: the distance between an elegant design and the instructions a particular machine will actually understand."
+          },
+          {
+            "heading": "What a loom is computing",
+            "text": "Look closely at woven fabric. One set of threads runs lengthways; textile makers call it the warp. A second set, the weft, crosses from side to side. If every other lengthways thread is lifted, a space opens up through which the crossing thread can travel. On the following pass the arrangement can alternate. The result is a basic interlacing pattern.\n\nThe possible variations increase rapidly with the number of threads whose position can be changed. If the weft passes across several adjacent warp threads before dipping underneath again, those lengths of yarn can contribute to the appearance and texture of the surface. The Pixel Cushion uses an overshot construction: an underlying simple weave with additional threads contributing to the visible design.\n\nThe task of a mechanical pattern-control system is not to understand a picture of a cushion. Its input is far narrower: the instructions needed to produce the required arrangement as the loom works. A human turns a design into instructions that can be represented physically.\n\nThe holes in the cards are part of that representation. Mungo's account does not explain the reason for reversing the order of cards on the Saurer. It would be misleading to infer a precise mechanical cause from the description alone. But the incident illustrates a general engineering truth: the order in which a designer thinks of a pattern need not be the order in which a machine consumes its instructions."
+          },
+          {
+            "heading": "An old distinction with a new name",
+            "text": "Computer engineers often separate the instructions supplied to a machine from the mechanism that executes them. A design can survive a change of machine, but the program that makes it real may need to change substantially.\n\nThe Computer History Museum describes an important early example of this approach in Joseph Jacquard's loom. Its connected sequence of perforated cards encoded patterns mechanically. In the nineteenth century, Charles Babbage proposed using punched cards in his Analytical Engine, borrowing the idea from textile machinery. Arithmetic and storage were part of his design, making its ambitions quite different from the repeated production of a fabric pattern.\n\nMungo's Saurer is a different and much later machine. The historical connection is a shared method of representing instructions, not a claim that it is itself a Jacquard loom or a general-purpose computer.\n\nThe analogy is worth taking seriously because software is often described as if it were detached from the physical world. Here a program could be held in one's hand. An incorrect hole was an actual missing piece of material, and a corrected version was an object someone had to make."
+          },
+          {
+            "heading": "The accounting for another attempt",
+            "text": "For a manufacturer, a failed trial creates a difficult decision. Materials and labour have already been used; there is no reason to persist with an unsuitable product merely to justify the expenditure. But neither is throwing everything away automatically the most economical decision.\n\nIf the same material has attributes that are valuable in another application, the manufacturer faces a smaller second experiment. It has learned something about the cloth and can test a revised design without starting entirely from scratch. That is precisely the useful feature of having design and production close together.\n\nA factory specialising in a single enormous repeat order can reduce its manufacturing cost through scale, predictable setup and equipment utilisation. A smaller producer may instead compete in part through its willingness to undertake development work and its ability to turn some of that learning into products. There is a real cost to variety: every change can require a new setup, testing and adjustments. The opportunity lies in whether buyers value the result enough to pay for those costs.\n\nIt would take financial records to say how profitable this particular cushion experiment was. The manufacturer's account establishes the development process, not its margin. Nor does the presence of old equipment prove it costs less to operate than modern equipment."
+          },
+          {
+            "heading": "What should be preserved",
+            "text": "Machines age. A newer loom could offer easier pattern preparation, greater throughput or simpler maintenance. Old equipment can become an expensive dependency if replacement parts or skilled operators are scarce. Its survival is not necessarily evidence of superior engineering.\n\nYet replacing machinery purely because it is old can discard capabilities that a business understands and customers appreciate. Mungo describes the Saurer alongside an older domestic loom and newer industrial machines. The sensible economic question is not which machine represents the latest generation of technology, but which combination produces the desired fabrics at an acceptable total cost.\n\nThe history of computing and the economics of textiles meet in the difference between a beautifully specified pattern and a woven object. A drawing is a possibility. A sequence of cards is an attempt. The fabric emerging from the machine is evidence.\n\nThis particular weaving experiment had an unexpected conclusion: the original object was not the one the designers had set out to manufacture. But there was still a product at the end of the process. In a factory, the ability to recognise that distinction can be every bit as valuable as faster execution."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Mungo: The Story of the Pixel Cushions",
+            "url": "https://mungo.co.za/blog/the-story-of-the-pixel-cushions/"
+          },
+          {
+            "label": "Mungo: The Saurer loom and Caribbean Check",
+            "url": "https://mungo.co.za/blog/the-saurer-loom-and-caribbean-check/"
+          },
+          {
+            "label": "Computer History Museum: Jacquard's punched cards",
+            "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/"
+          },
+          {
+            "label": "Computer History Museum: Babbage's engines",
+            "url": "https://www.computerhistory.org/babbage/engines/"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "A pattern becomes fabric",
+            "caption": "Generic schematic, not the Saurer’s actual card layout or the cushion pattern.",
+            "steps": [
+              {
+                "label": "Card",
+                "note": "A pattern of holes represents machine instructions."
+              },
+              {
+                "label": "Warp",
+                "note": "Selected lengthways threads move to open a passage."
+              },
+              {
+                "label": "Shuttle",
+                "note": "Crossing yarn travels through the opening."
+              },
+              {
+                "label": "Repeat",
+                "note": "The next instruction changes the interlacing."
+              }
+            ]
+          },
+          {
+            "section": 3,
+            "kind": "compare",
+            "title": "Two ways to pay for a factory",
+            "caption": "Illustrative business tradeoff; no financial figures for Mungo are implied.",
+            "steps": [
+              {
+                "label": "High volume",
+                "note": "Spread a fixed setup cost across many identical units."
+              },
+              {
+                "label": "Flexible production",
+                "note": "Change the design when learning or demand warrants it, accepting more setup work."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Engineering",
+        "title": "The satellite designed to watch itself die",
+        "deck": "Engineers spend years ensuring spacecraft do not break. An ambitious European mission aims to learn how to make them fall apart safely when the job is over.",
+        "sections": [
+          {
+            "heading": "The last experiment",
+            "text": "There is a final experiment that most satellite operators would rather avoid conducting. Having spent considerable effort designing a spacecraft to survive launch and years of work in orbit, they have little incentive to wait until the moment it breaks up in the atmosphere, watching individual components disappear.\n\nThe European Space Agency is planning to do just that. Its proposed Draco mission, scheduled for launch in 2027 in the agency's descriptions, would record a spacecraft's destruction using more than 200 sensors and four cameras. A specially protected capsule would preserve the measurements and communicate them afterwards. These are planned capabilities, not proven results from a flight.\n\nThe unusual feature of the experiment is the opposition between the spacecraft's two jobs. Most of it is meant to disintegrate. The small recording system has to survive long enough to deliver the evidence of how it happened."
+          },
+          {
+            "heading": "Why a satellite does not disappear all at once",
+            "text": "It is easy to think of an object entering the atmosphere as a solid thing that gets progressively hotter until it vanishes. In reality a spacecraft is a collection of parts, held together by structures and made of materials chosen for different reasons. Some sections protect relatively delicate equipment. Others are substantial because they need to carry loads or contain machinery.\n\nAs the spacecraft travels through progressively denser air at great speed, the energy involved is considerable. The atmospheric interaction both decelerates the object and exposes it to extreme heating. Different parts experience different conditions as the structure changes. When the external structure comes apart, components that were previously sheltered can themselves be exposed.\n\nA satisfactory explanation therefore has to account for sequence: what breaks first, which parts are exposed, when they begin to heat, and what remains. It is possible for a model to give a believable prediction for the disappearance of the main spacecraft and still be wrong about an individual surviving object.\n\nThat last distinction matters more for the people on the ground than for the satellite operator who has already finished the mission. The risk is not that the spacecraft stops working. It is that something continues falling after its useful work is done."
+          },
+          {
+            "heading": "A camera cannot see through the whole problem",
+            "text": "Observation from the ground or a plane provides useful information about the external event. But a spectacular streak of light does not automatically reveal what is happening inside a spacecraft. The structure can conceal the order of events until it opens.\n\nESA has already sought opportunities to observe reentries of its Cluster spacecraft, a group of four similar scientific satellites. The agency describes an airborne campaign that observed Salsa's reentry in September 2024. The remote ocean region chosen for safe disposal made it difficult to position observers. Planning subsequent opportunities involved balancing scientific needs against safe operations and the limitations of aircraft and crews.\n\nThose are expensive practical constraints on any study. An observation aircraft has a finite range and cannot simply hover indefinitely wherever a satellite might enter. Weather and uncertainty in predictions matter. An instrument inside a purpose-built experimental spacecraft would complement rather than replace what the external observers can see.\n\nThe combination of inside and outside recordings offers a way to test competing descriptions of the same event. A model can be checked for consistency with the measured sequence, instead of relying entirely on an interpretation of light recorded from a distance."
+          },
+          {
+            "heading": "Designing for two moments",
+            "text": "One approach to lowering risks from retired spacecraft is to ensure they can be brought down in a controlled manner into an appropriately chosen region. That may require the equipment, operating resources and ability to manoeuvre when a mission ends. Another approach is to reduce the likelihood that parts of an object remain intact during atmospheric entry, a strategy ESA calls design for demise.\n\nThese approaches need not exclude each other, and neither is appropriate in an identical form for every mission. The economic difficulty is that a spacecraft designed for disposal must still endure its operational life. Making a component less resistant to the conditions at the end cannot be permitted to make it unreliable at the beginning.\n\nDesign improvements also have to contend with systems whose replacement or redesign would require substantial testing. An engineer's choice of components is normally constrained by proven reliability, availability and the needs of a specific mission. Promising a safer end to the equipment's life is not enough to establish that a change is worthwhile if the change compromises its performance in orbit.\n\nGood measurements should help focus that work on the uncertainties that actually matter. A part whose behaviour is already well understood may warrant less attention than one whose behaviour determines whether a risk estimate is acceptable."
+          },
+          {
+            "heading": "The cost of uncertainty",
+            "text": "Space safety is an awkward economic problem because one spacecraft operator's decisions can affect people who have never purchased its services. Operators may have compelling reasons to launch another useful satellite, but the costs of disposal and associated risks cannot sensibly be evaluated as if each object existed in isolation.\n\nBetter information will not itself decide which missions should fly, which regulations should apply or which disposal method should be required. Those decisions remain matters for operators and the institutions responsible for space safety. What evidence can do is make the tradeoffs less speculative.\n\nDraco's ambition is consequently modest in a rather important sense. It aims to obtain measurements suitable for improving understanding of reentry, not to demonstrate that every future spacecraft will disappear without consequence. An individual flight will also have limitations; its design and trajectory cannot encompass every kind of satellite or atmospheric condition.\n\nThe test of its scientific value will lie in whether the data help predictions agree with observations beyond the experimental object. For a discipline accustomed to declaring success when a machine remains intact and sends back information, this mission proposes a curious inversion: success might mean that most of the machine is gone, but that the information survives."
+          }
+        ],
+        "sources": [
+          {
+            "label": "ESA: Draco mission animation and objectives",
+            "url": "https://www.esa.int/media/draco-atmospheric-reentry-from-the-inside-en-369091"
+          },
+          {
+            "label": "ESA: Moving satellites to meet a plane for rare reentry data",
+            "url": "https://www.esa.int/articles/moving-satellites-to-meet-a-plane-for-rare-reentry-data"
+          },
+          {
+            "label": "ESA: Space debris, design for demise",
+            "url": "https://www.esa.int/articles/space-debris-feel-the-burn"
+          },
+          {
+            "label": "ESA: Space debris and congestion",
+            "url": "https://www.esa.int/about-us/directorates/operations/space-safety/space-debris"
+          }
+        ],
+        "stats": [
+          {
+            "value": "200+",
+            "label": "Sensors proposed for Draco"
+          },
+          {
+            "value": "4",
+            "label": "Cameras planned"
+          },
+          {
+            "value": "2027",
+            "label": "Planned launch year, subject to change"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "Why the sequence matters",
+            "caption": "Conceptual phases, not a trajectory or numerical simulation.",
+            "steps": [
+              {
+                "label": "Entry",
+                "note": "The spacecraft encounters increasingly dense atmosphere."
+              },
+              {
+                "label": "Breakup",
+                "note": "The structure breaks into separate parts."
+              },
+              {
+                "label": "Exposure",
+                "note": "Previously shielded components experience their own conditions."
+              },
+              {
+                "label": "Outcome",
+                "note": "Different parts may disintegrate or survive."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Two complementary views",
+            "caption": "What each observation method can contribute, not claimed Draco results.",
+            "steps": [
+              {
+                "label": "Outside",
+                "note": "Observe visible breakup and its surroundings."
+              },
+              {
+                "label": "Inside",
+                "note": "Record conditions and events within the structure, if the data survives."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -3519,6 +3838,43 @@
       "title": "Glaciers and Snowpack",
       "note": "A metre of snow is not a metre of future water. This field overview explains why monitoring snow and ice is a separate problem from measuring a river downstream.",
       "url": "https://www.usgs.gov/centers/washington-water-science-center/science/glaciers-and-snowpack"
+    }
+  ],
+  "2026-12-23": [
+    {
+      "tag": "Space science",
+      "source": "NASA",
+      "title": "Sugars, ‘Gum,’ Stardust Found in NASA's Asteroid Bennu Samples",
+      "note": "Rock from an asteroid contains ribose and glucose alongside extraordinary ancient material. A useful distinction: the ingredients of life are not life itself.",
+      "url": "https://www.nasa.gov/missions/osiris-rex/sugars-gum-stardust-found-in-nasas-asteroid-bennu-samples/"
+    },
+    {
+      "tag": "Earth science",
+      "source": "US Geological Survey",
+      "title": "Measuring Volcanic Gases: The Answer is Blowin’ in the Wind",
+      "note": "A volcano can be emitting gas while an entire sensor network records little. This field report explains the surprising difficulty of measuring a moving plume.",
+      "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-measuring-volcanic-gases-answer-blowin-wind"
+    },
+    {
+      "tag": "Economics",
+      "source": "Bank of England",
+      "title": "Will cash die out?",
+      "note": "The distinction between notes in circulation and purchases made with notes is more important than it first appears. This short explainer considers the different jobs cash performs.",
+      "url": "https://www.bankofengland.co.uk/explainers/will-cash-die-out"
+    },
+    {
+      "tag": "Engineering",
+      "source": "US Department of Energy",
+      "title": "Pump Up Your Savings with Heat Pumps",
+      "note": "A household heat pump moves energy instead of generating all of its heat directly. Compare air, water and ground sources; the American incentives mentioned in this older article are not current South African offers.",
+      "url": "https://www.energy.gov/articles/pump-your-savings-heat-pumps"
+    },
+    {
+      "tag": "Ocean science",
+      "source": "NOAA",
+      "title": "Rip Currents",
+      "note": "A deceptively calm-looking gap in breaking waves can be the place where water rushes back out to sea. Clear diagrams explain why the flow happens.",
+      "url": "https://www.noaa.gov/jetstream/ocean/rip-currents"
     }
   ]
 }
