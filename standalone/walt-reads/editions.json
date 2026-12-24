@@ -3394,6 +3394,330 @@
           }
         ]
       }
+    ],
+    "2026-12-24": [
+      {
+        "tag": "South African business",
+        "title": "The Christmas grapes that took the other route",
+        "deck": "A record shipment from the Eastern Cape shows why a second port is worth arranging before the first one fails.",
+        "sections": [
+          {
+            "heading": "A different departure",
+            "text": "The interesting thing about a shipment of grapes that left South Africa earlier this month is not its size alone. It is where the ship was waiting. The South African Table Grape Industry (SATI), the growers' industry body, reported that 977 refrigerated containers had been loaded onto one vessel at Port Elizabeth. Most of the country's table grapes ordinarily leave through Cape Town. The new shipment was a test of treating another gateway as part of the normal plan rather than a destination for trucks in distress.\n\nChristmas makes the problem unusually visible. A Christmas table in Britain does not become available a fortnight later simply because a shipping schedule slipped. The qualities that make a grape attractive are also perishable. Picking it, packing it and keeping it cold are necessary but not sufficient: an exporter must deliver to the people expecting it at the right time. The cost of unreliability can therefore be much greater than the price of an extra kilometre of trucking."
+          },
+          {
+            "heading": "An alternative is not the same as an option",
+            "text": "Last season's figures tell the story. In 2024/25 Cape Town handled 91% of exports and the Eastern Cape 6%. In 2025/26 those shares became 76% and 21% respectively, according to the industry's May report. The increase in the Eastern Cape's share was substantial, yet the report says the late diversion cost growers and exporters dearly.\n\nImagine a logistics manager with a truck full of refrigerated fruit. She can choose the cheapest of two routes on a map. But if the cheaper terminal has stopped moving containers and the ship is about to leave, her theoretical second option has little value unless there is space on another vessel, a compatible booking, refrigeration infrastructure and a crew ready to handle the cargo. A road connection is not a functioning export service.\n\nThe decision is also not binary. A number of exporters choosing the same fallback port simultaneously may make that port busier than expected. A capacity problem has been relocated, not necessarily solved. Advance planning buys the ability to allocate both cargo and physical resources before the queue arrives."
+          },
+          {
+            "heading": "A reason for cooperation",
+            "text": "SATI and Transnova, its logistics modelling partner, analysed three seasons of shipments alongside weather and disruption information. The partners concluded that the Eastern Cape could justify a planned service during the early part of the export season even in the absence of disruption elsewhere. The analysis itself has not been published in sufficient detail here to independently assess its cost assumptions or forecast accuracy.\n\nThe economic puzzle is who moves first. A ship operator wants evidence of concentrated cargo volumes before committing expensive capacity. Individual exporters want a confirmed service before reserving road transport and routing their fruit towards it. A terminal wants sufficient confidence to commit its people and machinery. Each party's caution is rational, yet collectively it can perpetuate dependence on an established port.\n\nA reasonably credible forecast of aggregate demand can help break that circle. It gives the parties something around which to negotiate commitments. The industry and its partner report that the terminals prepared resources before the season. The December ship is evidence that those commitments could be converted into a real departure, not merely displayed in a slide deck."
+          },
+          {
+            "heading": "The danger of the wrong denominator",
+            "text": "The November estimate for the current crop was 73.4m cartons of 4.5kg equivalents inspected for export, down from an initial forecast of 78.4m. Conditions associated with El Niño had affected the harvest. Those projections cannot be compared directly with the 78.3m cartons actually exported in the previous season: inspection and shipment are different events. Nor does a large ship establish that its cargo reached customers on time.\n\nThe distinction matters when evaluating the strategy. A higher percentage routed through the Eastern Cape might reflect its improved service, trouble at Cape Town or a change in where and when grapes are harvested. The right test would compare similar origin-to-market journeys, including a realistic estimate of missed deliveries, damaged fruit and the capital tied up while shipments wait. A longer road leg can be worthwhile, but there is no reason to assume it always is.\n\nThe option to switch routes has a value even when it is never exercised. Its price should nevertheless be measured. A vessel insufficiently loaded for its voyage, or a duplicated set of idle facilities, could consume the benefits that the diversification was meant to provide."
+          },
+          {
+            "heading": "A better way to buy reliability",
+            "text": "South Africa sold 83% of its 2025/26 table grape exports to Europe and Britain. Reliable service to those established markets is particularly important when buyers have alternative suppliers. A supermarket's concern is not which port handled a box, but whether it can order a predictable flow of saleable fruit.\n\nWhat would make this year's experiment convincing is not another record headline in isolation. It would be a series of ordinary sailings that kept their promises, including weeks in which Cape Town was working perfectly well. This would establish that the second gateway is economically sustainable on its own, not just useful as an emergency outlet.\n\nThe lesson applies to much more than fruit. Redundancy on paper is easy to acquire. Redundancy that works when wanted often requires firms to pay for it, agree on it and practise using it during uneventful times. The most valuable part of a Christmas shipment may turn out to be a plan settled several months before the grapes were picked."
+          }
+        ],
+        "sources": [
+          {
+            "label": "SATI: December 2026 record shipment",
+            "url": "https://www.satgi.co.za/record-table-grape-shipment-sails-from-port-elizabeth-as-industry-diversifies-export-routes/"
+          },
+          {
+            "label": "SATI: 2025/26 season results",
+            "url": "https://www.satgi.co.za/south-african-table-grape-industry-delivers-resilient-performance-in-2025-26-season/"
+          },
+          {
+            "label": "SATI: revised 2026/27 crop estimate",
+            "url": "https://www.satgi.co.za/sati-second-crop-estimate-for-the-2026-2027-season/"
+          },
+          {
+            "label": "Transnova: planning model and coordination",
+            "url": "https://transnova.co.za/2026/12/08/record-table-grape-shipment-sails-from-port-elizabeth-as-sati-puts-data-led-export-planning-into-practice/"
+          }
+        ],
+        "stats": [
+          {
+            "value": "977",
+            "label": "Refrigerated containers on the record vessel"
+          },
+          {
+            "value": "6% → 21%",
+            "label": "Eastern Cape share of exports, 2024/25 to 2025/26"
+          },
+          {
+            "value": "83%",
+            "label": "2025/26 export share sold to Europe and UK"
+          }
+        ],
+        "chart": {
+          "title": "Eastern Cape share of SA table grape exports (%)",
+          "currency": "",
+          "caption": "SATI seasonal shares of all exports, not costs or delivery performance. Cape Town's share fell from 91% to 76% over the same period.",
+          "points": [
+            {
+              "label": "2024/25",
+              "value": 6
+            },
+            {
+              "label": "2025/26",
+              "value": 21,
+              "event": "Emergency diversions increased Eastern Cape traffic"
+            }
+          ]
+        },
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "compare",
+            "title": "A fallback route versus a working alternative",
+            "caption": "Conceptual comparison, not actual voyage routes.",
+            "steps": [
+              {
+                "label": "Reactive diversion",
+                "note": "A disruption occurs, then exporters compete for replacement capacity."
+              },
+              {
+                "label": "Planned gateway",
+                "note": "Cargo commitments and terminal resources are coordinated ahead of demand."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "flow",
+            "title": "How a forecast becomes capacity",
+            "caption": "Simplified coordination steps; not actual shipment tracing.",
+            "steps": [
+              {
+                "label": "Pool demand",
+                "note": "Growers estimate when and where fruit will be ready."
+              },
+              {
+                "label": "Book shipping",
+                "note": "A carrier can plan around the collective cargo."
+              },
+              {
+                "label": "Prepare terminal",
+                "note": "Equipment, staff and refrigeration capacity are arranged."
+              },
+              {
+                "label": "Load and deliver",
+                "note": "Finished fruit enters a booked supply chain."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Business",
+        "title": "Starbucks sells coffee that nobody drinks",
+        "deck": "The unusual accounting behind a gift card shows why cash in the till is not necessarily sales, and why growth in unused balances is not necessarily good news.",
+        "sections": [
+          {
+            "heading": "A transaction with no cup",
+            "text": "A gift card is an odd thing to buy. Its seller takes the money without making the coffee, serving the biscuit or, sometimes, providing anything further at all. Most recipients will use the balance. Some will spend all but a few coins. Others will forget the card in a drawer. Add up enough small, stranded amounts, and the result can be a surprisingly large sum.\n\nIn its annual report for the year ending September 27th 2026, Starbucks disclosed $198.2m of breakage revenue from its own cafés and $24m from licensed ones. Together they amount to $222.2m. Breakage is the accounting term for the part of prepaid value that will probably never be claimed. It does not mean the value of all outstanding gift cards, or proceeds from new cards issued that year.\n\nA reader might suspect that the company's ideal customer is therefore someone who forgets their present. That gets the economics only half right. To see why, start with what happens when the card is sold."
+          },
+          {
+            "heading": "A promise in the balance sheet",
+            "text": "Suppose a person pays $50 for a card as a Christmas present. The merchant has $50 of cash and an obligation to provide $50 of future goods. Cash has increased, but the sale of coffee has not yet occurred. The obligation is recorded as a liability, and the associated income is deferred.\n\nWhen the recipient exchanges $10 of prepaid credit for a drink and food, the outstanding promise decreases. Revenue can now be recorded for the products supplied; the merchant also incurs the relevant costs of providing them. No further payment need arrive at the till. In this respect a gift card uncouples the movement of cash from the delivery of goods.\n\nThe mechanism can be helpful to a business even if every customer eventually uses their card. Cash is available earlier. In a company that constantly buys inventory or pays staff, the timing of receipts and payments matters. But that timing benefit comes with a commitment to fulfil orders in the future. Counting all the prepaid money as profit would omit the other half of the transaction."
+          },
+          {
+            "heading": "The art of counting a forgotten dollar",
+            "text": "Suppose a collection of cards worth $100 will ultimately be redeemed for $95. There is a $5 difference between the original demand on the business and what is expected to materialise. It would be imprudent to turn that entire estimated difference into current-year profit the moment the cards are sold.\n\nStarbucks says it estimates the expected unredeemed portion using historical behaviour and records that revenue proportionately as actual redemptions occur, where applicable. It also accounts for local requirements to remit unclaimed money to public authorities. Many of its own-operated markets, including America, have cards without an expiry date and without fees that chip away at the balance.\n\nThus the appearance of a small income item in the accounts does not require a customer to open a drawer and formally abandon a card. Accountants are estimating a population's behaviour. Changing the mix of cards bought through shops, apps or other channels could change the estimate even if the nominal face value of card sales were unchanged.\n\nIn the 2024, 2025 and 2026 fiscal years, the disclosed totals were $207.6m, $222.4m and $222.2m respectively. The latest figure is effectively flat. Three observations tell us neither the redemption rate nor the number of forgotten cards."
+          },
+          {
+            "heading": "Why forgetting is not always good business",
+            "text": "The problem with trying to maximise breakage is that the merchant wants the gift card to have value as a gift. If recipients expect tedious restrictions or a risk of losing money, fewer people will buy cards in the first place. A new customer whose first visit is paid for by a friend is particularly attractive: the card has financed a sampling opportunity.\n\nThere is also a possible benefit at the other end of the transaction. Someone with a few dollars remaining may visit again and spend additional money. An unused card generates no traffic, no supplementary sale and no opportunity to establish a routine. A thriving redemption business with modest breakage might be worth substantially more than a card programme whose customers seldom return.\n\nThe balance is therefore a useful example of the difference between a convenient accounting outcome and a healthy relationship with customers. The latter is not visible from a breakage number alone. Investors would want to see visit frequency, supplementary spending, the cost of administering cards and the amount of new cash brought in. They would also want to understand how an intervention affected those measures together."
+          },
+          {
+            "heading": "A useful accounting habit",
+            "text": "The same reasoning applies when a gym sells a block of future visits or a business takes advance payment for services. The details of accounting and law differ, but the basic distinction remains: collect money, recognise income when earned, and estimate obligations that may not materialise.\n\nThe coffee chain's annual disclosure is useful because it separates one of these effects from ordinary café economics. It is not a valuation of Starbucks, and $222m of reported revenue is not a measure of incremental net profit. The associated programme still has costs and obligations.\n\nFor a merchant the prize is not necessarily the present that is never unwrapped. It is a present that someone liked enough to buy again, with or without a gift card. The unused dollars are interesting in part because a good business should be able to succeed without depending on them."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Starbucks FY2026 10-K, revenue recognition and stored value cards",
+            "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm"
+          },
+          {
+            "label": "Starbucks FY2025 10-K, comparative disclosure",
+            "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000114/sbux-20250928.htm"
+          }
+        ],
+        "stats": [
+          {
+            "value": "$222.2m",
+            "label": "FY2026 combined breakage revenue"
+          },
+          {
+            "value": "$198.2m",
+            "label": "Company-operated cafés"
+          },
+          {
+            "value": "$24m",
+            "label": "Licensed cafés"
+          }
+        ],
+        "chart": {
+          "title": "Starbucks card breakage revenue (US$ millions)",
+          "currency": "$",
+          "caption": "Sum of disclosed company-operated and licensed café breakage for fiscal years ending in September. Revenue, not profit, annual card sales or outstanding balances.",
+          "points": [
+            {
+              "label": "FY2024",
+              "value": 207.6
+            },
+            {
+              "label": "FY2025",
+              "value": 222.4
+            },
+            {
+              "label": "FY2026",
+              "value": 222.2
+            }
+          ]
+        },
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "Two events, one gift card",
+            "caption": "Illustrative accounting sequence, not reported balances.",
+            "steps": [
+              {
+                "label": "Payment",
+                "note": "Merchant receives cash and owes future goods."
+              },
+              {
+                "label": "Redemption",
+                "note": "Customer uses credit to buy something."
+              },
+              {
+                "label": "Recognition",
+                "note": "The redeemed amount becomes earned revenue."
+              }
+            ]
+          },
+          {
+            "section": 3,
+            "kind": "compare",
+            "title": "What the merchant gets",
+            "caption": "Conceptual trade-off; not measured customer behaviour.",
+            "steps": [
+              {
+                "label": "Unused balance",
+                "note": "Some expected unclaimed value can become breakage revenue."
+              },
+              {
+                "label": "Active recipient",
+                "note": "Visits, extra spending and repeat business can create further value."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Applied AI",
+        "title": "The library that needed a machine to read an old catalogue",
+        "deck": "Two British Library projects show why the hardest part of a text-recognition system is sometimes deciding what the software ought to preserve.",
+        "sections": [
+          {
+            "heading": "A search engine cannot see a photograph",
+            "text": "A library can put every page of a book on the internet and still leave it practically invisible. A photograph of an old catalogue is perfectly legible to a sufficiently patient researcher, but a computer cannot ordinarily search the individual words in a photograph. Thousands of references become useful only to people who can already find their way to the right page.\n\nThe obvious remedy is optical character recognition: software converts pictures of letters into computer-readable text. In the case of a remarkable catalogue housed at the British Library, however, the challenge was not finding software that could read. It was finding software that could read the catalogue's peculiar mixture of layouts, scripts and scholarly annotations faithfully enough.\n\nA project to transcribe Kaye and Johnston's printed catalogue of manuscripts from the India Office collection used Transkribus, a specialist text-recognition tool. It tried a model trained by a wider community, then developed models tailored to the source material. The distinction between those two methods is worth understanding."
+          },
+          {
+            "heading": "Reading versus knowing the page",
+            "text": "A general-purpose recogniser may correctly identify most individual letters yet make a mess of a document. Imagine two newspaper columns placed side by side. Read them straight across as one paragraph, and the machine produces plausible fragments of text in a meaningless order. A footnote may be mistaken for the next sentence; an annotation may be joined to the main text.\n\nThe catalogue project reported difficulties with similar-looking letters, inconsistent layout and Sanskrit diacritics. Correcting them requires more than knowing how a word is normally spelt. A scholar may need the precise unusual spelling used by the original author. A machine trained to produce probable modern words might be very helpful in composing an email and positively unhelpful in preserving an old manuscript reference.\n\nThis suggests a distinction between two classes of transcription errors. A noisy character that a reader can recognise from context may be merely annoying. An incorrectly recorded name, number or location can make a document impossible to find. Search quality depends disproportionately on recognising the things a researcher is likely to search for."
+          },
+          {
+            "heading": "Making the system less wrong",
+            "text": "The project's first customised model had a reported character error rate of 3.77%. Later, after training with 99 manually corrected pages comprising 80,668 words, the final model's reported rate was 0.91%. That is a reduction of about three quarters in the measured character error rate, although the project cautions about what the first figure represented. The figures are not an independent benchmark on identical unseen data and should not be read as such.\n\nThe mechanism is refreshingly practical. Give a recogniser real examples of the material it will see, with trustworthy transcriptions to show it what the correct output looks like. It learns from examples of the types of letters and arrangements that its future task requires. A niche model might work better for this particular collection than one trained across a vast but poorly matched range of documents.\n\nThere is a catch. The library reports about 320 hours of human effort in total. Staff still reviewed pages, and the models could produce strange text. The machine reduced repetitive correction work rather than removing the need for editorial judgement. For a small project, building the reference examples and checking output can dominate the economics."
+          },
+          {
+            "heading": "What if a general model is better?",
+            "text": "In a separate British Library project on historical theatre playbills, a researcher compared multimodal language models on a deliberately difficult sample of scans. Gemini 2.5 Flash performed best in those particular trials. The subsequent workflow was directed towards processing and indexing a collection of more than 84,000 playbills. The author describes other tested models as inconsistent or prone to unsuitable layout handling. This is a useful case, not proof that the winner is universally the best OCR system today.\n\nThe two projects present different routes towards the same objective. A specific recogniser can be trained to handle recurrent features of one collection. A powerful general model may already understand sufficiently complex page structures that additional training is unnecessary for an initial pass. The appropriate choice depends on the material, the acceptable error rate and the cost of correction.\n\nThere is another requirement that would make both approaches more valuable. Keep a link from the searchable result to the corresponding image. A researcher who finds a promising name ought to be able to check the evidence rather than trust the machine's interpretation blindly. That is particularly important when the source contains rare spellings or ambiguities."
+          },
+          {
+            "heading": "A useful measure of intelligence",
+            "text": "Institutions tend to measure digitisation by pages photographed, and software developers tend to measure extraction by characters recognised. Both are valuable measures, but neither tells us whether a historian can answer a question more successfully.\n\nA more demanding evaluation would take a collection of genuinely difficult searches, establish the correct documents manually, and compare how often the software finds them. It would distinguish problems with reading text from problems with ranking search results. It would also record the staff time spent correcting the remaining serious errors.\n\nIn one sense this is a modest application of AI. It is not pretending to create new historical knowledge. Its ambition is to make existing knowledge less expensive to discover. A huge library becomes meaningfully larger when more people can find what was there all along."
+          }
+        ],
+        "sources": [
+          {
+            "label": "British Library: transcription of Kaye and Johnston's catalogue",
+            "url": "https://www.bl.uk/stories/blogs/posts/transcription-of-kaye-and-johnstons-catalogue-of-manuscripts"
+          },
+          {
+            "label": "British Library: AI-assisted searchable playbills",
+            "url": "https://www.bl.uk/stories/blogs/posts/blplaybills-org-better-search-results-using-llms"
+          },
+          {
+            "label": "National Archives: Citizen Archivist FAQs, extracted text and human transcription",
+            "url": "https://www.archives.gov/citizen-archivist/faqs"
+          }
+        ],
+        "stats": [
+          {
+            "value": "99 pages",
+            "label": "Manually corrected training material for final catalogue model"
+          },
+          {
+            "value": "0.91%",
+            "label": "Reported final character error rate"
+          },
+          {
+            "value": "~320 hours",
+            "label": "Reported human effort on catalogue project"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "compare",
+            "title": "Two ways a page can become unusable",
+            "caption": "Conceptual examples, not actual catalogue pages.",
+            "steps": [
+              {
+                "label": "Character error",
+                "note": "The wrong letter or number changes a specific reference."
+              },
+              {
+                "label": "Layout error",
+                "note": "Correct letters appear in the wrong reading sequence."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "flow",
+            "title": "From photograph to searchable evidence",
+            "caption": "Simplified transcription workflow; quality still needs human review.",
+            "steps": [
+              {
+                "label": "Scan",
+                "note": "Capture the original as an image."
+              },
+              {
+                "label": "Recognise",
+                "note": "Use a trained model to propose a transcription."
+              },
+              {
+                "label": "Correct",
+                "note": "People review difficult characters and structure."
+              },
+              {
+                "label": "Index",
+                "note": "Enable search and keep the original image available."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -3875,6 +4199,43 @@
       "title": "Rip Currents",
       "note": "A deceptively calm-looking gap in breaking waves can be the place where water rushes back out to sea. Clear diagrams explain why the flow happens.",
       "url": "https://www.noaa.gov/jetstream/ocean/rip-currents"
+    }
+  ],
+  "2026-12-24": [
+    {
+      "tag": "Infrastructure",
+      "source": "Network Rail",
+      "title": "Why Britain takes railway tracks out of service over Christmas",
+      "note": "A guide to this year's actual engineering programme. It is a useful reminder that maintenance windows are an economic choice, not just a timetable inconvenience.",
+      "url": "https://www.networkrail.co.uk/our-work/looking-after-the-railway/planned-works/christmas-and-new-year-engineering-works"
+    },
+    {
+      "tag": "Space",
+      "source": "NASA",
+      "title": "How a spacecraft borrows speed from a planet",
+      "note": "The surprising part of a gravitational slingshot is that a spacecraft can leave at the same speed relative to the planet yet gain speed relative to the Sun.",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/primer/"
+    },
+    {
+      "tag": "Botany",
+      "source": "Smithsonian Gardens",
+      "title": "The Christmas plant that takes its cue from darkness",
+      "note": "A small lesson in the biology and commercial timing behind poinsettias. Those brilliant red structures are not petals.",
+      "url": "https://gardens.si.edu/learn/blog/poinsettias-oh-so-beautiful/"
+    },
+    {
+      "tag": "Science",
+      "source": "NOAA",
+      "title": "Why snowflakes share a shape but not a design",
+      "note": "The molecules set the rules for symmetry; the journey through the cloud supplies the variation.",
+      "url": "https://www.noaa.gov/stories/how-do-snowflakes-form-science-behind-snow"
+    },
+    {
+      "tag": "Technology",
+      "source": "NIST",
+      "title": "The day with a 61-second minute",
+      "note": "Atomic clocks and the Earth's rotation disagree. The resulting adjustment explains why engineers care about what happens at midnight.",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs"
     }
   ]
 }
