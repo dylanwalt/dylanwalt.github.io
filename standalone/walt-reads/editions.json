@@ -3718,6 +3718,347 @@
           }
         ]
       }
+    ],
+    "2026-12-25": [
+      {
+        "tag": "South African business",
+        "title": "Transnet moved more freight. It lost more money.",
+        "deck": "The latest interim accounts reveal how cash collection can improve at the same time that the underlying business becomes less profitable.",
+        "sections": [
+          {
+            "heading": "A railway with three scoreboards",
+            "text": "For a country that needs a functioning railway, Transnet's results on December 22 offered an encouraging number. Its trains moved 84.2m tonnes in the six months to September, up from 81.4m a year earlier. Yet the group lost R3.24bn, almost twice its loss in the corresponding period. A third number appeared to point in precisely the opposite direction: cash generated from operations, after changes in working capital, rose by 63.4%.\n\nThese are not rival interpretations of the same number. They measure three different things. Freight tonnage measures how much material moved. Profit measures the value of the services sold less the economic costs recognised in the period. Cash measures the timing of money moving into and out of the business. A railway in recovery needs all three to improve eventually. It is quite possible for them to diverge for a while."
+          },
+          {
+            "heading": "Why more trains have not yet paid for themselves",
+            "text": "The operation of a neglected railway is not like the operation of a new one. Bringing wagons, locomotives and track back into dependable service means paying for equipment, maintenance, workers and electricity before the additional freight revenue necessarily arrives. It also entails taking parts of the network out of service to repair them.\n\nGroup revenue was R45.54bn, barely above the previous R45.18bn. Operating costs excluding depreciation rose from R29.45bn to R31.87bn. That is an increase of more than R2bn against less than R400m of additional revenue. The gap explains why EBITDA, a measure of earnings before financing and various non-cash expenses, fell to R13.67bn from R15.74bn. The fall implied by the detailed figures is 13.1%.\n\nTransnet attributes some of this pressure to personnel, energy, maintenance and leases. The particularly revealing detail in its announcement is that energy costs rose even though the group used less electricity and fuel. Lower physical consumption can coexist with higher bills if the price of the inputs increases. Improving a machine's efficiency is not the same as lowering the price of its electricity."
+          },
+          {
+            "heading": "The missing R8.25bn",
+            "text": "The cash flow statement makes the apparently miraculous rise in cash less mysterious. Before allowing for working-capital changes, operations produced R14.184bn of cash, down from R16.371bn. In the earlier period, working capital absorbed R6.803bn. In the latest one, it released R1.447bn. Changing the direction of that adjustment alone improved the comparison by R8.25bn.\n\nWhat does that mean? Consider a freight customer invoiced in June that pays in August. The railway recognises revenue when it earns it, but the cash arrives later. Its outstanding invoices are assets, not money it can immediately use to pay wages. When old invoices are collected, the bank account improves even if the value of current work has not grown. Changes in inventories and the timing of payments to suppliers can have a similar effect.\n\nThe cash-flow line aggregates such effects. It does not on its own reveal how much improvement came from any one debtor or payment arrangement. This is why collecting cash more effectively is a genuine achievement, but not proof of higher recurring earning power. The earlier drain may have been unusually large; the new release cannot necessarily recur every six months."
+          },
+          {
+            "heading": "The interest bill remains",
+            "text": "The group paid about R7.8bn in finance costs during the half-year. After cash interest, finance income and smaller cash-flow adjustments, its operating cash flow was R7.48bn. Investment activities used R9.43bn. Financing used R1.66bn net. Its cash balance fell by R3.61bn from the start of the period, to R8.33bn.\n\nThis is a more demanding test of recovery than simply counting trains. Expensive infrastructure has to cover its maintenance and replacement requirements as well as its debts. A customer may benefit from a more reliable service long before the operator reports a return sufficient to finance it indefinitely.\n\nThe numbers are compatible with a necessary investment programme whose benefits take time. They are also compatible with an improvement that never earns enough to cover its costs. One half-year cannot discriminate between those explanations."
+          },
+          {
+            "heading": "What to look for next",
+            "text": "The useful comparison in the next set of accounts is not merely whether tonnage rises again. It is whether the extra tonnage becomes extra revenue at a faster rate than the costs of operating it. Cash generation before changes in working capital should start improving as well. A reduction in interest and reliable funding for capital spending would make those improvements more durable.\n\nIt would be premature to judge the entire recovery from these six months. It would be equally premature to call the financial recovery complete because the cash-generation headline looks strong. The figures end in September, so events later in the year cannot explain them. The task is to turn repaired infrastructure into a service that customers use consistently, and then turn that service into enough cash to pay for its preservation. Transnet has made progress at the first of those tasks. The accounts show how much further the second has to go."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Transnet: interim financial statements, six months to September 2026",
+            "url": "https://www.transnet.net/getFile.ashx?id=37497#page=1"
+          },
+          {
+            "label": "Transnet: 22 December 2026 results announcement",
+            "url": "https://www.transnet.net/getFile.ashx?id=37499#page=1"
+          }
+        ],
+        "stats": [
+          {
+            "value": "84.2m",
+            "label": "Tonnes of rail freight, six months to September 2026"
+          },
+          {
+            "value": "R3.24bn",
+            "label": "Net loss for the period"
+          },
+          {
+            "value": "R8.25bn",
+            "label": "Year-on-year improvement in working-capital cash impact"
+          }
+        ],
+        "chart": {
+          "title": "Cash generated from operations after working-capital changes (R billions)",
+          "currency": "R",
+          "caption": "Comparable six-month periods ending September. The rise includes a swing in cash absorbed or released by working capital; this is not profit or total operating cash flow after interest.",
+          "points": [
+            {
+              "label": "Sep 2025",
+              "value": 9.568
+            },
+            {
+              "label": "Sep 2026",
+              "value": 15.631,
+              "event": "R8.25bn swing in working capital offsets weaker pre-adjustment cash generation"
+            }
+          ]
+        },
+        "visuals": [
+          {
+            "section": 0,
+            "kind": "compare",
+            "title": "Moving cargo versus earning money",
+            "caption": "Conceptual comparison of two different performance measures.",
+            "steps": [
+              {
+                "label": "Tonnes moved",
+                "note": "A recovered railway carries more freight."
+              },
+              {
+                "label": "Profit",
+                "note": "Revenue must exceed operating costs, depreciation and financing."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "flow",
+            "title": "The timing of a freight invoice",
+            "caption": "Illustrative accounting sequence, not an identified Transnet invoice.",
+            "steps": [
+              {
+                "label": "Deliver service",
+                "note": "Revenue can be recognised before the customer pays."
+              },
+              {
+                "label": "Invoice outstanding",
+                "note": "The company holds a receivable rather than spendable cash."
+              },
+              {
+                "label": "Collect payment",
+                "note": "Cash arrives; the receivable falls."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Applied AI",
+        "title": "When government received 50,000 answers",
+        "deck": "The most interesting result of Britain's consultation-analysis trial was not that software could read quickly, but that experts often disagreed about what the answers meant.",
+        "sections": [
+          {
+            "heading": "The problem with asking everyone",
+            "text": "An unusually successful public consultation can create an administrative problem: someone must read the answers. A citizen who ticks a box has already done much of the analysis for the person receiving it. A citizen who writes a paragraph about why a proposed rule will not work has produced something much more useful, and much harder to count.\n\nBritain's Independent Water Commission received more than 50,000 submissions to its 2025 call for evidence on water regulation in England and Wales. There were 73 questions, about 40 of which invited free-form answers. Not every respondent answered every question. Even so, the sheer volume of material was considerable. A government-built AI tool called Consult helped with the initial classification of those answers.\n\nFor a department facing a deadline, the alternative to reading the material more quickly is not always simply hiring more readers. Delays matter too: the information might arrive after important choices have already been made."
+          },
+          {
+            "heading": "A classification factory, not a clever brief",
+            "text": "An ordinary chatbot asked to summarise thousands of responses would be a poor instrument for the job. A compelling paragraph would not tell an analyst whether it represented a frequently expressed concern, a single eloquent answer or the model's own interpretation. It would also be difficult to return to the source of the claim.\n\nConsult takes a more structured approach. Its published transparency record describes separate tasks for supplying the context of a question, classifying positions, identifying recurring themes and associating responses with the themes. The themes can be reviewed and changed by the analysts. The resulting information supports spreadsheets and dashboards, rather than an untraceable single answer.\n\nImagine two illustrative submissions to a question about fares. One says that fares are too high. The other says that prices are reasonable but that the last bus leaves too early. A badly chosen theme called dissatisfaction might conceal the difference between them. The system needs to allow multiple labels and preserve the relationship between the category and the underlying answer. The decision about whether affordability and timetables warrant separate treatment is itself a valuable exercise in understanding the problem.\n\nThe benefit of a structured workflow is that it makes that choice visible, instead of hiding it inside fluent prose."
+          },
+          {
+            "heading": "What counts as getting it right?",
+            "text": "The government's evaluation of the water consultation compared the AI against two groups of human reviewers. At least one of those groups left its assigned themes unaltered for 83% of the responses in the evaluation. The F1 scores for agreement were 0.79 and 0.82 against the two groups, compared with 0.74 for the groups' agreement with one another. F1 balances two kinds of mistakes: assigning a label that should not have been applied, and failing to assign a label that should have been applied.\n\nThis is a much more interesting benchmark than a model's performance on a set of questions with indisputably correct answers. In consultation analysis, readers can legitimately disagree about where one idea ends and another begins. The human comparison is a practical reference point, not a perfect ground truth. Agreement with at least one of two reviewers also gives the machine two opportunities to agree; it is not directly comparable with requiring both human groups to agree.\n\nAverages introduce another difficulty. A tool can identify the most widespread complaint with great accuracy and routinely miss a small group whose needs ought to matter. An unusual technical objection from an engineer may reveal a flaw in a proposed rule. Its frequency is not necessarily a measure of its importance. That distinction survives automation."
+          },
+          {
+            "heading": "The economics are in the second pass",
+            "text": "According to the government's account, the water-review thematic analysis took the software about two hours and cost £240 in computation, with roughly 22 hours of expert checking. It also involved further manual examination of stakeholder submissions. The Government Analysis Function subsequently reported an estimated comparison of around 2,440 hours for manual analysis and 22 hours for AI-assisted mapping. Those are estimates about a defined activity, not proof that the entire consultation took only 22 hours or that all the costs of building and maintaining the tool amounted to £240.\n\nThe desirable change is in the allocation of attention. Rather than having analysts repeatedly make the same basic classification, one can devote more of their time to awkward, consequential or contradictory responses. For a system with many consultations, the framework also makes it easier to retain consistent records and to check that the same standards were applied across reviewers.\n\nThat creates a new task for the manager. The confidence required for a low-stakes, exploratory chart should not be the same as the confidence required for a claim on which a policy depends. Sampling, source inspection and human review remain valuable, but their deployment can be targeted rather than uniform."
+          },
+          {
+            "heading": "An assistive instrument",
+            "text": "A successful consultation is not a referendum decided by the most frequent category. It is an attempt to understand the trade-offs in the evidence submitted, including the objections that a large group may have overlooked. The water-sector findings demonstrate a credible application of AI in that process, without demonstrating that AI should write the resulting policy.\n\nThe better measure of the technology is not the number of documents it can consume. It is whether the analysts can account for their conclusions more reliably, with less time lost to repetitive work. If a rare objection is easier to find and its full context easier to inspect, the speed of reading becomes useful. If it merely produces a quicker consensus, much of the point of consultation is lost."
+          }
+        ],
+        "sources": [
+          {
+            "label": "DSIT: Consult transparency record and architecture",
+            "url": "https://www.gov.uk/algorithmic-transparency-records/dsit-consult"
+          },
+          {
+            "label": "Government Analysis Function: Independent Water Commission case study",
+            "url": "https://analysisfunction.civilservice.gov.uk/ai-hub/ai-case-studies/"
+          },
+          {
+            "label": "DSIT: water review and analysis results",
+            "url": "https://www.gov.uk/government/news/ground-breaking-use-of-ai-saves-taxpayers-money-and-delivers-greater-government-efficiency"
+          }
+        ],
+        "stats": [
+          {
+            "value": "50,000+",
+            "label": "Water commission submissions in 2025"
+          },
+          {
+            "value": "0.79 / 0.82",
+            "label": "AI-versus-human theme F1 in two reviewer groups"
+          },
+          {
+            "value": "22 hours",
+            "label": "Reported checking time for AI-assisted mapping, not the full review"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "From answers to inspectable evidence",
+            "caption": "Simplified classification workflow, not a simulation of the actual model.",
+            "steps": [
+              {
+                "label": "Read the question",
+                "note": "Include context that makes the response interpretable."
+              },
+              {
+                "label": "Define themes",
+                "note": "Propose categories and allow analyst review."
+              },
+              {
+                "label": "Map answers",
+                "note": "Associate each response with relevant categories."
+              },
+              {
+                "label": "Inspect evidence",
+                "note": "Verify and examine the source responses before drawing conclusions."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Frequency is not importance",
+            "caption": "Illustrative response types, not actual commission submissions.",
+            "steps": [
+              {
+                "label": "Common objection",
+                "note": "Many people raise an issue; a count helps reveal its prevalence."
+              },
+              {
+                "label": "Rare objection",
+                "note": "A single technically consequential concern may merit detailed scrutiny."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Economics",
+        "title": "The dollar that spends years in a cupboard",
+        "deck": "American payments are increasingly electronic. That has not stopped the remarkable growth of America's largest common banknote.",
+        "sections": [
+          {
+            "heading": "A contradiction in the cash drawer",
+            "text": "When a shopper pays for lunch with a card, an economist sees one of the millions of small decisions that are changing the place of physical cash. An increasing share of transactions can be completed without anyone touching a banknote. The Federal Reserve's triennial payments study, released this July, found that consumers and businesses made 236.6bn non-cash payments in 2024. That was more than three times the number at the turn of the century.\n\nYet the Federal Reserve's separate currency statistics tell a rather different story. At the end of 2025, the value of outstanding American money in physical form reached almost $2.4trn. Of that, $1.989trn was in hundred-dollar notes. The largest denomination in ordinary production accounts for more than four-fifths of the total value. It is not a particularly convenient piece of change for a small purchase.\n\nThe apparent contradiction disappears when one distinguishes using money from owning it. A note can sit undisturbed for five years, during which its owner might have bought every meal and paid every bill electronically. The total cash stock would be unaffected by those purchases."
+          },
+          {
+            "heading": "Where the extra dollars went",
+            "text": "The changing composition of the note supply is more informative than the total. Between the end of 2005 and the end of 2025, the value of hundred-dollar notes outstanding rose from $545bn to nearly $1.989trn, more than tripling. Over the same period the value of twenties increased from $115.4bn to $220.4bn. The figures are nominal; inflation means they cannot be read directly as growth in real purchasing power.\n\nSomething other than the ordinary small retail transaction seems to have driven much of the increase. Physical dollars are useful savings instruments for people who do not necessarily live in the United States. Federal Reserve researchers estimate that foreign holders possessed roughly $1trn or more of notes in early 2025, around half the total then in circulation. They are unable to count the money in every drawer or safe, so that figure is an estimate rather than a worldwide inventory.\n\nRuth Judson's research for the Fed examines currency demand over several decades using indirect estimates and records of international shipments. As well as identifying a particularly strong overseas preference for large denominations, her research describes increases in demand during periods of distress. The pandemic generated pronounced demand for notes even while ordinary spending was disrupted."
+          },
+          {
+            "heading": "Buying an option on access",
+            "text": "There are practical reasons to choose an American banknote over a domestic bank deposit. Consider a household living in a country in which the local currency has repeatedly lost purchasing power. It intends to make a large purchase next year and wants to avoid losing too much value between now and then. If the financial system does not provide inexpensive and dependable access to foreign-currency savings, a paper dollar offers one relatively simple alternative.\n\nThis is not a riskless strategy. Banks and dealers may charge for conversion; the dollar can move against the local currency; physical cash can be stolen, destroyed or misplaced. It pays no interest. But a banknote in the owner's possession does not require a functioning payment network to hand to somebody else. Its usefulness derives in part from the expectation that somebody will recognise and accept it later.\n\nThe high denomination makes the physical burden much smaller for the same face value. That helps explain why international confidence may show up in the quantity of hundreds rather than the number of single-dollar bills. There are lawful and unlawful reasons for holding cash; an aggregate currency table cannot identify which explains any particular note."
+          },
+          {
+            "heading": "What America gets",
+            "text": "Issuing cash has an interesting economic consequence for the country whose money the world chooses to hold. The central bank issues a liability which, unlike an interest-bearing deposit or bond, pays no interest. In return, the system holds assets. The income associated with that arrangement, after issuance and other relevant costs, is part of the advantage sometimes described as seigniorage.\n\nThe value of circulating currency is not itself government profit. The liability remains outstanding, and central-bank income depends on what it holds and its own costs and other obligations. But it is economically useful to have a source of financing on which people do not demand interest. Fed governor Christopher Waller discussed foreign demand for American notes as one of the benefits of the dollar's international position in 2024.\n\nHigher yields on liquid alternatives can change the calculation for holders. The Fed's 2025 international-dollar review suggested that the higher opportunity cost of holding paper currency might help explain a deceleration in growth in overseas note holdings. Dollar-linked stablecoins also offer a different way to hold and transfer dollar-denominated value. They come with a different collection of dependencies on issuers, networks and access."
+          },
+          {
+            "heading": "A stock is not a flow",
+            "text": "Digitising a payment replaces a particular method of transferring money. It need not replace the reasons people choose to store it in one form or another. Those decisions can respond to distinct forces. Trust in institutions, local inflation and the availability of alternatives may be more consequential for the holder of a stack of notes than the increasing speed of the card terminal.\n\nThe rise of the hundred-dollar bill should not be mistaken for evidence that Americans pay for an increasing proportion of their coffee with cash. Nor does it mean that physical money can never decline. A better forecast of its eventual fate would examine not only the checkout, but also the cupboard: the person holding the note for a future contingency may be the more important customer."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Federal Reserve: currency in circulation by denomination, March 2026 release",
+            "url": "https://www.federalreserve.gov/paymentsystems/coin_currcircvalue.htm"
+          },
+          {
+            "label": "Federal Reserve: 2025 triennial payments study, July 2026 initial findings",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20260701a.htm"
+          },
+          {
+            "label": "Federal Reserve staff: international role of the dollar, 2025",
+            "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-international-role-of-the-u-s-dollar-2025-edition-20250718.html"
+          },
+          {
+            "label": "Ruth Judson: demand for U.S. banknotes after Covid",
+            "url": "https://www.federalreserve.gov/econres/ifdp/demand-for-us-banknotes-at-home-and-abroad-a-post-covid-update.htm"
+          },
+          {
+            "label": "Christopher Waller: international role of the dollar",
+            "url": "https://www.federalreserve.gov/newsevents/speech/waller20240215a.htm"
+          }
+        ],
+        "stats": [
+          {
+            "value": "$1.989trn",
+            "label": "Hundred-dollar notes outstanding at end-2025"
+          },
+          {
+            "value": "83%",
+            "label": "Their share of outstanding currency value"
+          },
+          {
+            "value": "~$1trn+",
+            "label": "Estimated total dollar banknotes held abroad in early 2025"
+          }
+        ],
+        "chart": {
+          "title": "Value of US $100 notes in circulation (US$ billions)",
+          "currency": "$",
+          "caption": "Federal Reserve calendar year-end face-value totals, nominal, domestic and foreign holders combined. Not transaction volumes or inflation-adjusted values.",
+          "points": [
+            {
+              "label": "2005",
+              "value": 545
+            },
+            {
+              "label": "2010",
+              "value": 704.6
+            },
+            {
+              "label": "2015",
+              "value": 1082.2
+            },
+            {
+              "label": "2019",
+              "value": 1424.7
+            },
+            {
+              "label": "2020",
+              "value": 1636.8,
+              "event": "Pandemic: currency demand surged"
+            },
+            {
+              "label": "2021",
+              "value": 1769.3
+            },
+            {
+              "label": "2023",
+              "value": 1889.4
+            },
+            {
+              "label": "2025",
+              "value": 1988.8
+            }
+          ]
+        },
+        "visuals": [
+          {
+            "section": 0,
+            "kind": "compare",
+            "title": "Payments and savings are different uses",
+            "caption": "Conceptual illustration; not relative transaction volumes.",
+            "steps": [
+              {
+                "label": "Card purchase",
+                "note": "Money moves between accounts as the buyer makes a transaction."
+              },
+              {
+                "label": "Stored banknote",
+                "note": "A physical note remains outstanding even while its owner makes other payments."
+              }
+            ]
+          },
+          {
+            "section": 3,
+            "kind": "compare",
+            "title": "Two forms of holding dollar value",
+            "caption": "Illustrative comparison; outcomes depend on the holder's circumstances and the specific issuer.",
+            "steps": [
+              {
+                "label": "Banknote",
+                "note": "Physical possession; no interest; storage and exchange costs."
+              },
+              {
+                "label": "Interest-bearing deposit",
+                "note": "Potential yield; depends on account access and institution."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -4236,6 +4577,43 @@
       "title": "The day with a 61-second minute",
       "note": "Atomic clocks and the Earth's rotation disagree. The resulting adjustment explains why engineers care about what happens at midnight.",
       "url": "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs"
+    }
+  ],
+  "2026-12-25": [
+    {
+      "tag": "Energy",
+      "source": "Carbon Mapper",
+      "title": "A satellite that can send a maintenance crew to a leaking pipe",
+      "note": "The second Tanager satellite has started contributing to a public emissions map. One example shows how a regulator can turn an observation into a repair, rather than merely another statistic.",
+      "url": "https://carbonmapper.org/articles/Tanager-2_Data_Added"
+    },
+    {
+      "tag": "Geography",
+      "source": "US Geological Survey",
+      "title": "Watch a river abandon its own bends",
+      "note": "Decades of Landsat images from Bolivia make a slow-moving geographical process visible: the river repeatedly leaves parts of its old channel behind.",
+      "url": "https://eros.usgs.gov/earthshots/oxbow-lakes"
+    },
+    {
+      "tag": "Engineering",
+      "source": "MIT News",
+      "title": "A structure made from expanding materials that shrinks when heated",
+      "note": "The ingenious part is not the materials individually, but the geometry that makes their movements oppose one another.",
+      "url": "https://news.mit.edu/2016/3-d-printed-structures-shrink-when-heated-1025"
+    },
+    {
+      "tag": "Weather",
+      "source": "Met Office",
+      "title": "Why predicting a patch of fog is harder than predicting a storm",
+      "note": "A surprisingly sensitive threshold separates clear air from low visibility. A small change in overnight conditions can change the outcome completely.",
+      "url": "https://www.metoffice.gov.uk/blog/2026/why-the-uk-sees-fewer-warnings-for-fog-than-wind-or-rain"
+    },
+    {
+      "tag": "Nature",
+      "source": "Colorado State University Extension",
+      "title": "The bees that spend winter heating their queen",
+      "note": "Honey bees, bumblebees and solitary bees solve the same seasonal problem in rather different ways. The honey-bee colony effectively runs a tiny heating system.",
+      "url": "https://extension.colostate.edu/resource/meant-to-bee-overwintering-strategies-for-bees/"
     }
   ]
 }
