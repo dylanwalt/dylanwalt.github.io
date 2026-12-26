@@ -4059,6 +4059,332 @@
           }
         ]
       }
+    ],
+    "2026-12-26": [
+      {
+        "tag": "Markets",
+        "title": "Nasdaq makes money even when nobody trades",
+        "deck": "The owner of a famous stock exchange has become a far larger seller of financial infrastructure. The economics of its transformation are visible in what it keeps, not what crosses its trading screens.",
+        "sections": [
+          {
+            "heading": "The quiet business behind a noisy market",
+            "text": "A stock exchange seems like a business that ought to prefer a busy day. When nervous investors change their minds about a company, brokers route orders to trading venues. The owners of those venues may earn money from matching buyers with sellers. A company associated with American technology shares might therefore seem unusually exposed to the enthusiasm or despair of investors.\n\nYet look at Nasdaq, Inc., the listed company that operates the exchange. Its own financial statements tell a less obvious story. In 2025 its revenue, after transaction-related expenses, was $5.249bn. Only $1.201bn belonged to its Market Services segment on the same net basis. Its financial-technology business alone earned considerably more. What is being sold in much of the company is no longer a completed trade, but the infrastructure that makes financial markets usable."
+          },
+          {
+            "heading": "Gross is not what the exchange keeps",
+            "text": "A useful way to understand an exchange is to follow a hypothetical order. An individual submits instructions to a broker, which chooses how and where to execute them. The venue provides machinery for orders to meet. But the exchange's published fees are not necessarily what it retains. Some of the money collected can be handed back through rebates, which reward forms of trading that help attract liquidity; there are also other costs associated with transactions.\n\nOne reason for paying participants is that an exchange is unlike a shop. It is easier to attract a buyer to a market where there are already many sellers, and easier to attract a seller if there are buyers. An exchange can find it commercially worthwhile to sacrifice some income from a transaction to encourage more business on its platform. Simply counting dollars collected at the matching engine is thus a poor way to understand the business. Revenues after those transaction costs are a more useful starting point for comparing operations, though they are still not profit.\n\nCompetition from other venues provides another constraint. If a rival offers a better execution experience or pricing, some business can move. That gives a venue a reason to earn income from services for which the decision to buy does not recur every time someone sends an order."
+          },
+          {
+            "heading": "Selling the plumbing",
+            "text": "Consider an investment fund that promises to follow a particular share index. The fund needs a definition of the index, an ongoing calculation of its value and arrangements to use it. These activities are related to investing, but they are different from matching trades. Some of the value of the service comes from the fact that many other market participants already recognise the same benchmark. An asset manager cannot casually switch the index in a product whose very purpose is to track that index.\n\nThen consider a financial institution that has to calculate risk and maintain reports for regulators. Getting those systems to work can involve months of connecting databases, reconciling records, training employees and testing outputs. Buying a different system may appear cheap until the cost of changing the surrounding organisation is counted. It is in that setting that financial software can be commercially attractive. The sale is partly about confidence that a service will keep working while the rules and the institution change.\n\nNasdaq has explicitly tried to build these businesses. The Financial Technology segment includes services for capital markets, regulatory reporting and financial-crime management. These are not immune to economic cycles. Bank budgets can be cut, and asset-based fees can fall alongside markets. But a customer still has to calculate risk and maintain records on days when trading is quiet."
+          },
+          {
+            "heading": "A large cheque for predictability",
+            "text": "The transformation was not achieved solely by writing software inside an exchange. In November 2023 Nasdaq completed its purchase of Adenza for consideration valued at $9.984bn at closing, according to its annual report. That included cash and newly issued shares. Investors assessing the transformation must account for what was paid to acquire the income, as well as for the income itself.\n\nThe purchase also makes year-to-year comparisons awkward. A full year including a bought company is not directly comparable with a year containing only two months of it. There were subsequent accounting changes affecting recognition of some acquired subscription revenue. An attractive revenue chart, on its own, tells a reader neither the rate at which existing customers bought more nor the return ultimately earned on the initial purchase price."
+          },
+          {
+            "heading": "What to look for instead",
+            "text": "Nasdaq's capital allocation therefore presents a useful lesson about classifying businesses. A software contract can have a more predictable pattern of revenue than transaction fees and still be a poor investment if it was bought at too high a price. A recurring invoice is valuable only if the buyer is willing to renew, the service can be delivered profitably and capital is not consumed faster than customers provide cash.\n\nThe evidence of Nasdaq's success or failure will come from the durability of its customer relationships, growth of its existing products and ability to turn the receipts into cash after all its costs, including the financing of acquisitions. There is no need to decide that exchanges are inherently inferior businesses. The exchange remains useful precisely because people want to trade with one another. What has changed is how far Nasdaq is willing to travel beyond that moment. A surprisingly large part of the modern stock exchange's business takes place long before an order is ever submitted."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Nasdaq 2025 annual report, SEC filing",
+            "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828026007703/ndaq-20251231.htm"
+          },
+          {
+            "label": "SEC: revenue breakdown by product",
+            "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828026007703/R16.htm"
+          },
+          {
+            "label": "Nasdaq FY2025 earnings release, filed with SEC",
+            "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312526028185/d103698dex991.htm"
+          },
+          {
+            "label": "Adenza transaction completion",
+            "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312523270374/d655352dex991.htm"
+          }
+        ],
+        "stats": [
+          {
+            "value": "$5.249bn",
+            "label": "2025 revenue after transaction costs"
+          },
+          {
+            "value": "$1.201bn",
+            "label": "2025 Market Services net revenue"
+          },
+          {
+            "value": "$9.984bn",
+            "label": "Adenza acquisition consideration"
+          }
+        ],
+        "chart": {
+          "title": "Nasdaq net revenue (US$ billions)",
+          "currency": "$",
+          "caption": "Annual GAAP revenue after transaction-related expenses; the acquisition and changes to accounting affect year-to-year comparability. This is not a share-price or profit chart.",
+          "points": [
+            {
+              "label": "2023",
+              "value": 3.895,
+              "event": "Adenza acquisition closed in November"
+            },
+            {
+              "label": "2024",
+              "value": 4.649,
+              "event": "Full year with Adenza"
+            },
+            {
+              "label": "2025",
+              "value": 5.249
+            }
+          ]
+        },
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "Where trading income goes",
+            "caption": "Simplified flow of exchange revenue, not actual fee rates or a statement about one trade.",
+            "steps": [
+              {
+                "label": "Order",
+                "note": "Broker sends an order to a venue."
+              },
+              {
+                "label": "Match",
+                "note": "Venue executes a trade and earns fees."
+              },
+              {
+                "label": "Costs",
+                "note": "Rebates and transaction expenses reduce the amount retained."
+              },
+              {
+                "label": "Net revenue",
+                "note": "Operating costs still have to be paid."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Two ways to sell financial infrastructure",
+            "caption": "Different sources of income can coexist within one company.",
+            "steps": [
+              {
+                "label": "Transactions",
+                "note": "Receipts depend partly on activity in markets."
+              },
+              {
+                "label": "Ongoing services",
+                "note": "Customers pay for benchmarks, data and financial software over time."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Applied AI",
+        "title": "The pothole that has not formed yet",
+        "deck": "When a county starts filming thousands of miles of road, the real question is whether it can buy itself time. Finding damage is cheaper than deciding what to do about it.",
+        "sections": [
+          {
+            "heading": "A phone on the windscreen",
+            "text": "A road inspector riding in a vehicle through England's Lincolnshire can now gather information using a rather ordinary piece of equipment: a smartphone fixed to the windscreen. The camera records what lies ahead; software subsequently identifies things in the footage that resemble highway defects. A council announcement on December 22 says that by the end of the 2026–27 financial year the county expects to have recorded almost 5,600 miles of carriageway in this way.\n\nIt is an appealing example of what modern artificial intelligence can do without requiring a machine to conduct a conversation. The hard part, however, begins when the computer has finished producing the map. A local authority cannot afford to repair every blemish it discovers. Knowing about the right one a few months earlier may be worth far more than knowing about another thousand."
+          },
+          {
+            "heading": "A new way of observing deterioration",
+            "text": "A pothole is an expensive form of evidence. By the time someone drives into one, at least part of the road has already failed. Smaller cracks may allow water to enter the pavement; repeated loading and changes in weather can accelerate deterioration. Repairing a surface at the right stage can slow that process. But the people who fund roads do not have a perfect record of when each crack appeared, how quickly it grew or whether it is a sign of something structurally serious.\n\nA camera can improve one part of that information problem. A traditional inspector observes a road and makes a record. With image analysis, a record of the surroundings already exists: staff can return to the footage, see the suspected defect and inspect the context. A model can find candidate locations far more quickly than someone watching an entire day's video. If surveys are repeated under comparable circumstances, the location and evolution of problems can be assessed.\n\nThat last qualification matters. A patch of shade or standing water might make a defect difficult to see. A visible crack may be more or less serious depending on what lies beneath. A map covered in red marks must therefore be treated as a set of observations to be evaluated, not a list of unquestionable instructions for road workers."
+          },
+          {
+            "heading": "A more useful bottleneck",
+            "text": "The Local Government Association's highways maintenance guide offers an early indication of the time savings that could be achieved. In Essex, 23 inspector vehicles were equipped for automated defect recording and human review. The guide describes early comparisons suggesting roughly half the inspection time could be saved, equivalent to more than 1,800 hours per year. These are reported estimates from the early experience of one implementation, rather than the result of a controlled study establishing how much all councils will save.\n\nThe consequence of better observation may initially be an unwelcome one. A previously invisible maintenance backlog becomes visible. More reports do not automatically mean roads have deteriorated more quickly; they may mean more of the network has been observed. If an authority publishes nothing but the total number of known potholes, a successful scanning programme could make it appear to be doing a worse job.\n\nIt would be better to track the number of faults on comparable lengths of road, when each was found, how many warranted repair and how long it took to treat them. This also helps distinguish a programme that has freed up inspectors from one that merely transfers work to employees who have to review the computer's suggestions."
+          },
+          {
+            "heading": "A picture cannot see through tarmac",
+            "text": "Lincolnshire's laboratory still operates specialist equipment that records how a pavement bends under load. This tells engineers something about the condition of the supporting structure, not just the colour or shape of the surface. The authority describes combining these data with other inspections to decide what sorts of repair are appropriate.\n\nThat is a useful corrective to the idea that a computer vision system should entirely replace an inspection team. It is quite possible for two road defects to present much the same appearance yet require very different remedies. Applying a surface treatment to a road with a deeper structural problem may produce a handsome looking surface that fails again. Conversely, rebuilding a road that could have been preserved cheaply wastes materials and money.\n\nIn an ideal experiment an authority would compare similar routes that are inspected and maintained using the new approach with comparable routes treated as before. It could count recurrent faults, emergency callouts, closures, staff time and total maintenance expenditure over several seasons. The condition before the experiment and the way each road is used would be important. Neither the Lincolnshire announcement nor the Essex case study establishes that entire causal chain."
+          },
+          {
+            "heading": "The cost of knowing sooner",
+            "text": "Image analysis is most attractive where the act of looking was expensive, but the result can still be acted upon. In a county with thousands of miles of road, an inexpensive method of making a consistent record could be valuable even if it does not correctly identify everything in the image.\n\nRoad engineers' decisions are ultimately decisions about allocation. A telephone camera and a computer cannot create more asphalt, improve a contractor's availability or give a council an extra maintenance budget. They can, potentially, make that allocation less dependent on the first motorist to report a problem. A good outcome would be fewer emergency repairs and a healthier network, rather than simply a very detailed digital inventory of holes. The best use of the technology might be to make some of the potholes it could later identify never exist."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Lincolnshire County Council, December 22nd 2026",
+            "url": "https://www.lincolnshire.gov.uk/news/article/3102/lincs-laboratory-combines-expertise-specialist-surveys-and-ai-to-help-keep-lincolnshire-moving"
+          },
+          {
+            "label": "Local Government Association: highways maintenance productivity, Essex and Bristol cases",
+            "url": "https://www.local.gov.uk/publications/improving-highways-maintenance-productivity"
+          },
+          {
+            "label": "Stoke-on-Trent's road inspection trial",
+            "url": "https://www.stoke.gov.uk/news/article/1902/cutting_edge_ai_technology_driving_improvements_on_stoke-on-trents_roads"
+          }
+        ],
+        "stats": [
+          {
+            "value": "5,600 miles",
+            "label": "Lincolnshire carriageway survey target for 2026–27"
+          },
+          {
+            "value": "23 vehicles",
+            "label": "Essex system equipped for inspection"
+          },
+          {
+            "value": "~50%",
+            "label": "Inspection time saving in Essex's early comparison"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "From image to maintenance evidence",
+            "caption": "An illustrative workflow; classification alone does not establish structural condition.",
+            "steps": [
+              {
+                "label": "Record",
+                "note": "Camera gathers footage of the road."
+              },
+              {
+                "label": "Flag",
+                "note": "Image model proposes defect locations."
+              },
+              {
+                "label": "Review",
+                "note": "An engineer evaluates the image and context."
+              },
+              {
+                "label": "Prioritise",
+                "note": "Select appropriate work alongside other evidence."
+              }
+            ]
+          },
+          {
+            "section": 3,
+            "kind": "compare",
+            "title": "Surface and structure",
+            "caption": "Complementary observations, not competing measurements of the same thing.",
+            "steps": [
+              {
+                "label": "Camera",
+                "note": "Records visible defects and surrounding conditions."
+              },
+              {
+                "label": "Deflection survey",
+                "note": "Measures pavement response to a load, informing structural assessment."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Logistics",
+        "title": "A ship can arrive before the right to unload it",
+        "deck": "The challenge of removing paper from ocean freight is not transmitting an image of a document. It is ensuring that its former holder has actually given something up.",
+        "sections": [
+          {
+            "heading": "The cargo is here. Where is the document?",
+            "text": "A container on a ship bound for a distant port can be tracked long before it arrives. In principle the eventual recipient could know where the vessel was yesterday, which terminal will receive it and how long it is likely to remain there. Yet in some kinds of trade the decisive document may still have to travel separately, as paper, through a chain of companies and banks.\n\nThe risk of the goods arriving before the paperwork is not a mistake in the physics of shipping. It stems from the surprisingly sophisticated job one of those sheets of paper performs. The negotiable bill of lading can serve not just as a description of what the ship carries, but also as a means by which entitlements to the cargo can be transferred. A machine that digitises receipts is not necessarily a machine that can safely do that."
+          },
+          {
+            "heading": "One document, several jobs",
+            "text": "Suppose a manufacturer ships goods to an overseas customer and has arranged payment through a bank. A carrier provides evidence of taking the goods in charge. A bill of lading records relevant information about the shipment and the carriage arrangement. In a trade involving a transferable bill, the ability to present the proper document matters when delivery is requested. The bank may have an interest in retaining control of the document until the payment or financing requirements have been met.\n\nUnder a paper-based system the document can be handled rather like a key. There can be formalities governing its transfer, and those transferring it have to take precautions against loss and misuse. It is the ability to use it to exercise a right, not just the words printed on it, that makes the original valuable. The particular obligations depend on the document and legal arrangements: not all goods travel under negotiable bills, and other shipping documents serve different purposes.\n\nNow imagine scanning the original. The manufacturer might email the image to a bank, forward it to the buyer, and retain a copy. The recipient would have the same information as appears on the paper. But nothing about this operation prevents someone else from trying to use a version of that information. An electronically signed PDF might help prove that somebody signed the document; it does not automatically prove that a subsequent transfer has taken away the sender's authority."
+          },
+          {
+            "heading": "Copying versus transferring",
+            "text": "Britain's Electronic Trade Documents Act came into force in 2023. Its significance is that it addresses the difference between these two activities. An electronic document can take the place of a qualifying paper instrument when the underlying system satisfies requirements concerning authenticity, integrity and exclusive control. If control is transferred, the previous controller must lose it, subject to the Act's provisions.\n\nThis is a design constraint with commercial consequences. The legal requirement does not prescribe a single brand of software or a particular database architecture. A system could keep an authoritative record of which participant controls which document and accept a transition only when appropriate parties and conditions are recorded. Meanwhile other parties who need to see the shipment details could still have a copy of the information. The important distinction is that viewing a document should not be confused with holding the means to transfer it.\n\nEven if the computer works impeccably, an exporter has to consider the laws and arrangements governing the full transaction. A paperless solution that works at one end of a journey may be unhelpful if a bank or recipient at the other end cannot use it."
+          },
+          {
+            "heading": "When two platforms have to agree",
+            "text": "In May 2025 the Digital Container Shipping Association (DCSA) announced an interoperable live electronic bill transaction involving the carrier HMM and the shipper Suzano, using services from CargoX and edoxOnline. Its framework combines a common technical interface, legal arrangements among participants and a registry of the platform responsible for each bill. The purpose is to make it possible for parties to use different services without sacrificing the exclusivity of control.\n\nThis is an important shift in incentives. In a fragmented market, each company might prefer the platform that best fits its own systems. But a carrier has little incentive to adopt one if it would have to compel every customer and bank to do the same. Common rules and the ability to transfer documents across systems reduce that problem. The association's reported live transaction is evidence that the process can work in practice, not proof that all the other participants in international trade are ready to use it.\n\nThe distinction shows up in adoption statistics. DCSA reported in 2025 that approximately 11% of bills of lading were electronic. Its members have committed to full adoption by 2030, an ambition rather than a guarantee. A survey about whether companies have used the technology at least once would yield quite different information from counting the proportion of individual documents that actually move digitally."
+          },
+          {
+            "heading": "The savings that need more than software",
+            "text": "A ship can carry a valuable shipment, yet be unable to complete the intended delivery arrangements if the required evidence has not arrived. Faster transfers could help beneficiaries release goods, receive money or access financing sooner. But savings would vary by route, product and financing method. The expense of changing banking, customs and logistics procedures must be counted as well.\n\nThe test of adoption is thus more demanding than whether a carrier offers a digital option on a website. A complete journey must be possible without breaking the chain of authority or demanding that parties revert to paper halfway along it. As with many useful technologies, what has to become scarce is not the information itself. The participants should be free to know as much as they need about the parcel of goods. What must remain scarce is the power to tell the carrier what to do with it."
+          }
+        ],
+        "sources": [
+          {
+            "label": "UK Electronic Trade Documents Act 2023, sections 1–4",
+            "url": "https://www.legislation.gov.uk/ukpga/2023/38/2023-09-20"
+          },
+          {
+            "label": "UK government exporter guidance on electronic trade documents",
+            "url": "https://www.business.gov.uk/export-from-uk/learn/categories/selling-across-borders-product-and-services-regulations-licensing-and-logistics/get-your-goods-into-the-destination-country/understanding-electronic-trade-documents/"
+          },
+          {
+            "label": "DCSA live interoperable transaction, May 2025",
+            "url": "https://dcsa.org/newsroom/ebl-interoperability-milestone"
+          },
+          {
+            "label": "DCSA: barriers to adoption",
+            "url": "https://dcsa.org/newsroom/understanding-soft-barriers-to-digital-adoption"
+          },
+          {
+            "label": "DCSA: 2030 commitment",
+            "url": "https://dcsa.org/newsroom/dcsas-member-carriers-commit-to-a-fully-standardised-electronic-bill-of-lading-by-2030"
+          }
+        ],
+        "stats": [
+          {
+            "value": "~11%",
+            "label": "Electronic bill share reported by DCSA in 2025"
+          },
+          {
+            "value": "2023",
+            "label": "UK Electronic Trade Documents Act entered force"
+          },
+          {
+            "value": "2030",
+            "label": "DCSA member adoption target"
+          }
+        ],
+        "visuals": [
+          {
+            "section": 1,
+            "kind": "flow",
+            "title": "A hypothetical financed shipment",
+            "caption": "Simplified transferable-bill example, not a universal shipment procedure.",
+            "steps": [
+              {
+                "label": "Carrier",
+                "note": "Issues the document for the shipment."
+              },
+              {
+                "label": "Exporter",
+                "note": "Transfers the document as arranged."
+              },
+              {
+                "label": "Bank",
+                "note": "May retain control under financing terms."
+              },
+              {
+                "label": "Recipient",
+                "note": "Obtains control and uses the document when claiming delivery."
+              }
+            ]
+          },
+          {
+            "section": 2,
+            "kind": "compare",
+            "title": "Information is not authority",
+            "caption": "The difference between sending a copy and recording a valid transfer.",
+            "steps": [
+              {
+                "label": "Copy",
+                "note": "Both sender and receiver retain the information."
+              },
+              {
+                "label": "Transfer",
+                "note": "The recipient gains control and the former controller loses it."
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "2026-12-11": [
@@ -4614,6 +4940,43 @@
       "title": "The bees that spend winter heating their queen",
       "note": "Honey bees, bumblebees and solitary bees solve the same seasonal problem in rather different ways. The honey-bee colony effectively runs a tiny heating system.",
       "url": "https://extension.colostate.edu/resource/meant-to-bee-overwintering-strategies-for-bees/"
+    }
+  ],
+  "2026-12-26": [
+    {
+      "tag": "South Africa",
+      "source": "South African Reserve Bank",
+      "title": "Why a billion instant payments are still not enough",
+      "note": "The governor puts PayShap's growth next to the much larger card market, then explains the problems that remain at the till. The useful distinction is between a payment that can be made instantly and one people actually choose to make.",
+      "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/speeches/speeches-by-governors/2026/kganyago-payments-conference"
+    },
+    {
+      "tag": "Ocean science",
+      "source": "NASA Earth Observatory",
+      "title": "The ocean is not one shade of blue",
+      "note": "An oceanographer explains how the colour of seawater reveals living organisms and sediment, and how satellites exposed patterns that ships missed. An engaging look at what it takes to turn a photograph into a measurement.",
+      "url": "https://science.nasa.gov/blogs/earth-matters/2015/09/28/some-insight-on-the-color-of-the-ocean/"
+    },
+    {
+      "tag": "Engineering",
+      "source": "MIT News",
+      "title": "A bandage inspired by the foot of a gecko",
+      "note": "A small change to a material's surface can make a striking difference to how it grips wet tissue. This 2008 account describes experimental research, not an approved surgical product.",
+      "url": "https://news.mit.edu/2008/adhesive-0218"
+    },
+    {
+      "tag": "Geology",
+      "source": "US Geological Survey",
+      "title": "Why mountains come in red, green and blue",
+      "note": "The colour of a rock contains clues about both its mineral composition and its structure. The origin of Yellowstone's name is a delightful historical detour.",
+      "url": "https://www.usgs.gov/observatories/yvo/news/yellowstone-redstone-greenstone-blueschist-what-makes-rocks-so-colorful"
+    },
+    {
+      "tag": "Nature",
+      "source": "NOAA Fisheries",
+      "title": "How dolphins sleep without forgetting to breathe",
+      "note": "Among these unusual facts about cetaceans is the solution to a problem terrestrial mammals rarely have to think about: remaining sufficiently alert to surface for air while asleep.",
+      "url": "https://www.fisheries.noaa.gov/feature-story/11-cool-facts-about-whales-dolphins-and-porpoises"
     }
   ]
 }
